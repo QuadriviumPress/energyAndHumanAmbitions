@@ -3,5 +3,7 @@
     "ch-01-exponential-growth": true,
     "image-attributions": false,
     "app-c-selected-answers": false
-  }
+  },
+  "maxWebBytes": 37000000,
+  "maxExportBytes": 1000000
 }

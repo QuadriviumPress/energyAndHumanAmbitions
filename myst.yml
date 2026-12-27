@@ -108,5 +108,7 @@ site:
     - title: Original OER
       url: https://escholarship.org/uc/item/9js5291m
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/energyAndHumanAmbitions/blob/main/SOURCES.md
