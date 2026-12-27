@@ -12,6 +12,8 @@ Imagery from the groundbreaking movie *The Matrix*, by J. Rue.
 
 # 17. Comparison of Alternatives
 
+[Upshot](#sec-17-4) · [Problems](#sec-17-5)
+
 This book has explored the energy surge of the last $\sim 150$ years, largely casting it as a story of fossil fuels. Combining the finite nature of fossil fuels with their environmental cost makes it clear that we cannot expect fossil fuels to carry us into the indefinite future—and the sooner we transition away, the better. We have explored aspects of the chief alternatives in the preceding chapters. This chapter gathers key results.
 
 One striking realization is that no fundamentally new energy technologies have emerged in the last half-century. Hydroelectricity, nuclear fission, wind, and solar photovoltaics had all been invented. Fusion has been in the research phase the entire time. It would be unwise to expect a miraculous new entry into the field of energy—a knight in shining armor.[^1] It is not as though scientists and engineers have not prioritized energy research: energy has been recognized as a linchpin of modern life all this time. The peak of U.S. oil production in 1970 followed by two global oil crises that decade served as a wake-up call. Alarm bells have been ringing over climate change almost the entire time. Interest has been keen, and many ideas[^2] have been entertained. Scratching our heads to generate more ideas is not so promising at this stage.

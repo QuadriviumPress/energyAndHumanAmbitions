@@ -12,6 +12,8 @@ Energy units from everyday life. Clockwise from upper left: a utility bill (kWh 
 
 # 5. Energy and Power Units
 
+[Upshot](#sec-5-11) · [Problems](#sec-5-12)
+
 This chapter provides a baseline for understanding the rest of the content in this book, so that students may learn to interpret and convert units, while building a useful intuition in the process. [Sec. A.10](#sec-a-10) (p. 382) in the Appendices offers some tips on manipulating units and performing unit conversions.
 
 Unlike most chapters, this one does not tell a single story or advance our perspective on the world. But it builds a foundation, putting us in a position to start looking at consequential matters of energy use in our society in chapters to come. Hopefully, patience will be rewarded.

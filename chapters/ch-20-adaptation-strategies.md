@@ -12,6 +12,8 @@ Growing your own food is a great way to lower your impact and be closer to natur
 
 # 20. Adaptation Strategies
 
+[Upshot](#sec-20-6) · [Problems](#sec-20-7)
+
 We made it to the final chapter. How are we doing? Anxious? Excited? Alarmed? Inspired? This book has compressed a perspective that took the author many years to absorb. Exposure in one short sprint would likely be overwhelming, and might even generate an impulse to reject the message as both unfamiliar and grim—thus hopefully wrong?
 
 Up to this point, the theme of the book might be characterized as one of closing lots of exits. Growth can’t continue indefinitely—requiring a whole different economic model. Space is not a realistic escape hatch. Fossil fuels are what made this life possible, but will not last and are causing disruptive climate change. The alternative options all have their own practical limitations, and offer no drop-in replacements for fossil fuels. At least sunshine offers a ray of light as a super-abundant energy flow. But when it comes to making collectively smart decisions about a future path, more obstacles surface on the human side. Success requires long-term planning and not the more common crisis response.

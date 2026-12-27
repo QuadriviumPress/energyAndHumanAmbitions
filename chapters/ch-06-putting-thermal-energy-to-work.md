@@ -12,6 +12,8 @@ A locomotive engine as an example heat engine. Photo credit: South Australian Go
 
 # 6. Putting Thermal Energy to Work
 
+[Upshot](#sec-6-6) · [Problems](#sec-6-7)
+
 We have already encountered thermal energy in two contexts. The first was infrared radiation ([Eq. 1.8](#eq-1-8); p. 11), and the second was in the definition of the kilocalorie ([Sec. 5.5](#sec-5-5); p. 78). Otherwise, heat has often been treated as a form of “waste” in a chain of energy conversion: friction, air resistance, etc. The insinuation was that heat is an unwanted byproduct of no value.
 
 Yet 94% of the energy we use today is thermal in nature [[34](#ref-34)]: we *burn* a lot of stuff for energy![^1] Sometimes heat is what we’re after, but how can we use it to fly airplanes, propel cars, and light up our screens? This chapter aims to clarify how heat is used, and explore limits to the efficiency at which heat can perform non-thermal work.

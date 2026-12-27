@@ -12,6 +12,8 @@ The remnant of a fallen tree—called a nurselog—provides nutrition for a row 
 
 # 10. Renewable Overview
 
+[Upshot](#sec-10-5) · [Problems](#sec-10-6)
+
 We now understand that the path human civilization has traveled to this point—a path paved by fossil fuels—cannot lead very much farther before a new path must take over. One distinct possibility is a trek back toward a low-tech existence, but most people would consider such a development to be a failure. What would success look like, then? [Sec. D.5](#sec-d-5) (p. 417) in the Appendices takes a look at the big picture of long-term human success, but for present purposes we will focus on the critical issue of energy: where could we get enough energy to replace the prodigious one-time gift of fossil fuels?
 
 This chapter is very brief, only setting the stage for upcoming chapters that go into alternative energy sources in greater detail. At the end of this effort, [Chapter 17](#ch-17) summarizes the potential of all the energy resources. For now, we describe the origins and scales of Earth’s energy inputs, and finish with a reminder of how much energy we get from these sources today.

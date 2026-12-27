@@ -12,6 +12,8 @@ Photo credit: Tom Murphy
 
 # 12. Wind Energy
 
+[Upshot](#sec-12-4) · [Problems](#sec-12-5)
+
 Wind energy has made significant inroads for electricity production in the U.S. and globally. Today, the U.S. gets about 2.5% of its energy (and 6.5% of electricity) from wind. Globally, wind accounts for about 2.6% of energy, or 4.8% of electrical production ([Table 7.2](#tab-7-2); p. 112).
 
 The basic technology of harnessing wind power is rather old, powering ships, milling operations, and water pumps for centuries. Today, the predominant use of wind drives generators to make electricity.

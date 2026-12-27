@@ -22,6 +22,14 @@ exponential growth and the physics of energy, working through fossil fuels and
 climate, surveying every serious alternative energy source in turn, and closing
 with what individuals and societies might actually do about it.
 
+## Start reading
+
+Begin with [Exponential Growth](chapters/ch-01-exponential-growth.md).
+Pause at each **Try it** prompt to check the calculation yourself. The
+**Upshot** draws out the chapter’s main conclusion. Use the **Problems**
+to test it with new numbers or assumptions. Compare your work with the
+[selected answers](appendices/app-c-selected-answers.md) where available.
+
 The text assumes no more than high-school algebra. {ref}`Appendix A <app-a>`
 is a math refresher and {ref}`Appendix B <app-b>` a chemistry primer, for
 readers who want them.

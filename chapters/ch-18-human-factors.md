@@ -12,6 +12,8 @@ Easter Island stands as a testament to humans’ ability to do really dumb thing
 
 # 18. Human Factors
 
+[Upshot](#sec-18-5) · [Problems](#sec-18-6)
+
 Energy has occupied center-stage in this book because it is the physical currency of activity. Fossil fuel availability permitted the Industrial Revolution and all that came with it. Human civilization has never before faced the prospect of such a crucial global resource either disappearing or being abandoned due to other ills (e.g., climate change).
 
 Despite the mixed suitabilities of alternative energy sources presented in [Chapter 17](#ch-17), *some* physically viable avenues *are* open to us. In other words, physics itself does not preclude development of an energy landscape consisting primarily of solar, wind, and hydroelectric power, plus a few small contributions from a variety of other sources. Life may be different; less air travel or transportation in general, as one possibility. The enormous solar potential combined with decent storage technologies could *conceivably* maintain our 18 TW appetite without fossil fuels. Or we could scale back and not expect to live in such a profligate manner, viewing our current ways and expectations in the broader human experience as anomalous, temporary, and not important to preserve.

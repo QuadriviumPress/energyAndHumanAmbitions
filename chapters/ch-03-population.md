@@ -12,6 +12,8 @@ Photo Credit: Tom Murphy
 
 # 3. Population
 
+[Upshot](#sec-3-5) · [Problems](#sec-3-6)
+
 Underlying virtually every concern relating to our experience on this planet is the story of human population. The discussion of continued energy growth in [Chapter 1](#ch-1) was based on the historical growth rate of energy, which is partly due to growing population and partly due to increased use per capita. But the notion that population will continue an exponential climb, as is implicit in the [Chapter 1](#ch-1) scenario, is impractical— one of many factors that will render the “predictions” of [Chapter 1](#ch-1) invalid and prohibit “growth forever.”
 
 So let’s add a dose of reality and examine a more practical scenario. Americans’ per-capita use of energy is roughly *five times* the global average rate. If global population eventually doubles, and the average global citizen advances to use energy at the rate Americans currently do,[^1] then the total scale of energy use would go up by a factor of 10, which would take 100 years at our mathematically convenient 2.3% annual rate (see [Eq. 1.5](#eq-1-5); p. 6). This puts a more realistic—and proximate— timescale on the end of energy growth than the fantastical extrapolations of [Chapter 1](#ch-1).

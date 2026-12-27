@@ -12,6 +12,8 @@ Photo Credit: Rudy and Peter Skitterians.
 
 # 14. Biological Energy
 
+[Upshot](#sec-14-4) · [Problems](#sec-14-5)
+
 The renewable energy options discussed thus far have been rather different from the chemically-stored thermal energy provided by fossil fuels. These sources—hydroelectricity, wind, and solar—are good at making electricity, but are intermittent to various degrees and are not directly suitable for transportation, except via bulky batteries.
 
 Biologically-based energy is more similar to fossil fuels in that it is a form of chemical energy burned to create thermal energy. We will focus on two major forms: solid biomass and liquid biofuels. The latter is well-suited to transportation: one of the few renewable energies that can make this claim. In some cases, the same plant can produce either food or bio-energy—depending on whether it is eaten by another biological form or by a machine.

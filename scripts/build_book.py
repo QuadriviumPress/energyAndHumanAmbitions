@@ -257,6 +257,19 @@ def write_body(w, spec):
                 w.para(w.text(block["lines"]))
 
 
+def add_review_links(text):
+    """Use the source section IDs so numbering and cross-references stay intact."""
+    links = []
+    for label, title in re.findall(r"^\((sec-[\d-]+)\)=\n## [\d.]+ (.+)$", text, re.M):
+        if title.startswith("Upshot"):
+            links.append(f"[Upshot](#{label})")
+        elif title.startswith("Problems"):
+            links.append(f"[Problems](#{label})")
+    if not links:
+        return text
+    return re.sub(r"^# .+$", lambda m: m[0] + "\n\n" + " · ".join(links), text, count=1, flags=re.M)
+
+
 def write_file(spec, known, vocab):
     w = emit.Writer(known, vocab)
     w.emit(FRONT_MATTER.format(title=spec["title"].replace('"', "'"),
@@ -294,7 +307,7 @@ def write_file(spec, known, vocab):
     path = os.path.join(ROOT, spec["path"])
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as fh:
-        fh.write(body.rstrip() + "\n")
+        fh.write(add_review_links(body.rstrip() + "\n"))
     return w
 
 

@@ -12,6 +12,8 @@ Boulder Dam. Photo Credit: Tom Murphy
 
 # 11. Hydroelectric Energy
 
+[Upshot](#sec-11-5) · [Problems](#sec-11-6)
+
 Energy has been harnessed from flowing water for ages. Milling operations were often located on streams so that water could turn a wheel attached to grinding machinery. Today, captured water flow is a significant contributor to electricity worldwide in the form of hydroelectricity. The U.S. gets about 2.8% of its current energy (and 7% of electricity) from hydropower. Globally, hydropower accounts for about 9% of energy, or 16% of electrical production ([Table 7.2](#tab-7-2); p. 112).
 
 Hydroelectricity taps into the solar-driven evaporation cycle, relying on the gravitational energy embodied in water lifted onto the land from lower bodies of water. In other words, solar energy lifts water, giving it gravitational potential energy, which is captured and converted to electrical energy.
