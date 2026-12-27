@@ -79,12 +79,14 @@ project:
       children:
         - file: back/epilogue.md
         - file: back/image-attributions.md
+          searchable: false
         - file: back/changes-and-corrections.md
     - title: "Appendices"
       children:
         - file: appendices/app-a-math-and-equations.md
         - file: appendices/app-b-chemistry-primer.md
         - file: appendices/app-c-selected-answers.md
+          searchable: false
         - file: appendices/app-d-alluring-tangents.md
     - title: "Reference"
       children:
