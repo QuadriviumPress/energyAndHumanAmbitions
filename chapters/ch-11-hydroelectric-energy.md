@@ -5,7 +5,7 @@ label: ch-11
 ---
 
 :::{figure} ../images/art-p202-1.jpg
-:alt: Chapter opening illustration
+:alt: Boulder Dam spans a narrow canyon and holds back a reservoir between steep rock walls.
 
 Boulder Dam. Photo Credit: Tom Murphy
 :::
@@ -48,8 +48,8 @@ where $m$ is the mass in kg, $g \approx 10 \mathrm{m/s}^{2}$ is the acceleration
 
 Most commonly, gravitational potential energy is converted to kinetic energy as an object falls: slowly at first but accelerating as more potential energy is converted to kinetic energy while the object gains speed (see [Fig. 5.1](#fig-5-1); p. 75). Only the vertical distance matters in computing gravitational potential energy: sideways motion does not operate against the gravitational force. Sliding a crate across a flat, level floor does take work to overcome friction, but that energy is converted to heat and cannot be later returned in useful form.[^5] In this case, the crate has gained no gravitational potential energy, since its height never changed.
 
-::::{admonition} Example 11.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 11.1.1
 :label: ex-11-1-1
 
 Lifting a 20 kg box of books, whose weight is therefore $W = mg \approx 200$ N,[^6] from the floor to a high shelf through a vertical distance of 2 m involves an energy expenditure of $mgh \approx 400$ J ([Figure 11.1](#fig-11-1)). We would say the box gained 400 J of potential energy.
@@ -102,8 +102,8 @@ Achieving 90% efficiency is superb! Electric motors and generators[^14] can be $
 
 ::::
 
-::::{admonition} Example 11.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 11.2.1
 :label: ex-11-2-1
 
 To compute the power available from a hydroelectric plant, we need to know the *height* of the reservoir and the *flow rate* of water—usually measured in cubic meters per second. The density of water is, conveniently, 1,000 $\mathrm{kg/m}^{3}$ ([Figure 11.3](#fig-11-3)), so that if we consider a dam having a flow rate of 2,000 $\mathrm{m}^{3}/\mathrm{s}$ and a reservoir height of 50 m, we can see that every second of time will pass 2 $\times 10^{6}$ kg of water,[^15] and the associated potential energy is $mgh \approx 10^{9}$ J. If each second delivers 1 GJ of energy, the power available is 1 GJ/s, or 1 GW. At an efficiency of 90%, we get to keep 900 MW of electrical power.
@@ -135,8 +135,8 @@ A **capacity factor** is the ratio of actual performance over time to the peak p
 
 ::::
 
-::::{admonition} Example 11.2.2
-:class: seealso
+::::{prf:example}
+:enumerator: 11.2.2
 :label: ex-11-2-2
 
 Boulder (Hoover) Dam on the Colorado River is listed in [[66](#ref-66)] as having a capacity of 2,080 MW and an annual production of 4.2 TWh. What is its capacity factor?

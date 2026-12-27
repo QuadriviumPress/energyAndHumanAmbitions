@@ -2,9 +2,13 @@
 
 from __future__ import annotations
 
+import json
 import re
+from pathlib import Path
 
 from textutil import join_lines, link_references, slug
+
+FIGURE_ALT = json.loads(Path(__file__).with_name("figure-alt.json").read_text(encoding="utf-8"))
 
 BULLET_TOKEN = "\u0001BULLET\u0001"
 MONO_MARK = "\u0002"
@@ -161,7 +165,7 @@ class Writer:
         if name:
             self.emit(indent + f":label: {name}")
             self.emit(indent + f":enumerator: {block['number']}")
-        self.emit(indent + f":alt: {_alt_text(caption)}")
+        self.emit(indent + f":alt: {FIGURE_ALT.get(image) or _alt_text(caption)}")
         self.emit(indent)
         self.emit(indent + caption)
         self.emit(indent + ":::")
@@ -172,7 +176,7 @@ class Writer:
         if not image:
             return
         self.emit(indent + f":::{{figure}} ../images/{image}")
-        self.emit(indent + ":alt: Illustration from the original text")
+        self.emit(indent + ":alt: " + FIGURE_ALT.get(image, "Illustration from the original text"))
         self.emit(indent + ":::")
         self.emit()
 
@@ -219,8 +223,13 @@ class Writer:
         head = clean(" ".join(group[0]["lines"][:1]))
         title, name, cls, remainder = container_head(kind, head)
         # four colons, because the body may hold its own ::: directives
-        self.emit(f"::::{{admonition}} {title}")
-        self.emit(f":class: {cls}")
+        if title.startswith("Example "):
+            number, _, subtitle = title.removeprefix("Example ").partition(" — ")
+            self.emit(("::::{prf:example} " + subtitle).rstrip())
+            self.emit(f":enumerator: {number}")
+        else:
+            self.emit(f"::::{{admonition}} {title}")
+            self.emit(f":class: {cls}")
         name = self.label(name)
         if name:
             self.emit(f":label: {name}")

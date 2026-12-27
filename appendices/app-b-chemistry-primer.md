@@ -60,8 +60,8 @@ electron to share), oxygen has two (wants to “borrow” two electrons to feel 
 
 Now we come to a bedrock practice in chemistry called stoichiometry— which boils down to counting atoms in a reaction to make sure no atoms are missing or spontaneously appear. To get a sense of this, see [Figure B.3](#fig-b-3) for two examples. The graphical version captures the physical reality, so that simply counting the number of spheres of each color on the left and right had better match. Below each graphical reaction is the associated chemical formula. Each formula contains an arrow indicating the direction of the reaction (separating “before” and “after”). Numerical factors (coefficients, or prefactors) in front of a molecule indicate how many molecules are present in the reaction. To get the total number of atoms represented, we must multiply the subscript for that atom (implicitly 1 if not present) by the prefactor.[^10]
 
-::::{admonition} Example B.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: B.2.1
 :label: ex-b-2-1
 
 Let’s figure out a tougher formula, pertaining to the combustion of ethanol (depicted in [Figure B.2](#fig-b-2)). In this situation, we combine a $\mathrm{C}_{2}$H$_{6}$O molecule with some number of oxygen molecules (O$_{2})$, and the reaction products will be CO$_{2}$ and H$_{2}$O (carbon dioxide and water). Our job is to figure out how many molecules are needed to balance the reaction:
@@ -100,8 +100,8 @@ The treatment above cast chemical reactions at the most fundamental level of ind
 
 Thinking of the chemical formulas in terms of moles makes assessment of the masses involved more intuitive. Recall that one mole of carbon atoms is exactly 12 grams, that hydrogen is 1 g, and oxygen is 16 g. That means one mole of water molecules (H$_{2}$O) will be 18 g (16 $+ 1 + 1)$, one mole of carbon dioxide (CO$_{2})$ is 44 g (12 $+ 16 + 16)$, and one mole of ethanol $(\mathrm{C}_{2}$H$_{6}$O) is 46 g (12 $+ 12 + 1 + 1 + 1 + 1 + 1 + 1 + 16)$. We refer to this figure as the molar mass, and standard periodic tables display the molar masses for each element: the mass of one mole of the substance. The unit is typically grams per mole, or g/mol.
 
-::::{admonition} Example B.2.2
-:class: seealso
+::::{prf:example}
+:enumerator: B.2.2
 :label: ex-b-2-2
 
 How much mass of CO$_{2}$ will emerge from the burning of 1 kg of ethanol? We start with the formula we worked out in [Example B.2.1](#ex-b-2-1):
@@ -199,8 +199,8 @@ R = 8.314\ \mathrm{J/(mol \cdot K)}
 
 To get degrees in Kelvin, add 273.15 (273 among friends) to the temperature in Celsius.[^19] Standard atmospheric pressure is about $10^{5}$ Pa.[^20]
 
-::::{admonition} Example B.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: B.4.1
 :label: ex-b-4-1
 
 Let’s say we have a gas at “standard temperature and pressure” (STP), meaning $0^{\circ}\mathrm{C}$ (273 K) and $1.013 \times 10^{5}$ Pa. How much volume would one mole of gas[^21] occupy?
@@ -231,8 +231,8 @@ k_{\mathrm{B}}= 1.3806 \times 10^{-23}\ \mathrm{J/K}.
 
 Notice that $N$, the number of particles, and $n$, the number of moles, differ simply by a factor of Avogadro’s number, $N_{\mathrm{A}}= 6.022 \times 10^{23}$. Indeed, if we multiply $N_{\mathrm{A}}$ by $k_{\mathrm{B}}$, we get 8.314, and are back to $R$.[^22]
 
-::::{admonition} Example B.4.2
-:class: seealso
+::::{prf:example}
+:enumerator: B.4.2
 :label: ex-b-4-2
 
 Gas is stored at high pressure at room temperature in a metal cylinder, at a pressure of about 200 atmospheres.[^23] The cylinder is designed to meet a safety factor of 2, meaning that it likely will not fail until pressure reaches 400 atmospheres. If a fire breaks out and the cylinder heats up, the pressure will rise. How hot must the gas get before the cylinder may no longer be able to hold the pressure (assuming no fire damage to the cylinder itself)?

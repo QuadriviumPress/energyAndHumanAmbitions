@@ -5,7 +5,7 @@ label: ch-20
 ---
 
 :::{figure} ../images/art-p360-1.jpg
-:alt: Chapter opening illustration
+:alt: Rows of leafy vegetables of different colors grow in a garden.
 
 Growing your own food is a great way to lower your impact and be closer to nature. Photo credit: Irina Fischer.
 :::
@@ -118,8 +118,8 @@ This section contains a number of key insights that can guide actions. Each star
 
 **Heat is costly.** Anything whose job it is to create thermal energy (heat) is a power-hog: clothes dryer; home heating; hot water heater; space heater. A small device called the Kill-A-Watt is handy for assessing power draw by plug-in appliances.
 
-::::{admonition} Example 20.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.1
 :label: ex-20-3-1
 
 How much energy does it take to dry a load of clothes using a 5,000 W clothes dryer?
@@ -128,8 +128,8 @@ Assuming it takes about an hour to run, this is 5 kWh, or 18 MJ.
 
 ::::
 
-::::{admonition} Example 20.3.2
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.2
 :label: ex-20-3-2
 
 How much energy does it take to heat all the water in a 40 gal (150 L) tank from $10^{\circ}\mathrm{C}$ to $50^{\circ}\mathrm{C}$?
@@ -140,8 +140,8 @@ Recalling Def. 5.5.1 (p. 78) or the definition of the kilocalorie, heating 150 L
 
 **How often is it on?** Duty cycle matters a lot: how often it’s on. A microwave oven uses a lot of power, but not so much energy, because it is hardly ever running. The Kill-A-Watt mentioned above accumulates kWh and allows determination of the average power of a device.
 
-::::{admonition} Example 20.3.3
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.3
 :label: ex-20-3-3
 
 How much energy is a 1,500 W microwave oven at home likely to use in a day, compared to a 25 W television tuner box running 100% of the time?
@@ -152,8 +152,8 @@ The microwave might be on for 12 minutes per day, or 0.2 hours. That makes 0.3 $
 
 **Large** $\Delta T$ **is costly.** The power it takes to maintain a temperature difference is *proportional to the temperature difference*.[^18] For related reasons, a refrigerator in a hot garage has to work especially hard[^19] to maintain a large $\Delta T$.
 
-::::{admonition} Example 20.3.4
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.4
 :label: ex-20-3-4
 
 How much more daily energy does it take to keep a home at $25^{\circ}\mathrm{C}$ inside when it is $5^{\circ}\mathrm{C}$ outside versus keeping it at $15^{\circ}\mathrm{C}$ inside?
@@ -179,8 +179,8 @@ In the first case, $\Delta T$ is $20^{\circ}\mathrm{C}$, while it’s just $10^{
 | 1 gal. gasoline | 36.6 |
 :::
 
-::::{admonition} Example 20.3.5
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.5
 :label: ex-20-3-5
 
 In a month, the utility bill for a house shows 600 kWh, 20 Therms, and the two cars of the household used a total of 60 gallons of gasoline. How do these stack up, when assessed in the same units?
@@ -196,8 +196,8 @@ Using [Table 20.1](#tab-20-1), the gas amounts to 586 kWh—almost identical to 
 
 :::
 
-::::{admonition} Example 20.3.6
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.6
 :label: ex-20-3-6
 
 A hot water heater using natural gas is likely about 85% efficient at transferring the heat of combustion into the water (enclosed, insulated), while an electric hot water heater manages to get 100% of the delivered energy into the water via a heating coil immersed in the water. If the source of electricity is also natural gas from a power plant achieving 40% efficiency at converting thermal energy into electricity and then transmitting it to the house at 95% efficiency, which method uses more total fossil fuel energy, and by what factor?
@@ -208,8 +208,8 @@ We compare 85% efficient for the direct usage to 40% times 95% times 100%.[^22] 
 
 **Weight is a guide.** A rough rule of thumb is that the energy cost of consumer goods is not too far from the energy contained in the *equivalent weight*[^23] *in gasoline*, meaning 13 kWh/kg ([Table 20.1](#tab-20-1)). Should you use paper or plastic bags? The one that weighs more probably required greater energy and resource use. Should you drive back home if you forgot your reusable bag? Compare the amount (weight) of gasoline you’ll use to the weight of the disposable bags the store uses.[^24] High-tech gadgets, like smart phones, almost certainly break this rule and cost far more energy to produce than their gas-equivalent weight—as can be approximated in the next point.
 
-::::{admonition} Example 20.3.7
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.7
 :label: ex-20-3-7
 
 Should you buy a new, more efficient refrigerator that will use 1.8 kWh per day (75 W average) instead of your current one that uses 2.4 kWh/day (100 W average)?
@@ -220,8 +220,8 @@ At a mass around 150 kg, the refrigerator’s manufacture might require $\sim 2,
 
 **Cost is a guide.** A secondary approach to figuring energy content is to suspect that the item’s cost is appreciably greater than the cost of the energy that went in. Perhaps a reasonable number is that 15% of the total cost goes toward energy.[^26] Conveniently, a typical retail price of electricity of \$0.15/kWh then translates to 1 kWh for each \$1 of consumer spending. When results from the two approaches (by mass or by price) differ, the higher energy cost number may be the safer bet.
 
-::::{admonition} Example 20.3.8
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.8
 :label: ex-20-3-8
 
 What do the two methods say about a 1,500 kg car that costs \$25,000 and a smart phone that costs \$1,000 and has 200 g of mass?
@@ -234,8 +234,8 @@ For the phone, the mass estimate is just 2.6 kWh, but by price it would be 1,000
 
 **Focus on the big.** Keep your eye on the big impacts. We are not actually under threat of running out of landfill space, for instance. So while recycling is a preferred approach,[^28] very visible in society, and should be practiced when possible, the impact is not dramatic: it still takes a lot of energy to process recycled goods. Metal recycling (especially aluminum) is most effective from energy and resource standpoints, and paper from a resource standpoint (trees), but plastic is less clear on both energy and resource bases. Reducing its use may be best.
 
-::::{admonition} Example 20.3.9
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.9
 :label: ex-20-3-9
 
 How effective is it to buy a water bottle for my daily needs?
@@ -255,8 +255,8 @@ A useful exercise is to compare your own energy footprint to national averages. 
 
 **Electricity**: A typical American uses 12 kWh of electricity per day in their residence. To get your own share, look at an electricity bill for your residence and divide by the number of people living in the place and by the number of days[^33] in the billing period.
 
-::::{admonition} Example 20.3.10
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.10
 :label: ex-20-3-10
 
 In 2019, the author’s utility bills[^34] indicate total use was 3,152 kWh for a household of two. What is the daily average per person and how does it compare to the national average?
@@ -267,8 +267,8 @@ In 2019, the author’s utility bills[^34] indicate total use was 3,152 kWh for 
 
 **Natural Gas**: A typical American uses about 13 kWh of natural gas per day in their residence, amounting to 0.44 Therms per day.[^35] To get your own share, look at a gas bill for your residence, if applicable, and divide by the number of people living in the place and by the number of days in the billing period.
 
-::::{admonition} Example 20.3.11
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.11
 :label: ex-20-3-11
 
 In 2019, the author’s utility bills[^36] indicate total use was 61 Therms for a household of two. What is the daily average per person and how does it compare to the national average?
@@ -283,8 +283,8 @@ In 2019, the author’s utility bills[^36] indicate total use was 61 Therms for 
 … 36.6 kWh per gallon, or 9.7 kWh/L
 :::
 
-::::{admonition} Example 20.3.12
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.12
 :label: ex-20-3-12
 
 The author’s household has two vehicles,[^41] one of which drove 400 miles and used 22 gallons of gasoline in 2019, and the other covered 8,660 miles using 69 gallons. What is the daily average use per person in the household, and how does this compare to the national average?
@@ -297,8 +297,8 @@ A total of 91 gallons for two people is about 45 gallons per person, equivalent 
 
 Typical passenger jets get approximately 90 miles per gallon (m.p.g.) *per seat*[^42] (2.6 L/100 km) for a fully-occupied plane—worse if seats are empty: down to 45 m.p.g. per passenger if half full, for instance. So traveling 1,000 km in a full airplane uses the same amount of fossil fuel energy per person as driving the same 1,000 km in an efficient doubly-occupied car that gets 45 m.p.g. (5.2 L/100 km). For an 80% full airplane,[^43] the effective per-passenger mileage is about 70 m.p.g., coming to an energy cost of about **0.5 kWh per mile (0.32 kWh/km) per passenger**. Because air travel tends to involve *long* trips, the energy used (thus CO$_{2}$ emissions) for air travel can easily exceed that for personal car usage, as is seen in the next example.
 
-::::{admonition} Example 20.3.13
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.13
 :label: ex-20-3-13
 
 The author, in 2019, flew about 4,200 miles for personal travel and 9,600 miles work-related. How many kWh per day does this translate to in the two categories, and how does it compare to expenditures in electricity, gas, and personal gasoline?
@@ -307,8 +307,8 @@ For personal air travel, 4,200 miles times 0.5 kWh per mile is 2,100 kWh or 5.8 
 
 ::::
 
-::::{admonition} Example 20.3.14
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.14
 :label: ex-20-3-14
 
 If three people are traveling from San Diego to San Francisco at a distance of 700 km, how good does the car’s gas mileage need to be to beat an 80% full airplane that would get 90 miles per gallon per passenger if full?
@@ -404,8 +404,8 @@ The second column of numbers is the first column divided by 0.65.
 
 What follows in the table are four diet types, reflecting the average American diet and three variants, each having its own set of $f_{\mathrm{x}}$ factors.[^50]
 
-::::{admonition} Example 20.3.15
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.15
 :label: ex-20-3-15
 
 Let’s replicate the American diet result in [Table 20.3](#tab-20-3) using [Eq. 20.1](#eq-20-1).
@@ -421,8 +421,8 @@ Compared to a strictly plant-based (vegan) diet, the typical American diet requi
 
 :::
 
-::::{admonition} Example 20.3.16
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.16
 :label: ex-20-3-16
 
 What is the dietary energy factor for a diet in which one-third of caloric intake is from red meat, 10% is from dairy/eggs, and the rest is plant matter?
@@ -433,8 +433,8 @@ Setting $f_{\mathrm{rm}}= 0.33$ and $f_{\mathrm{d}}= 0.10$, we require that $f_{
 
 It is possible to abandon [Eq. 20.1](#eq-20-1) and roll your own formulation following similar principles. Rather than adopt the distributions from [Table 20.2](#tab-20-2), the technique can be customized to any diet for which energy factors can be found.
 
-::::{admonition} Example 20.3.17
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.17
 :label: ex-20-3-17
 
 A diet that is 35% rice, 35% wheat, 15% corn, 10% milk, and 5% chicken has an energy cost of $0.35 \cdot 0.48 + 0.35 \cdot 0.45 + 0.15\cdot 0.40+0.10\cdot 4.9+0.05\cdot 5.5 = 0.17+0.16+0.06+0.49+0.28 = 1.15$. This has not been normalized to $R_{\mathrm{v}}= 1$ yet,[^53] so we divide by the aggregate 0.65 value for the plant energy ratio found in [Table 20.3](#tab-20-3) to get a dietary energy factor 1.8 times that of a strictly plant-based diet. Note from the sum that milk and chicken are the largest two contributors, despite being a small fraction of the diet.
@@ -453,8 +453,8 @@ The 10:1 input:output energy ratio mentioned at the beginning of this diet segme
 
 Echoing Point #5 in the list in [Section 20.3.1](#sec-20-3-1), it is worth pointing out that energy and resource concerns are a largely *quantitative* game. One need not become a strict vegan to affect energy demands substantively. For instance, eating meat one meal a week,[^54] and tending to stick to poultry when doing so would drop the energy factor of [Eq. 20.1](#eq-20-1) to a value so near to 1.0 that the difference is of little consequence.
 
-::::{admonition} Example 20.3.18
-:class: seealso
+::::{prf:example}
+:enumerator: 20.3.18
 :label: ex-20-3-18
 
 For instance, if one meal per week, or about one in 40 of your meals looks like the last column in [Table 20.3](#tab-20-3)—72% plant-based and the rest poultry and dairy—what is the dietary energy factor for this diet?

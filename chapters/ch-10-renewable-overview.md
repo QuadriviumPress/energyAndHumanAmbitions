@@ -5,7 +5,7 @@ label: ch-10
 ---
 
 :::{figure} ../images/art-p192-1.jpg
-:alt: Chapter opening illustration
+:alt: Trees grow in a row along a fallen trunk, their exposed roots arching over the ground.
 
 The remnant of a fallen tree—called a nurselog—provides nutrition for a row of new trees, arranged in a colonnade. Photo credit: Tom Murphy
 :::
@@ -120,8 +120,8 @@ Notice that all of the unqualified[^12] “Yes” entries in [Table 10.1](#tab-1
 Energy inputs to the earth, ignoring the radiation piece (since that is an output channel). About 70% of incoming solar energy is absorbed by the atmosphere and land, while about 30% is immediately reflected back to space (mostly by clouds). About half of the energy absorbed at the surface goes into evaporating water, while smaller portions drive winds, photosynthesis (land and sea), and ocean currents. Additional non-solar inputs are geothermal and tidal in origin [[63](#ref-63)–[65](#ref-65)].
 :::
 
-::::{admonition} Example 10.3.1 — Solar Input
-:class: seealso
+::::{prf:example} Solar Input
+:enumerator: 10.3.1
 :label: ex-10-3-1
 
 Because we will encounter solar power flux many times in this textbook, this is a good opportunity to spell out some key numbers and concepts.
@@ -159,8 +159,8 @@ Clouds and ice (mostly) reflect almost 30% of incoming sunlight, leaving 123,000
 | tides | 3 | (0.0018) |   | gravitational; mostly from Moon, some from Sun |
 :::
 
-::::{admonition} Example 10.3.2 — Solar Heating
-:class: seealso
+::::{prf:example} Solar Heating
+:enumerator: 10.3.2
 :label: ex-10-3-2
 
 How much would a black table[^18] warm up sitting in full sun for ten minutes?

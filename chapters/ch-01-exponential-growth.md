@@ -5,7 +5,7 @@ label: ch-1
 ---
 
 :::{figure} ../images/art-p024-1.jpg
-:alt: Chapter opening illustration
+:alt: The elongated spiral galaxy NGC 253 stands out against a dark field of stars.
 
 NGC 253 photo credit: Dylan O’Donnell.
 :::
@@ -173,8 +173,8 @@ If we want to go backwards, and compute the time to reach a certain $M$ factor, 
 
 so that the number of applications of base, $b$, needed to achieve multiplicative factor $M$ is found by solving the equation above for $n$, in which case we get: $n = \ln M/\ln b$.
 
-::::{admonition} Example 1.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 1.1.1
 :label: ex-1-1-1
 
 The time it would take to increase by a factor of 1,000 $(M = 1000)$ at a rate of 1.07 (annual growth rate of 7%; $b = 1.07)$ is $n = \ln M/\ln 1.07 = 102$ years.
@@ -209,8 +209,8 @@ For small values of $p$ (much smaller than 1), the natural log of 1 $+ p$ is app
 
 :::
 
-::::{admonition} Example 1.1.2
-:class: seealso
+::::{prf:example}
+:enumerator: 1.1.2
 :label: ex-1-1-2
 
 To tie some things together, let’s look at a quantitative case that can be used to validate how various pieces relate to each other. We will describe a 5% annual growth rate.
@@ -356,8 +356,8 @@ P = A_{\mathrm{surf}}\sigma (T^{4}_{\mathrm{hot}}-T^{4}_{\mathrm{cold}}).
 
 $P$ is the power radiated, $A_{\mathrm{surf}}$ is the surface area, $T_{\mathrm{hot}}$ is the temperature of the radiating object in Kelvin[^16] (very important!), $T_{\mathrm{cold}}$ is the temperature of the environment (also Kelvin), and $\sigma$ is the Stefan–Boltzmann constant: $\sigma = 5.67 \times 10^{-8}\mathrm{W/m}^{2}/\mathrm{K}^{4}.$[^17] Note that the law operates on the *difference* of the fourth powers of two temperatures.
 
-::::{admonition} Example 1.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 1.3.1
 :label: ex-1-3-1
 
 A table in a room in which the table and walls are all at the same temperature does not experience net radiation flow since the two temperatures to the fourth power subtract out. In this case, as much radiation leaves the table for the walls as arrives from the walls to the table. But a room-temperature object at 300 K radiates approximately 450 W per square meter to the coldness of space.

@@ -5,7 +5,7 @@ label: ch-3
 ---
 
 :::{figure} ../images/art-p054-1.jpg
-:alt: Chapter opening illustration
+:alt: Hundreds of densely packed honeybees crowd around the open cells of a honeycomb.
 
 Photo Credit: Tom Murphy
 :::
@@ -93,8 +93,8 @@ where $P_{0}$ is the population at time $t_{0}$, and $P$ is the population at ti
 t - t_{0}= \frac{\ln (P/P_{0})}{\ln (1 + p)}.
 :::
 
-::::{admonition} Example 3.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 3.1.1
 :label: ex-3-1-1
 
 We can use [Eq. 3.1](#eq-3-1) to determine how many people we will have in the year 2100 if we continue growing at a 1% rate, starting from 7 billion in the year 2010. We set $P_{0}= 7$ Gppl,[^4] $t_{0}= 2010, p = 0.01$, then compute the population in 2100 to be $P = 7e^{\ln 1.01\cdot 90}= 17$ Gppl.
@@ -156,8 +156,8 @@ The word *negative* may sound like something we would not want, but its cousin�
 
 We can make a simple model for how a population might evolve in an environment hosting negative feedback. When a population is small and resources are abundant, the birth rate is proportional to the population.
 
-::::{admonition} Example 3.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 3.2.1
 :label: ex-3-2-1
 
 If a forest has 100 breeding-aged deer, or 50 couples, we can expect 50 fawns in a year (under the simplifying and unimportant assumption of one fawn per female per year). If the forest has 200 deer, we can expect 100 fawns. The birth rate is simply *proportional* to the population capable of giving birth.[^6]
@@ -182,8 +182,8 @@ P = P_{0}e^{r(t-t_{0})},
 
 which is really just a repeat of [Eq. 3.1](#eq-3-1), where $r$ takes the place of $\ln (1 + p)$.
 
-::::{admonition} Example 3.2.2
-:class: seealso
+::::{prf:example}
+:enumerator: 3.2.2
 :label: ex-3-2-2
 
 Paralleling the deer population scenario from [Example 3.2.1](#ex-3-2-1), if we set $r = 0.5$, and have a population of $P = 100$ adult deer (half female), [Eq. 3.3](#eq-3-3) says that $P\dot{} = 50$, meaning the population will change by 50 units.[^10]
@@ -250,8 +250,8 @@ Logistic population curve (blue), sometimes called an S-curve, as given in [Eq. 
 
 and suppress the rate of growth until it stops growing altogether when $P$ reaches $Q$.
 
-::::{admonition} Example 3.2.3
-:class: seealso
+::::{prf:example}
+:enumerator: 3.2.3
 :label: ex-3-2-3
 
 Continuing the deer scenario, let’s say the forest can ultimately support 840 adults,[^12] and keep $r = 0.5$ as the uninhibited growth rate. Using these numbers, [Eq. 3.6](#eq-3-6) yields 100 adults at $t = t_{0}-4$ years (effectively the initial state in [Example 3.2.1](#ex-3-2-1)). One year later, at $t = t_{0}-3$, [Eq. 3.6](#eq-3-6) yields 153—very close to the nominal addition of 50 members. But now four years in $(t = t_{0})$, we have 420 instead of the 739 we got under unrestricted exponential growth in [Example 3.2.2](#ex-3-2-2).[^13]
@@ -297,8 +297,8 @@ Another example of feedback delay leading to overshoot: let’s say you are hold
 
 :::
 
-::::{admonition} Example 3.2.4
-:class: seealso
+::::{prf:example}
+:enumerator: 3.2.4
 :label: ex-3-2-4
 
 We did not detail the mechanisms of negative feedback operating on the deer population in [Example 3.2.3](#ex-3-2-3) that act to stabilize the population at $Q$, but to illustrate how delayed negative feedback produces overshoot, consider predation as one of the operating forces. To put some simple numbers on it, let’s say that steady state can support one adult (hunting) mountain lion for every 50 deer. Initially, when the population was 100 deer, this means two predators. When the deer population reaches $Q = 840$, we might have $\sim 17$ predators. But it takes time for the predators to react to the growing number of prey, perhaps taking a few years to produce the requisite number of hunting adults. Lacking the full complement of predators, the deer population will sail past the 840 mark until the predator population rises to establish the ultimate balance. In fact, the predators will likely also exceed their steady population in a game of catch-up that leads to oscillations like those seen in [Figure 3.8](#fig-3-8).
@@ -371,8 +371,8 @@ Population growth happens when the birth rate exceeds the death rate.
 Net population rate, in percent, as a function of per-capita GDP. A clear trend shows wealthier countries having lower growth rates. A win–win solution would seem to present itself, in which everyone arrives at the lower right-hand side of this graph: more money for all and a stable population! Dot size (area) is proportional to population [[6](#ref-6), [8](#ref-8), [19](#ref-19), [20](#ref-20)].
 :::
 
-::::{admonition} Example 3.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 3.3.1
 :label: ex-3-3-1
 
 The U.S. has a birth rate of about 12 people per 1,000 per year, and a death rate of 8.1 people per 1,000 per year. The net rate is then roughly $+4$ per 1,000 per year, translating to 0.4% net growth.[^18]
@@ -535,8 +535,8 @@ Note in the cartoon example of [Figure 3.16](#fig-3-16), the area between the cu
 
 :::
 
-::::{admonition} Example 3.3.2
-:class: seealso
+::::{prf:example}
+:enumerator: 3.3.2
 :label: ex-3-3-2
 
 If we start at a birth/death rate of 25 per 1,000 per year $(r_{1}= 0.025)$, end up at 8 $(r_{2}= 0.008$; verify that these numbers are reasonable according to [Figure 3.11](#fig-3-11)), and have a delay of $\tau = 50$ years for the birth rate to start decreasing, we see the population increasing by a factor of
@@ -647,7 +647,7 @@ Hint: It is perfectly acceptable to hold a (preferably transparent) straight-edg
 2. Notice that on logarithmic plots,[^34] factors of ten on the logarithmic axis span the *same distance*. This applies for *any* numerical factor— not just ten.[^35] Shorter (minor) tick marks between labeled (major) ticks multiply the preceding tick label by 2, 3, 4, 5, 6, 7, 8, 9. The graphic below illustrates the constant distance property for a factor of two.[^36] Now try a different multiplier (not 2 or 10), measuring the distance between tick marks, and report/draw how you graphically verified that your numerical factor spans the same distance no matter where you “slide” it on the axis.
 
    :::{figure} ../images/art-p073-1.svg
-   :alt: Illustration from the original text
+   :alt: Equal lengths on the logarithmic axis mark doublings at different starting values, such as 5 to 10 and 500 to 1000.
    :::
 
 3. Looking at [Figure 3.3](#fig-3-3), if humans had continued the slow growth phase characteristic of the period until about 1700, what does the *graph* suggest world population would be today, approximately, if the magenta line were extended to “now?”[^37] Put the answer in familiar terms, measured in millions or billions, depending on what is most natural.[^38]

@@ -5,7 +5,7 @@ label: ch-13
 ---
 
 :::{figure} ../images/art-p228-1.jpg
-:alt: Chapter opening illustration
+:alt: A close view of a blue photovoltaic panel shows the grid of cells and their fine conducting lines.
 
 Photovoltaic cells, showing grid contacts and crystal domains. Photo Credit: Tom Murphy
 :::
@@ -53,8 +53,8 @@ The second form $(hc/\lambda)$ is useful, as we more commonly characterize the �
 
 The third form in [Definition 13.1.1](#def-13-1-1) makes it easy to compute photon energy in Joules given the wavelength in microns.[^2] Visible light has a wavelength around 0.4–0.7 $\mu \mathrm{m}$ (violet–to–red), so a typical photon energy, at 0.5 $\mu \mathrm{m}$, is about 4 $\times 10^{-19}$ J. It’s a *tiny* number!
 
-::::{admonition} Example 13.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 13.1.1
 :label: ex-13-1-1
 
 About how many photons strike a 0.4 $\mathrm{m}^{2}$ patch of sidewalk per second if the overhead sun is delivering 1,000 $\mathrm{W/m}^{2}$?
@@ -116,8 +116,8 @@ The shape of each spectrum is a plot of the function in [Eq. 13.4](#eq-13-4) for
 
 Let’s come at this again with numbers to help us make sense of things. Looking at the curve (spectrum) for 6,000 K, we will verify that each equation makes some sense.
 
-::::{admonition} Example 13.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 13.2.1
 :label: ex-13-2-1
 
 First, [Eq. 13.5](#eq-13-5) says that the wavelength where emission peaks should be about $2.898\times 10^{-3}/6000 \approx 0.483\times 10^{-6}$ m, or 0.483 $\mu \mathrm{m}$.
@@ -126,8 +126,8 @@ First, [Eq. 13.5](#eq-13-5) says that the wavelength where emission peaks should
 
 Now look at the graph to see that the peak of the blue curve is indeed just short of 0.5 $\mu \mathrm{m}$, denoted by the red star at the top.
 
-::::{admonition} Example 13.2.2
-:class: seealso
+::::{prf:example}
+:enumerator: 13.2.2
 :label: ex-13-2-2
 
 Let’s now verify a point on the Planck spectrum, picking 6,000 K and 1 $\mu \mathrm{m}$ to see if [Eq. 13.4](#eq-13-4) lands in the same spot as indicated in [Figure 13.1](#fig-13-1).
@@ -138,8 +138,8 @@ If we go through the laborious exercise of plugging in numbers to [Eq. 13.4](#eq
 
 Indeed, the blue curve passes through this value at a wavelength of 1 $\mu \mathrm{m}$, as indicated by the dotted line in [Figure 13.1](#fig-13-1).
 
-::::{admonition} Example 13.2.3
-:class: seealso
+::::{prf:example}
+:enumerator: 13.2.3
 :label: ex-13-2-3
 
 Finally, to assess [Eq. 13.3](#eq-13-3), we can crudely estimate the area under the blue curve by drawing a rectangle that we think has about the same total area. We put the top of the rectangle at the top of the blue curve and ask how wide it would need to be to approximately match the area under the blue curve.
@@ -317,7 +317,7 @@ Horizontal insolation for the U.S. for a flat plate facing directly upward. Nati
 the sky near the equator, so panels there should lie flat.[^48] But at high northern latitudes, the sun is lower toward the southern horizon, so the panels should tilt up to best face the sun. Tilting at an angle equal to the latitude is the best compromise, as [Figure 13.10](#fig-13-10) illustrates.
 
 :::{figure} ../images/art-p239-1.svg
-:alt: Chapter opening illustration
+:alt: Front and side views of Earth show panels at different latitudes tilted toward the Sun, including those near the poles.
 :::
 
 :::{figure} ../images/fig-13-10.svg
@@ -376,8 +376,8 @@ What *actually* happens is that the day is longer than 5 hours, but for much of 
 
 [Box 13.2](#box-13-2) leads to a crucial bit of understanding on characterizing a PV system. Panels are rated on what they would deliver when illuminated by 1,000 $\mathrm{W/m}^{2}$ at a temperature of $25^{\circ}\mathrm{C}$.[^57] So the measure in $\mathrm{kWh/m}^{2}/$day, or full-sun-equivalent hours tells you effectively what fraction of a day the panel will operate at its rated capacity.
 
-::::{admonition} Example 13.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: 13.4.1
 :label: ex-13-4-1
 
 A 250 W panel at a location getting 4.8 $\mathrm{kWh/m}^{2}/$day, or 4.8 full-sun-equivalent hours, is basically operating at 250 W for 4.8 hours out of every 24, or 20% of the time. So the panel delivers an *average* power of 50 W, not 250 W.[^58]
@@ -490,8 +490,8 @@ The next piece is solar potential at the location of interest. We’ll use the e
 
 :::
 
-::::{admonition} Example 13.6.1
-:class: seealso
+::::{prf:example}
+:enumerator: 13.6.1
 :label: ex-13-6-1
 
 Let’s design a grid-tied PV system for an average U.S. household in an average[^77] U.S. city (St. Louis). We’ll orient the panels facing south and tilted to the site latitude $(39^{\circ})$ and purchase PV panels at 18% efficiency (pretty typical).
@@ -504,8 +504,8 @@ But 18% panels will require about 35 $\mathrm{m}^{2}$ of panel,[^79] which would
 
 But panels are not marketed by the square meter. They are sold in terms of peak Watts: what the panel would deliver in 1,000 $\mathrm{W/m}^{2}$ sunlight (see [Example 13.4.1](#ex-13-4-1)). How do we convert? Two ways are instructive.
 
-::::{admonition} Example 13.6.2
-:class: seealso
+::::{prf:example}
+:enumerator: 13.6.2
 :label: ex-13-6-2
 
 In one method, we multiply the 35 square-meter area from [Example 13.6.1](#ex-13-6-1) by 1,000 $\mathrm{W/m}^{2}$ and then by the PV efficiency (18% in this example) to get how much would be delivered: 6.3 kW.
@@ -596,10 +596,6 @@ Photovoltaic capacity factors by state. While we see lots of darker green, it’
 
 more poorly on this measure. Alaska clocks in just over 0.1, mapping to about 2.5 hours per day, on average.
 
-:::{figure} ../images/art-p248-1.svg
-:alt: Chapter opening illustration
-:::
-
 :::{table} Top five global producers of PV power in 2018, accounting for two-thirds of the world’s total production [[92](#ref-92), [93](#ref-93)]. The installed PV corresponds to peak watts $(\mathrm{W}_{\mathrm{p}})$, or production in full overhead sun.
 :label: tab-13-3
 :enumerator: 13.3
@@ -664,7 +660,7 @@ Photovoltaics ([Section 13.3](#sec-13-3)) convert sunlight directly into electri
 Full sun delivers something like 1,000 $\mathrm{W/m}^{2}$ at the earth’s surface. Now imagine a window in a house intercepting 1.5 $\mathrm{m}^{2}$ of sunlight, in effect admitting 1,500 W into the home—like a space heater, and it’s free! Depending on window construction, some of the infrared energy may be blocked, so maybe not all 1,000 $\mathrm{W/m}^{2}$ will make it inside, but a sizable portion will. Clever design has south-facing windows for receiving low-angle winter sun, but an overhang to keep out the high summer sun ([Figure 13.21](#fig-13-21)). A dark and massive absorber[^91] inside the house capturing the heat can continue to provide warmth through the evening hours. The Passive House designs mentioned in the context of [Box 6.1](#box-6-1) (p. 92) attempt to maximize solar capture so that little active heating is required.
 
 :::{figure} ../images/art-p250-1.svg
-:alt: Chapter opening illustration
+:alt: Low winter sunlight passes beneath the roof overhang and through a window to warm the interior.
 :::
 
 :::{figure} ../images/fig-13-21.svg

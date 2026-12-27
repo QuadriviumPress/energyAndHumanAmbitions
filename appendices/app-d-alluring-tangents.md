@@ -250,7 +250,7 @@ The moon pulls harder on the near side of the earth, and less hard on the back s
 :::
 
 :::{figure} ../images/art-p437-1.svg
-:alt: Chapter opening illustration
+:alt: A dashed arrow points toward the Moon. At the scale of the drawing the Moon would be ten times farther away.
 :::
 
 The first step is realizing that Earth and Moon each *pull on each other*[^36] via gravitation. Since the strength of gravity decreases in proportion to the square of the distance between objects, the side of the earth closest to the moon is pulled more strongly than the center of the earth, and the side opposite the moon is pulled less strongly. The result is an elongation of the earth into a bulge—mostly manifested in the oceans ([Figure D.1](#fig-d-1)).

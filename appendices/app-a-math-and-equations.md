@@ -5,7 +5,7 @@ label: app-a
 ---
 
 :::{figure} ../images/art-p397-1.svg
-:alt: Chapter opening illustration
+:alt: Three circles are divided into colored sectors. Below them, the green sector is shown on its own.
 :::
 
 # A. Math and Equations
@@ -26,8 +26,8 @@ Some classes formalize the concept of significant digits, which is all well and 
 
 By being approximate in our use of numbers, we are liberated to do math in our heads more readily. Practice can make this into a life-long skill that becomes second nature. It is helpful to know some shortcuts.
 
-::::{admonition} Example A.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: A.1.1
 :label: ex-a-1-1
 
 To explore the flavor of approximate math, let’s consider the statement:
@@ -64,8 +64,8 @@ Much like we have multiplication tables stamped into our heads, it is often very
 
 The values in [Table A.1](#tab-a-1) are selected to multiply to 10, which is an arbitrary but convenient choice. This lets us “wrap around” the table and continue past three down to 2.5, 2, etc. and learn that the entry for 1.5 would be 6.67. To make effective use of the table, *forget where the decimal point is located*! Think of the reciprocal of 8 as being “1.25–like,” meaning it might be 0.125, 12.5, or some other cousin. The essential feature is 125. Likewise, the reciprocal of 2.5 is going to start with a 4.
 
-::::{admonition} Example A.1.2
-:class: seealso
+::::{prf:example}
+:enumerator: A.1.2
 :label: ex-a-1-2
 
 How is [Table A.1](#tab-a-1) useful to us? We can turn division problems, which tend to be mentally challenging, into more intuitive multiplication problems. Several examples may highlight their usefulness.
@@ -179,8 +179,8 @@ From these examples—and others that can be fabricated as wished or needed—it
 
 In other words, just multiply the numerators together and multiply the denominators together, simplifying by common factors as needed.
 
-::::{admonition} Example A.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: A.4.1
 :label: ex-a-4-1
 
 What is $\frac{2}{5}$ of the fraction $\frac{15}{24}$? By the straight rules, we get 30 in the numerator and 120 in the denominator.[^16] Many common factors appear in the numerator and denominator (even the original $\frac{15}{24}$ could have been reduced to $\frac{5}{8}$) to give the final answer of $\frac{1}{4}$.
@@ -305,8 +305,8 @@ The hangup can come about if the process is misconstrued as simply “counting z
 
 The sure-fire way is to connect to the concept of integer powers, so that $10^{3}$ is simply 10 $\cdot 10 \cdot 10$, which is unmistakably 1,000. Likewise, $10^{-4}$ is four repeated (multiplied) instances of $10^{-1}$, each one representing $\frac{1}{10}$, or 0.1. String four together, and we have $\frac{1}{10,000}$, or 0.0001. So fall back on the basics.
 
-::::{admonition} Example A.7.1
-:class: seealso
+::::{prf:example}
+:enumerator: A.7.1
 :label: ex-a-7-1
 
 We can also apply the rule of multiplying exponentiated quantities covered in [Eq. A.8](#eq-a-8). So $3.2 \times 10^{3}$ times 2 $\times 10^{2}$ can be written out as $3.2 \cdot 2 \cdot 10^{3}\cdot 10^{2}$ (order does not matter), which we can recognize as $6.4 \times 10^{5}$.
@@ -337,8 +337,8 @@ Physics instructors often joke that they teach students the “three Ohm’s Law
 
 The rules are easy enough to generate on your own. Think of an equation as a perfectly balanced see-saw—maybe an elephant sitting on both sides. The equation is only valid if it remains balanced. You may add a chicken, but do it to both sides. You may multiply or divide the number of elephants, as long as it is done the same way to both sides. Dividing both sides of (the first) Ohm’s Law above by $R$ leads to the second form, for instance.
 
-::::{admonition} Example A.9.1
-:class: seealso
+::::{prf:example}
+:enumerator: A.9.1
 :label: ex-a-9-1
 
 Let’s say you are given something you consider to be an ugly equation, or you simply want to solve for one variable. Using symbols for everything,[^26] we might have
@@ -394,8 +394,8 @@ In the real world, numbers often are packaged with associated units. The radius 
 
 Because the numbers are often *meaningless* without the accompanying units, we should[^29] carry around the units in all manipulations. Any time we do something to the number, we need to do the same thing to the unit.
 
-::::{admonition} Example A.10.1
-:class: seealso
+::::{prf:example}
+:enumerator: A.10.1
 :label: ex-a-10-1
 
 If we travel 4 meters in 2 seconds, we have
@@ -426,8 +426,8 @@ The end result matches the definition of Newtons, and can be verified by the (po
 
 When performing a chain of multiplications or divisions, we can carry the units around and multiply, divide, or (hopefully) cancel them as we go.
 
-::::{admonition} Example A.10.2
-:class: seealso
+::::{prf:example}
+:enumerator: A.10.2
 :label: ex-a-10-2
 
 Let’s say we want to know how much energy, in Joules, the U.S. uses in a year based on knowledge that the average citizen accounts for 10,000 W (a Watt is a Joule per second) and the U.S. has 330 million people. First, let’s work with the 10,000 W per person metric:
@@ -456,8 +456,8 @@ Oops, the units are helping us here by reminding us that we need to multiply by 
 
 We just carried out unit conversions (in time) in [Example A.10.2](#ex-a-10-2), when we multiplied by constructs like 60 s/1 min. The key to unit conversions is to arrange a fraction expressing *the same physical thing* in both the numerator and denominator, just using different units. So we’re looking for equivalent measures. *Most* of the time, one of them will be 1, numerically, as in the following example.
 
-::::{admonition} Example A.10.3
-:class: seealso
+::::{prf:example}
+:enumerator: A.10.3
 :label: ex-a-10-3
 
 We might want to convert the $1.04 \times 10^{20}$ J/year from [Example A.10.2](#ex-a-10-2) into quadrillion Btu per year. We know that 1 Btu is 1,055 J, and that a quadrillion is $10^{15}$. So we arrange the following:
@@ -472,8 +472,8 @@ Finally, units can help guide correct usage of factors in a problem. In [Example
 
 But what if we are faced with a problem whose application is not as apparent?[^35] Let’s explore how this might go in a less familiar setting.
 
-::::{admonition} Example A.10.4
-:class: seealso
+::::{prf:example}
+:enumerator: A.10.4
 :label: ex-a-10-4
 
 For some inexplicable reason, you put a brick in the refrigerator, which is $20^{\circ}\mathrm{C}$ colder than the brick is, initially, and want to find out how long it will take for the brick to cool off. The brick has a mass of 2.5 kg, will dump its heat into the refrigerator at a rate of 10 W (10 J/s), and has a specific heat capacity of 1,000 $\mathrm{J/kg}/^{\circ}\mathrm{C}$.[^36] So you feel overwhelmed by lack of familiarity, right? Good, because the units are here to help.
@@ -499,8 +499,8 @@ At this point, we could create our own formula based on requiring the units to w
 
 We will do one more example in an unfamiliar context, this time involving some ambiguity that your wits can help resolve.
 
-::::{admonition} Example A.10.5
-:class: seealso
+::::{prf:example}
+:enumerator: A.10.5
 :label: ex-a-10-5
 
 An outer wall on a sealed brick building measures 5 m long and 2.5 m high, having a thickness of 0.1 m. You are asked how fast heat (thermal energy) is being lost through the wall.[^37] It is $20^{\circ}\mathrm{C}$ warmer inside the wall than it is outside, and you are told that brick has a thermal conductivity of 0.6 $\mathrm{W/m}/^{\circ}\mathrm{C}$.[^38] Thermal what? But don’t panic.

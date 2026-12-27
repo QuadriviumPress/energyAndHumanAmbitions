@@ -22,4 +22,4 @@ npm run check
 
 ## Presentation gap
 
-Examples and definitions are numbered `{admonition}` boxes. Problems are a Markdown ordered list, not `{exercise}` directives. The source's box numbering is kept until a later presentation pass.
+Worked examples use `{prf:example}` with source numbers and labels. Definitions remain numbered callouts. Keep the ordered problem lists and their original numbering.

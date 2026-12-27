@@ -5,7 +5,7 @@ label: ch-8
 ---
 
 :::{figure} ../images/art-p140-1.jpg
-:alt: Chapter opening illustration
+:alt: Parallel oil pipelines stretch across the Alaskan landscape toward a distant gas flare.
 
 Oil pipelines and gas flaring on the Alaskan tundra at Prudhoe Bay. A drill rig fades into the fog at top center. Note the optical illusion that makes the photo’s bottom border look crooked! Photo credit: Tom Murphy
 :::
@@ -28,7 +28,7 @@ In order to frame just how important fossil fuels are and have been, we again ta
 The result may have greater impact if you are an active participant in its creation. So get some paper, the back of an envelope, or something. Draw a horizontal axis as a timeline. Label the left edge as –10,000 years (past). The right edge is +10,000 years (future). The middle is 0 (now; see the example in the margin). The vertical axis represents global energy production, on a linear scale. For ages, this was too tiny to see poking up above the floor. Only about 200 years ago did it become visible. So for the first 98% of the way from -10,000 to 0, draw a line hugging the floor. In the last 200 years, energy usage has increased exponentially.[^1] So draw a smooth curve connecting the previous line into a steep rise at present (middle of the plot), using much or all of the available vertical space.
 
 :::{figure} ../images/art-p141-1.svg
-:alt: Chapter opening illustration
+:alt: On a ten-thousand-year time scale the curve stays near the baseline until a steep rise close to the present.
 :::
 
 What emerges is the classic “hockey stick” plot that applies to many physical attributes of our world: population, carbon dioxide, temperature, and—in the present case—energy use. In the long flat portion of the plot, our energy came from firewood and muscle (both animal and human labor). But the sudden transformative rise is really a story of fossil fuels. Even today, having added hydroelectric, nuclear, solar, wind, geothermal, and tidal power to the mix, fossil fuels still account for over 80% of the total.[^2]

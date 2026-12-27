@@ -5,7 +5,7 @@ label: ch-17
 ---
 
 :::{figure} ../images/art-p320-1.jpg
-:alt: Chapter opening illustration
+:alt: Columns of green digits and symbols fill a black screen.
 
 Imagery from the groundbreaking movie *The Matrix*, by J. Rue.
 :::

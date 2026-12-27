@@ -5,7 +5,7 @@ label: ch-5
 ---
 
 :::{figure} ../images/art-p094-1.png
-:alt: Chapter opening illustration
+:alt: Battery cells, a nutrition label and an appliance energy label show different ways of reporting energy.
 
 Energy units from everyday life. Clockwise from upper left: a utility bill (kWh and Therms); a hot water heater label (Btu/hr); EnergyGuide for same hot water heater (Therms); U.S. nutrition label for peanut butter (Calories; should be kcal); a German nutrition label for Nutella (kJ, kcal); and rechargeable AA batteries (2200 mAh, 1.2 V).
 :::
@@ -51,8 +51,8 @@ Joule (J). Thus, the application of 1 N of force across a distance of 1 m consti
 | 1 hour freeway drive | 250 MJ |
 :::
 
-::::{admonition} Example 5.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.1.1
 :label: ex-5-1-1
 
 Several examples[^3] illustrate force times distance, the first two amounting to one Joule of energy:
@@ -137,8 +137,8 @@ A decent way to conceptualize energy conservation is to think of it as the *mone
 
 [Example 5.2.1](#ex-5-2-1) traces a few familiar energy conversions, and [Figure 5.1](#fig-5-1) provides an example illustration. A more encompassing narrative connecting cosmic sources to daily use is provided in [Sec. D.2.2](#sec-d-2-2) (p. 408).
 
-::::{admonition} Example 5.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.2.1
 :label: ex-5-2-1
 
 Various illustrative examples:
@@ -200,8 +200,8 @@ One Watt is simply one Joule per second.
 
 While energy is the capacity to do work, it says nothing about how quickly that work might be accomplished. Power addresses the *rate* at which energy is expended. [Figure 5.2](#fig-5-2) provides a sense of typical power levels of familiar animals and appliances.
 
-::::{admonition} Example 5.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.3.1
 :label: ex-5-3-1
 
 Lifting a 10 kg box, whose weight is therefore about 100 N, through a vertical distance of 2 m requires about 200 J of energy. If performed in one second, the task requires 200 W (200 Joules in one second). Stretching the same task out over four seconds requires only 50 W.
@@ -263,8 +263,8 @@ It may help to think of the sequence: kilowatt $\times$ hour; $\mathrm{kW}\times
 
 :::
 
-::::{admonition} Example 5.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.4.1
 :label: ex-5-4-1
 
 Let’s say you plug in a space heater rated at 1,000 W (1 kW) and run it for one hour. Congratulations—you’ve just spent 1 kWh.
@@ -287,8 +287,8 @@ If you ever hear someone say “kilowatts per hour,” it’s likely a mistake,[
 
 One tendency some people have is to mix up kW and kWh.[^11] Kilowatts is a unit of *power*, or how fast energy is being used. Think of it like a speedometer: how fast are you moving (through space or energy)? Kilowatt-hours is a multiplication of power times time, becoming an *energy*. It’s more like the odometer: how much have you accumulated (distance or energy)? Just like distance is rate (speed) times time, energy is rate (power) times time.
 
-::::{admonition} Example 5.4.2
-:class: seealso
+::::{prf:example}
+:enumerator: 5.4.2
 :label: ex-5-4-2
 
 We will explore kWh using a light bulb for an example. Let’s say the light bulb is labeled as 100 W.[^12] How much energy does it use?
@@ -325,7 +325,7 @@ This might win the prize for the dumbest convention in science: never define a u
 :::
 
 :::{figure} ../images/art-p100-1.svg
-:alt: Chapter opening illustration
+:alt: A cubic centimeter of water at 20 degrees Celsius has a mass of one gram. The diagram adds 50 calories, equivalent to 209 joules.
 :::
 
 :::{figure} ../images/fig-5-3.svg
@@ -336,8 +336,8 @@ This might win the prize for the dumbest convention in science: never define a u
 Following the definition of a calorie, adding 50 cal to one gram of water raises its temperature by $50^{\circ}\mathrm{C}$.
 :::
 
-::::{admonition} Example 5.5.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.5.1
 :label: ex-5-5-1
 
 To change 30 mL (30 g) of water by $5^{\circ}\mathrm{C}$ requires 150 cal, or a little over 600 J.
@@ -359,8 +359,8 @@ No deep significance attaches to the fact that 1 cal happens to equate to 4.184 
 
 Two examples will help cement use of the kcal (a more useful scale in this class than the much smaller calorie).
 
-::::{admonition} Example 5.5.2
-:class: seealso
+::::{prf:example}
+:enumerator: 5.5.2
 :label: ex-5-5-2
 
 A typical diet amounts to a daily intake of about 2,000 kcal of food energy. If you think about it, 2,000 kcal/day is a *power* (energy per time). We can convert to Watts by changing kcal to J and one day to seconds. 2,000 kcal is 8.368 MJ. One day has 86,400 seconds. The division of the two is very close to 100 W.[^16]
@@ -369,8 +369,8 @@ A typical diet amounts to a daily intake of about 2,000 kcal of food energy. If 
 
 A second example hews closely to the definition of the kcal: heating water.
 
-::::{admonition} Example 5.5.3
-:class: seealso
+::::{prf:example}
+:enumerator: 5.5.3
 :label: ex-5-5-3
 
 Let’s say you want to heat a half-liter (0.5 kg) of water from room temperature $(20^{\circ}\mathrm{C})$ to boiling $(100^{\circ}\mathrm{C})$. Since each kcal can heat 1 kg by $1^{\circ}\mathrm{C}$, that same energy will raise our half-kg by $2^{\circ}\mathrm{C}$.[^17] So raising the temperature by $80^{\circ}\mathrm{C}$ will require 40 kcal, or 167 kJ.
@@ -425,8 +425,8 @@ The U.S. uses about 100 quads per year. Since a year is about $3.16\times 10^{7}
 
 ::::
 
-::::{admonition} Example 5.6.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.6.1
 :label: ex-5-6-1
 
 For appliances characterized by Btu/hr, we can relate to power in Watts via 1 Btu/hr as 1,055 J per 3,600 s, working out to 0.293 W.
@@ -464,8 +464,8 @@ The Therm is partly adopted for the near-convenience that 100 cubic feet of natu
 
 ::::
 
-::::{admonition} Example 5.7.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.7.1
 :label: ex-5-7-1
 
 It might take approximately 10,000 kcal of energy[^27] to heat a fresh infusion of cold water into a hot water heater tank. How many Therms is this?
@@ -532,8 +532,8 @@ Current, $I$, is in Amps, and voltage, $V$ is in Volts.
 
 ::::
 
-::::{admonition} Example 5.8.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.8.1
 :label: ex-5-8-1
 
 Households in the U.S. often have circuit breakers allowing maximum currents of 15 or 20 Amps for regular power outlets. At a voltage of 120 V,[^30] this corresponds to a maximum power of 1,800 W or 2,400 W, respectively.[^31]
@@ -542,8 +542,8 @@ Households in the U.S. often have circuit breakers allowing maximum currents of 
 
 Finally, we are in a position to understand how much energy a battery will hold. Batteries are rated by two numbers: voltage, and charge capacity. Since current is charge per time, multiplying current and time results in just charge.[^32] Therefore, charge capacity in batteries is characterized as Amp-hours (Ah) or milli-amp-hours (mAh). Since Amps times Volts is Watts ([Eq. 5.2](#eq-5-2)), Amp-hours times Volts is Watt-hours, a familiar unit of energy from [Section 5.4](#sec-5-4).
 
-::::{admonition} Example 5.8.2
-:class: seealso
+::::{prf:example}
+:enumerator: 5.8.2
 :label: ex-5-8-2
 
 A typical 9-volt battery has a capacity of 500 mAh. How much energy is this?
@@ -577,8 +577,8 @@ One **electron-volt** is the energy associated with pushing one fundamental unit
 
 The electron-volt, at $1.6 \times 10^{-19}$ J, is a tiny amount of energy. But it’s just the right level for describing energetic processes for individual atoms.
 
-::::{admonition} Example 5.9.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.9.1
 :label: ex-5-9-1
 
 When 12 grams of carbon (one mole, or $6\times 10^{23}$ atoms[^35]) reacts with oxygen to form CO$_{2}$, about 394 kJ of energy is released.[^36] How much energy is this *per carbon atom* in electron-volts?
@@ -612,8 +612,8 @@ where $h = 6.626 \times 10^{-34}$ J $\cdot$ s is Planck’s constant and $c \app
 
 ::::
 
-::::{admonition} Example 5.10.1
-:class: seealso
+::::{prf:example}
+:enumerator: 5.10.1
 :label: ex-5-10-1
 
 Visible light has a wavelength of 0.4–0.7 $\mu \mathrm{m}$,[^39] corresponding to 2.8–$5.0\times 10^{-19}$ J for each photon.
@@ -636,8 +636,8 @@ E_{\mathrm{eV}}= \frac{1.24}{\lambda (\mu \mathrm{m})}
 
 ::::
 
-::::{admonition} Example 5.10.2
-:class: seealso
+::::{prf:example}
+:enumerator: 5.10.2
 :label: ex-5-10-2
 
 The red-end of the visible spectrum, around 0.7 $\mu \mathrm{m}$, corresponds to photon energies around 1.8 eV, while the blue-end, around 0.4 $\mu \mathrm{m}$, corresponds to 3.1 eV.
@@ -658,7 +658,7 @@ Students may wish to see a master table of conversions between all the units dis
 3. This would be a fantastic opportunity for you to design and populate your *own* master conversion table. Then you’ll really own it.
 
 :::{figure} ../images/art-p106-1.svg
-:alt: Chapter opening illustration
+:alt: A green speech bubble encourages the reader to make a personal conversion table.
 :::
 
 (sec-5-12)=

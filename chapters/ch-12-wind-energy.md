@@ -5,7 +5,7 @@ label: ch-12
 ---
 
 :::{figure} ../images/art-p214-1.jpg
-:alt: Chapter opening illustration
+:alt: Rows of wind turbines stand in silhouette on a ridge at sunset.
 
 Photo credit: Tom Murphy
 :::
@@ -37,8 +37,8 @@ The **kinetic energy** of a mass, $m$, moving at velocity, $v$, is
 
 ::::
 
-::::{admonition} Example 12.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 12.1.1
 :label: ex-12-1-1
 
 A 70 kg person walking at a brisk 2 m/s would have a kinetic energy of 140 J.
@@ -54,8 +54,8 @@ For examples like these, framed as statements and not questions, you can practic
 
 Often, we use energy sources to *deliver* kinetic energy, as in moving planes, trains and automobiles.
 
-::::{admonition} Example 12.1.2
-:class: seealso
+::::{prf:example}
+:enumerator: 12.1.2
 :label: ex-12-1-2
 
 A 1,500 kg car moving at freeway speeds (30 m/s) has a kinetic energy around 675 kJ.
@@ -195,8 +195,8 @@ have never met something so fast before. For a modern derivation of the Betz lim
 
 :::
 
-::::{admonition} Example 12.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 12.2.1
 :label: ex-12-2-1
 
 How much power could you expect a small (4 m *diameter*) 3-blade wind turbine situated atop your house to deliver in a respectable 5 m/s breeze?

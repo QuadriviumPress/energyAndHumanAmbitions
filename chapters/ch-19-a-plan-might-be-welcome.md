@@ -5,7 +5,7 @@ label: ch-19
 ---
 
 :::{figure} ../images/art-p348-1.jpg
-:alt: Chapter opening illustration
+:alt: Chess pieces cluster near the center of a board, with a white piece lying on its side.
 
 Uh. Shouldn’t I have more pieces? Photo credit: Tom Murphy
 :::

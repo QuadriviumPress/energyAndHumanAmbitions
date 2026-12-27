@@ -5,7 +5,7 @@ label: ch-7
 ---
 
 :::{figure} ../images/art-p128-1.jpg
-:alt: Chapter opening illustration
+:alt: An oil pumpjack stands in a field with wind turbines in the distance.
 
 An oil pump dominates the foreground, while wind makes a visible presence in the background. Photo credit: Tom Murphy
 :::
@@ -88,8 +88,8 @@ A similar graphic combining some elements of both [Figure 7.1](#fig-7-1) and [Fi
 
 :::
 
-::::{admonition} Example 7.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 7.1.1
 :label: ex-7-1-1
 
 Let’s work through the numbers in [Figure 7.2](#fig-7-2) to elucidate what percentage of residential energy ultimately derives from natural gas. The same technique can be pursued to ask similar questions about any source-to-sector pathway, by incorporating the electricity contribution.

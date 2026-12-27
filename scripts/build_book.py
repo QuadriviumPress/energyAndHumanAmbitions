@@ -262,9 +262,10 @@ def write_file(spec, known, vocab):
     w.emit(FRONT_MATTER.format(title=spec["title"].replace('"', "'"),
                                short=spec["short"].replace('"', "'"),
                                label=spec["label"]))
-    if spec.get("hero"):
+    # This crop repeats two fragments of the preceding paragraph.
+    if spec.get("hero") and spec["hero"] != "art-p248-1.svg":
         w.emit(f":::{{figure}} ../images/{spec['hero']}")
-        w.emit(":alt: Chapter opening illustration")
+        w.emit(":alt: " + emit.FIGURE_ALT.get(spec["hero"], "Chapter opening illustration"))
         if spec.get("hero_credit"):
             w.emit()
             w.emit(w.text(spec["hero_credit"]))

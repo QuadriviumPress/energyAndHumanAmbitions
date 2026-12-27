@@ -5,7 +5,7 @@ label: ch-6
 ---
 
 :::{figure} ../images/art-p110-1.jpg
-:alt: Chapter opening illustration
+:alt: A steam locomotive and its tender stand on a railway track.
 
 A locomotive engine as an example heat engine. Photo credit: South Australian Government Photographer.
 :::
@@ -28,8 +28,8 @@ Like the previous chapter, this topic represents a slight detour from the book�
 
 Before diving in to thermal issues, let’s do a quick run-down of the various ways we can generate heat.
 
-::::{admonition} Example 6.1.1 — Ways to Generate Heat
-:class: seealso
+::::{prf:example} Ways to Generate Heat
+:enumerator: 6.1.1
 :label: ex-6-1-1
 
 Roughly arranged according to degree of sophistication:
@@ -79,8 +79,8 @@ First, we’ll connect a basic thermal concept to something we already covered i
 
 Knowing the specific heat capacity of a substance allows us to compute how much energy it will take to raise its temperature. A useful and approximate guideline is to treat water as 4,000 $\mathrm{J/kg}/^{\circ}\mathrm{C}$ and *all other stuff* (air, furniture, walls) as 1,000 $\mathrm{J/kg}/^{\circ}\mathrm{C}$. Mixtures, like food, might be somewhere between, at 2,000–3,500, due to high water content. If in doubt, 1,000 $\mathrm{J/kg}/^{\circ}\mathrm{C}$ is never going to be *too* far off. For estimation purposes, deviate from this only for high water-content[^4] or for metals.[^5]
 
-::::{admonition} Example 6.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 6.2.1
 :label: ex-6-2-1
 
 A 2,000 kg pick-up truck is transporting a one-cubic-meter container of water. How much energy will it take to raise the temperature of the whole ensemble by $5^{\circ}\mathrm{C}$?
@@ -91,8 +91,8 @@ A cubic meter of water (1,000 L) is 1,000 kg and has a heat capacity around 4,00
 
 To perform computations using specific heat capacity, try an intuitive approach rather than some algorithmic formula.[^7] The following should just make a lot of sense to you, and can guide how to put the pieces together: it takes *more energy* to heat a *larger* mass **or** to raise the temperature by a *larger* amount. It’s all proportional. The units also offer a hint. To go from specific heat capacity in $\mathrm{J/kg}/^{\circ}\mathrm{C}$ to energy in J, we need to multiply by a mass and by a temperature change.
 
-::::{admonition} Example 6.2.2
-:class: seealso
+::::{prf:example}
+:enumerator: 6.2.2
 :label: ex-6-2-2
 
 To compute the amount of energy it will take to heat a 30 kg piece of furniture[^8] by $8^{\circ}\mathrm{C}$, we will multiply the specific heat capacity by the mass—to capture the “more mass” quality—and then multiply by the temperature change—to reflect the “more temperature change” element. In this case, we get 240 kJ.
@@ -112,8 +112,8 @@ When it comes to heating (or cooling) a home, we might care about two things:
 
 The first depends on how much stuff is in the house,[^10] how much $\Delta T$ you want to impart, and how much power is available to create[^11] the heat. The energy required is mass times $\Delta T$ times the catch-all 1,000 $\mathrm{J/kg}/^{\circ}\mathrm{C}$ specific heat capacity. The time it takes is then the energy divided by the available power.
 
-::::{admonition} Example 6.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 6.3.1
 :label: ex-6-3-1
 
 How long will it take to heat up the interior of a mobile home from $0^{\circ}\mathrm{C}$ to $20^{\circ}\mathrm{C}$ using two 1,500 W space heaters? We’ll assume that we must heat up about 6,000 kg of mass.[^12]
@@ -151,8 +151,8 @@ The numbers used to characterize heat loss properties of walls and windows are c
 
 :::
 
-::::{admonition} Example 6.3.2
-:class: seealso
+::::{prf:example}
+:enumerator: 6.3.2
 :label: ex-6-3-2
 
 Let’s compare the requirements to keep three different houses at $20^{\circ}\mathrm{C}$ while the temperature outside is $0^{\circ}\mathrm{C}$ (freezing point). The first is a snugly-built house as described in [Box 6.1](#box-6-1), where we round the heat loss rate to a more convenient 75 $\mathrm{W}/^{\circ}\mathrm{C}$. We’ll then imagine a decently built house at 150 $\mathrm{W}/^{\circ}\mathrm{C}$, and a more typical[^15] house at 300 $\mathrm{W}/^{\circ}\mathrm{C}$.
@@ -199,8 +199,8 @@ A **heat engine** is loosely defined as any system that turns heat, or thermal e
 
 ::::
 
-::::{admonition} Example 6.4.1 — Example heat engines
-:class: seealso
+::::{prf:example} Example heat engines
+:enumerator: 6.4.1
 :label: ex-6-4-1
 
 when heat drives motion.
@@ -258,8 +258,8 @@ is a measure of how many ways a system might be organized at the microscopic lev
 
 This definition may be an obscure disappointment to those expecting entropy to be defined as a measure of *disorder*.[^26] Consider a gas maintained at constant pressure, volume, and temperature—thus fixing the total energy in the gas. The atoms/molecules comprising the gas can arrange into a staggeringly large number of configurations: any number of positions, velocities, rotational speeds and axis orientations, or vibrational states of each molecule, for instance—all while keeping the same overall energy.
 
-::::{admonition} Example 6.4.2
-:class: seealso
+::::{prf:example}
+:enumerator: 6.4.2
 :label: ex-6-4-2
 
 To illustrate, consider a tiny system containing 3 molecules labeled A, B, and C, having a total energy of 6 units split
@@ -276,8 +276,8 @@ between them in some way. They can all have exactly 2.0 units of energy apiece, 
 A box containing 4 atoms or molecules of one type (white) and 4 of another type (red) has many more configurations available (number in parentheses) when species are equally distributed so that left and right sides both have two of each. Entropy is related to the number of ways a system can distribute itself (at the same energy level), acting to favor disordered mixing over (improbable) orderly separation.
 :::
 
-::::{admonition} Example 6.4.3
-:class: seealso
+::::{prf:example}
+:enumerator: 6.4.3
 :label: ex-6-4-3
 
 To better elucidate the connection between entropy and disorder, imagine a box of air, containing both $\mathrm{N}_{2}$ and O$_{2}$ molecules. As [Figure 6.3](#fig-6-3) illustrates, a thoroughly-mixed arrangement has a larger number of possible configurations, thus the highest entropy. Nature does not give rise to spontaneous organization in a closed system.[^28]
@@ -387,8 +387,8 @@ Now we are in a position to ask what fraction of $\Delta Q_{\mathrm{h}}$ can be 
 
 The second step applies conservation of energy: $\Delta Q_{\mathrm{h}}= \Delta Q_{\mathrm{c}}+ \Delta W$.
 
-::::{admonition} Example 6.4.4 — Actual Efficiency
-:class: seealso
+::::{prf:example} Actual Efficiency
+:enumerator: 6.4.4
 :label: ex-6-4-4
 
 If a heat engine is observed to remove 30 J from the hot bath and deposit 20 J into the cold bath, as in [Figure 6.4](#fig-6-4), what is the efficiency of this heat engine in producing useful work?
@@ -441,24 +441,24 @@ that $T(\mathrm{K}) \approx T(^{\circ}\mathrm{C}) + 273$.
 
 where we have designated $\Delta T = T_{\mathrm{h}}-T_{\mathrm{c}}$ as the temperature difference between hot and cold baths. A major takeaway is that efficiency improves as $\Delta T$ gets bigger, and becomes vanishingly small for small values of $\Delta T$.
 
-::::{admonition} Example 6.4.5
-:class: seealso
+::::{prf:example}
+:enumerator: 6.4.5
 :label: ex-6-4-5
 
 If operating between a hot bath at 800 K and ambient temperature around 300 K,[^35] a heat engine could produce a maximum efficiency of 62.5%.
 
 ::::
 
-::::{admonition} Example 6.4.6
-:class: seealso
+::::{prf:example}
+:enumerator: 6.4.6
 :label: ex-6-4-6
 
 A heat engine operating between boiling and freezing water has $T_{\mathrm{h}}\approx 373$ K and $\Delta T = 100$ K, for a maximum possible efficiency of $\epsilon _{\max}= 0.268$, or 26.8%.
 
 ::::
 
-::::{admonition} Example 6.4.7
-:class: seealso
+::::{prf:example}
+:enumerator: 6.4.7
 :label: ex-6-4-7
 
 A heat engine operating between human skin temperature at $35^{\circ}\mathrm{C}$ and ambient temperature at $20^{\circ}\mathrm{C}$ has a maximum efficiency of $\epsilon _{\max}= 15/308 \approx 0.05$, or 5%.
@@ -536,8 +536,8 @@ relations.
 
 These look a lot like [Eq. 6.9](#eq-6-9), but *turned upside down*. The maximum efficiencies can be larger than unity![^42]
 
-::::{admonition} Example 6.5.1
-:class: seealso
+::::{prf:example}
+:enumerator: 6.5.1
 :label: ex-6-5-1
 
 What is the limit to efficiency of maintaining a freezer at $-10^{\circ}\mathrm{C}$ in a room of $20^{\circ}\mathrm{C}$?
@@ -546,8 +546,8 @@ First, we express the temperatures in Kelvin: $T_{\mathrm{c}}\approx 263$ K and 
 
 ::::
 
-::::{admonition} Example 6.5.2
-:class: seealso
+::::{prf:example}
+:enumerator: 6.5.2
 :label: ex-6-5-2
 
 What is the limit to efficiency of keeping a home interior at $20^{\circ}\mathrm{C}$ when it is $-10^{\circ}\mathrm{C}$ outside?
@@ -573,8 +573,8 @@ Maybe the situation can be compared more understandably to money transfers, wher
 
 In the case of heating, it is worth comparing the output of a heat pump to the application of direct heat. Let’s revisit the scenarios explored in [Section 6.3](#sec-6-3).
 
-::::{admonition} Example 6.5.3
-:class: seealso
+::::{prf:example}
+:enumerator: 6.5.3
 :label: ex-6-5-3
 
 If a house’s thermal performance is 150 $\mathrm{W}/^{\circ}\mathrm{C}$ and we want to maintain $20^{\circ}\mathrm{C}$ inside while the outside temperature is a frigid $-20^{\circ}\mathrm{C}$, we would need to supply 6,000 W of energy[^46] to the home in the form of burning fuel (natural gas, propane, firewood) or electricity for direct-heating application.[^47]
@@ -614,8 +614,8 @@ COP = \epsilon _{\mathrm{heat}}.
 Typical heat pump energy label in the U.S., showing an EER around 21 and a HSPF around 11. From U.S. DoE.
 :::
 
-::::{admonition} Example 6.5.4 — COP Example
-:class: seealso
+::::{prf:example} COP Example
+:enumerator: 6.5.4
 :label: ex-6-5-4
 
 Using the red numbers in [Figure 6.5](#fig-6-5), we can compute $\epsilon _{\mathrm{heat}}$, the COP, and then determine the minimum $T_{\mathrm{c}}$ theoretically permissible (resulting in maximum possible efficiency) if $T_{\mathrm{h}}= 300$ K.[^49]
@@ -650,8 +650,8 @@ or the converse
 
 ::::
 
-::::{admonition} Example 6.5.5 — EER Example
-:class: seealso
+::::{prf:example} EER Example
+:enumerator: 6.5.5
 :label: ex-6-5-5
 
 Using the red numbers in [Figure 6.5](#fig-6-5), we can compute $\epsilon _{\mathrm{cool}}$, the EER, and then determine the maximum $T_{\mathrm{h}}$ theoretically permissible (resulting in maximum possible efficiency) given a target $T_{\mathrm{c}}$ of 260 K, as we might find in a freezer.
@@ -686,8 +686,8 @@ or the converse
 
 ::::
 
-::::{admonition} Example 6.5.6 — HSPF Example
-:class: seealso
+::::{prf:example} HSPF Example
+:enumerator: 6.5.6
 :label: ex-6-5-6
 
 Using the red numbers in [Figure 6.5](#fig-6-5), we can compute $\epsilon _{\mathrm{heat}}$ and the HSPF.

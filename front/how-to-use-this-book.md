@@ -70,7 +70,7 @@ The graphic below reflects all chapters by page count,[^11] suggesting a few dif
 core message can also be picked out based on the guide below. The book has a definite quantitative slant, so it will not be possible to avoid math-laden sections completely, but the guide can help find the less numerically intense sections. Finally, different class formats might take various routes through the material, as suggested below.
 
 :::{figure} ../images/art-p012-1.svg
-:alt: Illustration from the original text
+:alt: A matrix of course plans and topics uses blue cells to show which chapters each route includes.
 :::
 
 ## Acknowledgments

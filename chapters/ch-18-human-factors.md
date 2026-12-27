@@ -5,7 +5,7 @@ label: ch-18
 ---
 
 :::{figure} ../images/art-p336-1.jpg
-:alt: Chapter opening illustration
+:alt: A line of Easter Island statues stands in silhouette beneath sunlit clouds.
 
 Easter Island stands as a testament to humans’ ability to do really dumb things, like cutting every tree on the island. Who cut down the last one? Photo by Sophie Hurel.
 :::
@@ -174,8 +174,8 @@ Recall from [Sec. 14.3.1](#sec-14-3-1) (p. 241) that the EROEI, or energy return
 Energy “payback” time for 30 year resource with EROEI of 6:1.
 :::
 
-::::{admonition} Example 18.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 18.3.1
 :label: ex-18-3-1
 
 If a solar panel has an EROEI of 6:1, that “1” unit has to be paid *up front*, even though ultimately the panel will more than pay for itself, energetically. How many years of the panel’s energy needs to be available up front if the panel lasts 30 years in the sun?[^22]
@@ -186,8 +186,8 @@ The 6 in the EROEI figure relates to the total output of the resource. So we equ
 
 As another example, development of a resource that will last 40 years and whose EROEI is 10:1 will require 4 years of its energy output ahead of time[^23] to bring it to fruition.
 
-::::{admonition} Example 18.3.2
-:class: seealso
+::::{prf:example}
+:enumerator: 18.3.2
 :label: ex-18-3-2
 
 In order to replace the current 15 $\mathrm{TW}$[^24] now derived from fossil fuels with a renewable resource whose lifetime is 40 years and EROEI is 10:1,[^25] what options might you suggest for diverting the 15 TW into construction and how long would it take under those options?

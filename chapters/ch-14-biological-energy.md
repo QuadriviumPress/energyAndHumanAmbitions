@@ -5,7 +5,7 @@ label: ch-14
 ---
 
 :::{figure} ../images/art-p258-1.jpg
-:alt: Chapter opening illustration
+:alt: Green corn plants fill a field beneath a blue sky.
 
 Photo Credit: Rudy and Peter Skitterians.
 :::
@@ -82,8 +82,8 @@ The potato plant in [Box 14.2](#box-14-2).
 
 Biological mass, or biomass, has long been utilized to supplement our energy needs, via controlled use of fire starting hundreds of thousands of years ago. Burning wood or other plant matter, and in some places dried animal feces[^6] counts as utilization of biomass. Wood provides about 4 kcal of energy per gram when burned, or about 16 MJ/kg—much like proteins or carbohydrates[^7] in our diet. Burning of biomass is most typically used for heating and cooking within individual homes.
 
-::::{admonition} Example 14.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 14.2.1
 :label: ex-14-2-1
 
 A 10 kg bundle of dry firewood is used to heat a home that requires 4,000 W to stay warm. How long will the wood last?[^8]
@@ -178,8 +178,8 @@ EROEI (sometimes just EROI) is one level above *efficiency*. Efficiency asks how
 
 By and large, energy does not come for free. Oil has to be actively drilled; hydroelectricity requires construction of a dam; solar panels are fabricated in an industrial process requiring energy input. So the question is: how much energy do we *get out* compared to the amount we had to *put in*? If we extract less energy than we invest, we *lose* net energy and probably should not bother.[^20] If we only get a little more out, we still may question the investment.
 
-::::{admonition} Example 14.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 14.3.1
 :label: ex-14-3-1
 
 Let’s say an oil drilling operation uses petroleum products (like gasoline) as its only energy input for drilling and extracting oil. In one year, the operation pumps 12,000 barrels of oil, and in the effort uses 800 barrels of oil as energy input. What is the EROEI?
@@ -215,8 +215,8 @@ If life were a video game, we would look at [Table 14.1](#tab-14-1), decide that
 
 For resources whose energy investment is mostly up-front, before production begins, the resulting EROEI depends critically on *how long* the resource will provide energy. After all, the energy return gets larger the longer the facility can operate, while the investment part may be essentially done and unchanging. It can be difficult to predict how long a resource will last, which is part of why EROEI estimates are just that: approximate guidelines.
 
-::::{admonition} Example 14.3.2
-:class: seealso
+::::{prf:example}
+:enumerator: 14.3.2
 :label: ex-14-3-2
 
 Let’s say a particular wind turbine achieves a 20:1 EROEI after operating for a 40 year lifetime. How many years-worth of its energy output went into constructing and installing it?
@@ -229,8 +229,8 @@ in 2 years, therefore taking two years to produce as much as went into its manuf
 
 In a self-supporting sense[^23] the *net* energy is $x - 1$ for an EROEI of $x$:1. In other words, an EROEI of 1.25:1 only “really” produces 0.25 units of exportable energy for every one unit invested, if that one invested unit *comes from* the 1.25 units extracted in a closed system. In this case, for every one unit netted,[^24] 4 units went in and 5 came out—only 1 of the 5 free and clear.
 
-::::{admonition} Example 14.3.3
-:class: seealso
+::::{prf:example}
+:enumerator: 14.3.3
 :label: ex-14-3-3
 
 A self-contained operation to produce ethanol manages to only use its own ethanol to run the entire operation of growing, harvesting, and processing the crops to produce ethanol. In one year, the operation produced a total of 250,000 L of ethanol at an EROEI of 1.25:1. How much ethanol were they able to export/sell from the operation?
@@ -241,8 +241,8 @@ The 1.25 number is associated with *total* production, which is 250,000 L in thi
 
 Low EROEI cuts into the effective available resource, demanding investment of precious energy. As conventional resources are exhausted, forcing us to lower-EROEI deposits, even if we keep up with energy demand in absolute terms,[^25] the net energy available will decline as a greater fraction of the harvest must go back into extraction.
 
-::::{admonition} Example 14.3.4
-:class: seealso
+::::{prf:example}
+:enumerator: 14.3.4
 :label: ex-14-3-4
 
 What would have happened to an early agricultural society if the EROEI of growing food[^26] slipped below 1:1, if all of the energy used to harvest the food came from workers and animals fed by the same food?

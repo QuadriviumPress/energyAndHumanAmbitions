@@ -5,7 +5,7 @@ label: ch-4
 ---
 
 :::{figure} ../images/art-p078-1.jpg
-:alt: Chapter opening illustration
+:alt: A blue and white Earth rises above the gray lunar horizon in the blackness of space.
 
 Photo credit: NASA/Bill Anders from Apollo 8 [[22](#ref-22)].
 :::

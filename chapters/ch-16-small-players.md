@@ -5,7 +5,7 @@ label: ch-16
 ---
 
 :::{figure} ../images/art-p306-1.jpg
-:alt: Chapter opening illustration
+:alt: Glowing red lava flows through cracks in a dark volcanic landscape.
 
 Lava seeping along east of Pu’u ’O’o crater in Hawaii as an evident display of geothermal energy. Photo Credit: Tom Murphy
 :::
@@ -169,7 +169,7 @@ The moon (pictured closer here to fit on page) raises bulges on the near and far
 :::
 
 :::{figure} ../images/art-p311-1.svg
-:alt: Chapter opening illustration
+:alt: An arrow points toward the Moon, which would lie ten times farther away at the scale of the Earth drawing.
 :::
 
 The earth rotates “under” these bulges, since the bulges point along the Earth–Moon axis and take a month to make a complete revolution in space, while the earth rotates once per day. At a fixed position on Earth, then, the experience is two high tides and two low tides each day.[^18] As the tide comes in and flows out, friction between land and water results in energy dissipation, to the tune of 3 TW.[^19]
@@ -186,8 +186,8 @@ P = \epsilon \frac{\Delta E}{\Delta t} = \frac{\epsilon mg\frac{h}{2}}{\Delta t}
 
 where $g \approx 10 \mathrm{m/s}^{2}$ is the acceleration due to gravity and $\epsilon$ is the efficiency of converting gravitational energy into electrical energy.
 
-::::{admonition} Example 16.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 16.2.1
 :label: ex-16-2-1
 
 The Rance tidal capture station in France has a capture area of $A = 22.5 \mathrm{km}^{2}$, and a height capacity of 8 m. If operating off of a 7 m high tide and draining for 6 hours, what is the expected power delivered at an efficiency of 90% (as is typical for hydroelectric power)?
@@ -223,8 +223,8 @@ So we still have the quadratic dependence on rotor radius and the crucial cubic 
 
 One problem is that the giant land-based wind turbines whose rotors move at high speeds relative to the wind would not be practical in water, so individual units would more likely be on the ten-meter scale and not a 100-meter scale. Individual rotors would therefore likely generate a few hundred kilowatts apiece, requiring thousands of rotors to make up a typical 1 GW power plant output.
 
-::::{admonition} Example 16.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 16.3.1
 :label: ex-16-3-1
 
 A 10 m diameter rotor sits in a brisk 2 m/s current. At an efficiency of 50% (similar to wind), how much power would the turbine deliver?
@@ -314,8 +314,8 @@ here on for our rough analysis, but it should be borne in mind that larger wave 
 
 But what we care about, in the end, is how much *total* power the waves can deliver: how many terawatts? So we need to multiply the wave $P/\ell$ value by a length along the wave, or a shoreline length.
 
-::::{admonition} Example 16.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: 16.4.1
 :label: ex-16-4-1
 
 How much wave power arrives on the U.S. Pacific coast if the whole coastline is experiencing 1 m amplitude waves at a

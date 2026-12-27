@@ -5,7 +5,7 @@ label: ch-9
 ---
 
 :::{figure} ../images/art-p164-1.jpg
-:alt: Chapter opening illustration
+:alt: Elephants walk in silhouette against a low sun.
 
 Elephants doing their best. Photo courtesy of O’Connell & Rodwell.
 :::
@@ -40,8 +40,8 @@ Of chief interest in [Table 9.1](#tab-9-1) for this chapter are the last two col
 
 While all forms produce a mass ratio of ***approximately* 3 units of** CO$_{2}$ **for every unit of fossil fuels**, the lower energy density of coal together with its slightly higher mass ratio[^2] make it *more than twice* as carbon-intense as natural gas.
 
-::::{admonition} Example 9.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 9.1.1
 :label: ex-9-1-1
 
 Roughly how much CO$_{2}$ is produced from each full tank of gasoline in a car?
@@ -336,8 +336,8 @@ The **climate sensitivity parameter** connects the amount of warming expected fo
 
 Therefore, our current 2.2 $\mathrm{W/m}^{2}$ of additional (fossil-fuel added) radiative forcing translates[^29] to a $1.7^{\circ}\mathrm{C}$ temperature increase ([Figure 9.10](#fig-9-10)), which is about three times what the non-feedback calculation would provide.
 
-::::{admonition} Example 9.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 9.2.1
 :label: ex-9-2-1
 
 If we double our CO$_{2}$ concentration from pre-industrial levels, what would we expect the temperature increase to be?
@@ -534,8 +534,8 @@ takes about 1,000 times more energy than the atmosphere to heat it up by the sam
 | Ice | 4.9 | 8.8 |
 :::
 
-::::{admonition} Example 9.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: 9.4.1
 :label: ex-9-4-1
 
 We will use the ocean as an example of how to interpret and use [Table 9.7](#tab-9-7). The two numbers tell us what it takes to heat up the ocean per meter of depth and to heat the entire volume.
@@ -548,8 +548,8 @@ Similarly—but without any temperature element—it would take $\sim 49 \times 
 
 We are now in a position to appreciate how long it can take to change temperatures on a planetary scale for a certain imbalance in radiative forcing. If, for instance, the imbalance is 1 $\mathrm{W/m}^{2},$[^55] then Earth receives an extra $5.1 \times 10^{14}$ J each second, or $1.6 \times 10^{22}$ J in a year.[^56] We can compare this annual surplus energy to the values in [Table 9.7](#tab-9-7) to understand how deeply the components would be heated or melted per year for a 1 $\mathrm{W/m}^{2}$ radiative forcing imbalance.
 
-::::{admonition} Example 9.4.2
-:class: seealso
+::::{prf:example}
+:enumerator: 9.4.2
 :label: ex-9-4-2
 
 If we could direct *all* of the annual surplus $1.6 \times 10^{22}$ J arising from a 1 $\mathrm{W/m}^{2}$ imbalance into one component only,[^57] we could ask: to what depth will each component be heated by $1^{\circ}\mathrm{C}$ or melt the ice?
@@ -571,8 +571,8 @@ If the radiative forcing imbalance is larger or smaller than 1 $\mathrm{W/m}^{2}
 
 Likewise, we can explore how long it would take to raise the temperature of *entire* components—or melt *all* of the ice—for an imbalance of 1 $\mathrm{W/m}^{2}$.
 
-::::{admonition} Example 9.4.3
-:class: seealso
+::::{prf:example}
+:enumerator: 9.4.3
 :label: ex-9-4-3
 
 If we could direct *all* of the annual surplus $1.6 \times 10^{22}$ J arising from a 1 $\mathrm{W/m}^{2}$ imbalance into one component only,[^58] we could ask: how much will the temperature rise of the entire body be per year, or how much ice would melt?

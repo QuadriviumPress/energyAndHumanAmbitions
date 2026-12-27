@@ -5,7 +5,7 @@ label: ch-15
 ---
 
 :::{figure} ../images/art-p270-1.jpg
-:alt: Chapter opening illustration
+:alt: Two large cooling towers rise above the trees beyond a field.
 
 Cooling towers of the decommissioned Satsop nuclear power plant in Washington. Photo credit: Tom Murphy
 :::
@@ -37,8 +37,8 @@ By convention, the number of protons is labeled as $Z$ and the number of neutron
 
 Picking carbon as an example, all carbon atoms have $Z = 6$: six protons.[^3] Most carbon atoms (98.93%) have $N = 6$, making $A = 12$. But some isotopes carry a different number of neutrons. In natural carbon samples, 1.07% have $N = 7$, making $A = 13$. We label such an isotope as $^{13}\mathrm{C} (A = 13)$, or sometimes $^{13}_{6}\mathrm{C} (A = 13$; $Z = 6)$, or even in some cases the fully-described $^{13}_{6}\mathrm{C}_{7}(A = 13$; $Z = 6$; $N = 7)$. The latter two forms are somewhat redundant—though sometimes appreciated/helpful— because *all* carbon atoms have $Z = 6$, and $N = A - Z$ always. Therefore, $^{13}\mathrm{C}$ says it all, provided you can easily find or remember the $Z$ number for carbon.[^4] The general pattern for an isotope of element X is $^{\mathrm{A}}_{\mathrm{Z}}$X$_{N}$. Other common designations are, for example, C12, C13, U238, or C-12, C-13, U-238 as alternatives to $^{12}\mathrm{C}, ^{13}\mathrm{C}$, and $^{238}$U, respectively.
 
-::::{admonition} Example 15.1.1
-:class: seealso
+::::{prf:example}
+:enumerator: 15.1.1
 :label: ex-15-1-1
 
 Write down all the various ways of designating the isotope of plutonium (Pu; 94 protons) that has mass number $A = 239$.
@@ -77,8 +77,8 @@ Layout of the Chart of the Nuclides, showing positions of naturally occurring nu
 
 [Figure 15.4](#fig-15-4) shows the lower-left corner of the chart in much greater detail.[^5] For each element (horizontal row), properties of all known isotopes are listed—even those that are radioactive and do not persist for even a small fraction of a second before decaying. Stable isotopes are denoted by gray boxes. The mass of each, in atomic mass units (a.m.u.)— defined so that the neutral $^{12}\mathrm{C}$ atom is exactly 12.0000 a.m.u.—is given, and the natural abundance as found on Earth, in percent. The Chart of the Nuclides lets us peak inside the periodic table in great detail, as [Example 15.1.2](#ex-15-1-2) suggests.
 
-::::{admonition} Example 15.1.2
-:class: seealso
+::::{prf:example}
+:enumerator: 15.1.2
 :label: ex-15-1-2
 
 From the Boron row $(Z = 5)$ in [Figure 15.4](#fig-15-4), we can see that 19.9% of boron is found in the form of $^{10}$B, while the other 80.1% is $^{11}$B.
@@ -136,8 +136,8 @@ The **half life** of a nuclide is the time at which the probability of decay rea
 | 246 | 24 | $\sim 1$ | 1/16M |
 :::
 
-::::{admonition} Example 15.2.1
-:class: seealso
+::::{prf:example}
+:enumerator: 15.2.1
 :label: ex-15-2-1
 
 If starting with 16 million separate neutrons, we would expect 8 million to still be present after 10.25 minutes, 4 million after 20.5 minutes, 2 million after 30.75 minutes, and down to 1 million neutrons in 41 minutes.
@@ -201,8 +201,8 @@ Radioactive decays shown as moves on the “chess board” of the Chart of the N
 | $\gamma$ | unchanged | unchanged | unchanged |
 :::
 
-::::{admonition} Example 15.2.2
-:class: seealso
+::::{prf:example}
+:enumerator: 15.2.2
 :label: ex-15-2-2
 
 What will the fate of $^{8}$He be, according to [Figure 15.4](#fig-15-4)?
@@ -254,8 +254,8 @@ When we wind up a mechanized toy, coiling a spring, we put energy into the sprin
 
 ::::
 
-::::{admonition} Example 15.3.1
-:class: seealso
+::::{prf:example}
+:enumerator: 15.3.1
 :label: ex-15-3-1
 
 Since mass and energy are intimately related, it is common to express masses in *energy* terms. How would we express 12.0 a.m.u. in MeV (a unit of energy; see [Sec. 5.9](#sec-5-9); p. 83)?
@@ -333,8 +333,8 @@ traced in [Example 15.3.2](#ex-15-3-2). Because the H nuclide is just a lone pro
 | $^{235}$U | 236.9590 | 235.043920 | 1.915065 | 1783.85 | 7.59 |
 :::
 
-::::{admonition} Example 15.3.2
-:class: seealso
+::::{prf:example}
+:enumerator: 15.3.2
 :label: ex-15-3-2
 
 Following the entry in [Table 15.5](#tab-15-5) for $^{56}$Fe, we first multiply the individual proton, neutron, and electron masses from [Table 15.4](#tab-15-4) by the 26 protons, 30 neutrons, and 26 electrons comprising $^{56}$Fe to get a sum-of-parts value of 56.46340 a.m.u.[^17]
@@ -408,7 +408,7 @@ Fission schematic for $^{235}$U, showing one of many possible outcomes—in this
 :::
 
 :::{figure} ../images/art-p281-1.svg
-:alt: Chapter opening illustration
+:alt: A neutron strikes uranium-235. The nucleus splits into lighter nuclei, releasing additional neutrons and radiation.
 :::
 
 When the nucleus breaks up, the pieces fly out at high speed, carrying kinetic energy that will be deposited in the local material as they bump their way to a halt. Gamma rays[^25] are also released. By catching all of this energetic output, the surrounding material gets very hot and can be used to make steam.
@@ -435,8 +435,8 @@ The math always has to add up: nucleons are not created or destroyed during a fi
 Fission of $^{235}$U (small red square, upper right) tends to produce two neutron-rich fragments. If it split exactly in two, the result would lie at the midpoint of the orange line connecting $^{235}$U to the origin, at the yellow circle. In practice, an equal split is highly unlikely, as one fragment tends to be around $A \sim 95$ and the other around $A \sim 140$, as depicted by the probability histogram in green. The two green stars separated along the orange line represent a more likely outcome for the two fragments. As long as the green stars are located so that the yellow circle is exactly between them, the accounting of proton and neutron number is satisfied. Because the orange line lies to the right of the stable nuclei, the fission products tend to be neutron-rich and undergo a series of radioactive $\beta ^{-}$ decays before reaching stability, which could take a very long time in some cases.
 :::
 
-::::{admonition} Example 15.4.1
-:class: seealso
+::::{prf:example}
+:enumerator: 15.4.1
 :label: ex-15-4-1
 
 If one of the two fragments from the fission of a $^{235}$U nucleus $(Z = 92)$ *after adding* a thermal neutron winds up being $^{90}$Br $(Z = 35)$, what is the other nucleus going to be?
@@ -507,8 +507,8 @@ We now just need to divide by how many grams of “fuel” we supplied, which is
 
 ::::
 
-::::{admonition} Example 15.4.2
-:class: seealso
+::::{prf:example}
+:enumerator: 15.4.2
 :label: ex-15-4-2
 
 Considering that the average American uses energy at a rate of 10,000 W, how much $^{235}$U per year is needed to satisfy this demand for one individual?
@@ -519,8 +519,8 @@ Since we have just computed the energy density of $^{235}$U to be 17 $\times 10^
 
 We can take a graphical shortcut to all of [Section 15.4.3](#sec-15-4-3), which hopefully will tie things together in an instructive way.
 
-::::{admonition} Example 15.4.3
-:class: seealso
+::::{prf:example}
+:enumerator: 15.4.3
 :label: ex-15-4-3
 
 Refer back to [Figure 15.10](#fig-15-10) (and/or [Table 15.5](#tab-15-5)) to see that $^{235}$U has a binding energy of about 7.6 MeV per nucleon. Where we end up, around $A \approx 95$ and $A \approx 140$, the binding energies per nucleon are around 8.7 and 8.4 MeV/nuc at these locations, respectively.
