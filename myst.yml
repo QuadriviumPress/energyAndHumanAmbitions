@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: energy-and-human-ambitions
   title: "Energy and Human Ambitions on a Finite Planet"
@@ -32,17 +34,6 @@ project:
   math:
     # Kept for regenerated content that maps ♂ → \mars (see scripts/mathtext.py).
     '\mars': '\mathrm{Mars}'
-  error_rules:
-    # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-    # page is fine in a browser. Internal links and missing files still fail.
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      # doi.org's citation lookup fails intermittently from CI, and the
-      # failing DOI changes from run to run.
-      severity: ignore
   toc:
     - file: index.md
     - file: front/preface.md
@@ -96,7 +87,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: "Energy and Human Ambitions on a Finite Planet"
   options:
     style: css/custom.css
@@ -108,8 +98,3 @@ site:
   actions:
     - title: Original OER
       url: https://escholarship.org/uc/item/9js5291m
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
