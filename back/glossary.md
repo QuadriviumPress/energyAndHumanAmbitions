@@ -515,7 +515,7 @@ parts per million by mass
 : (ppm$_{\mathrm{m}})$ is a parts per million measure in terms of fractional mass. For instance, a gram is 1 ppm$_{\mathrm{m}}$ of a metric ton (1,000 kg).
 
 parts per million by volume
-: (ppm$_{\mathrm{v}})$ is a parts per million measure in terms of fractional volume occupied. For instance, a cubic millimeter (1 $\mu \mathrm{m}$, or micro-liter) is 1 ppm$_{\mathrm{v}}$ of a liter.
+: (ppm$_{\mathrm{v}})$ is a parts per million measure in terms of fractional volume occupied. For instance, a cubic millimeter (1 $\mu \mathrm{L}$, or micro-liter) is 1 ppm$_{\mathrm{v}}$ of a liter.
 
 payback time
 : is how long it takes to recuperate an investment by removing a chronic cost. For example, spending \$1,000 to no longer pay an annual \$100 charge has a payback time of 10 years. 225, 237

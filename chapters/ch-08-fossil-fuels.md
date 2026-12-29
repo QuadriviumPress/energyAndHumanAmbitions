@@ -420,7 +420,7 @@ Years remaining in the global conventional oil resource as a function of time, e
 :::{figure} ../images/fig-8-9.svg
 :label: fig-8-9
 :enumerator: 8.9
-:alt: North Sea (U.K.) oil discoveries (blue, in giga-barrels per year) peaked in the 1970s and have basically ended. Production (red) lags discovery, and cannot carry on much longer as the last of the discovered oil (unshaded blue outline) is extracted. Plot conventions follow those in [Figure 8.7](#fig-8-7).
+:alt: North Sea (U.K.) oil discoveries (blue, in giga-barrels per year) peaked in the 1970s and have basically ended. Production (red) lags discovery, and cannot carry on much longer as the last of the discovered oil (unshaded blue outline) is extracted. Plot conventions follow those in Figure 8.7.
 
 North Sea (U.K.) oil discoveries (blue, in giga-barrels per year) peaked in the 1970s and have basically ended. Production (red) lags discovery, and cannot carry on much longer as the last of the discovered oil (unshaded blue outline) is extracted. Plot conventions follow those in [Figure 8.7](#fig-8-7).
 :::

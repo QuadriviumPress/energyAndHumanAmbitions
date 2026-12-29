@@ -689,7 +689,7 @@ Solar trough cross sections showing the focusing of sunlight onto a central pipe
 :::{figure} ../images/fig-13-23.svg
 :label: fig-13-23
 :enumerator: 13.23
-:alt: A common solar thermal power scheme uses parabolic “trough” reflectors to focus sunlight onto a central pipe, which carries oil that can be heated to very high temperatures for making steam to run a traditional electrical power plant very much like that of [Fig. 6.2](#fig-6-2) (p. 95). Optional thermal storage can save heat for later use.
+:alt: A common solar thermal power scheme uses parabolic “trough” reflectors to focus sunlight onto a central pipe, which carries oil that can be heated to very high temperatures for making steam to run a traditional electrical power plant very much like that of Fig. 6.2 (p. 95). Optional thermal storage can save heat for later use.
 
 A common solar thermal power scheme uses parabolic “trough” reflectors to focus sunlight onto a central pipe, which carries oil that can be heated to very high temperatures for making steam to run a traditional electrical power plant very much like that of [Fig. 6.2](#fig-6-2) (p. 95). Optional thermal storage can save heat for later use.
 :::
