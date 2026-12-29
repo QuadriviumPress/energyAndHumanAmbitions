@@ -69,7 +69,7 @@ fractions and radicals exist only as font sizes, baselines and thin rules.
 | [`extract.py`](scripts/extract.py) | Page model: paragraphs, headings, display equations, stacked fractions, ruled tables, figure/caption pairing → `build/document.json` |
 | [`render_figures.py`](scripts/render_figures.py) | Crops each figure out of the PDF: SVG for vector artwork, JPEG for photographs |
 | [`build_book.py`](scripts/build_book.py), [`textutil.py`](scripts/textutil.py), [`emit.py`](scripts/emit.py) | Assembles chapters, undoes hyphenation, links cross-references, writes Markdown |
-| [`verify_book.py`](scripts/verify_book.py) | Structural checks used by CI |
+| [`verify_book.py`](scripts/verify_book.py) | Source coverage checks used by CI |
 
 Re-run the whole pipeline with:
 
@@ -104,7 +104,7 @@ The print design maps onto web equivalents as follows.
 ## Verification
 
 ```bash
-python3 scripts/verify_book.py
+npm run verify
 ```
 
 checks chapter and appendix counts, figure/table/equation coverage against the

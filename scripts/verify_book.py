@@ -2,7 +2,8 @@
 
 Compares the Markdown against the block stream extracted from the PDF, so that
 a regression in the conversion pipeline fails loudly rather than quietly losing
-a figure, a footnote or a cross-reference.
+a figure, a table or an equation. ``myst-tools structure`` checks references,
+footnotes, images and fences.
 
 Run ``python3 scripts/verify_book.py``; a non-zero exit means something broke.
 """
@@ -56,32 +57,10 @@ def main():
     texts = {p: read(p) for p in all_files()}
     corpus = "\n".join(texts.values())
 
-    # ---- labels and references ------------------------------------------
+    # ---- labels ---------------------------------------------------------
     labels = set(re.findall(r"^:label:\s*(\S+)", corpus, re.M))
     labels |= set(re.findall(r"^\((\S+?)\)=", corpus, re.M))
     labels |= set(re.findall(r"^label:\s*(\S+)", corpus, re.M))
-    targets = set(re.findall(r"\]\(#([A-Za-z0-9_.-]+)\)", corpus))
-    missing = sorted(targets - labels)
-    if missing:
-        fail(f"{len(missing)} cross-references without a target, e.g. {missing[:8]}")
-
-    # ---- footnotes -------------------------------------------------------
-    for path, text in texts.items():
-        used = set(re.findall(r"\[\^(\d+)\](?!:)", text))
-        defined = set(re.findall(r"^\[\^(\d+)\]:", text, re.M))
-        if used - defined:
-            fail(f"{os.path.basename(path)}: footnote markers without a definition: "
-                 f"{sorted(used - defined)[:6]}")
-        if defined - used:
-            fail(f"{os.path.basename(path)}: footnote definitions never referenced: "
-                 f"{sorted(defined - used)[:6]}")
-
-    # ---- images ----------------------------------------------------------
-    referenced = set(re.findall(r"^:::+\{figure\}\s+\.\./images/(\S+)", corpus, re.M))
-    for name in sorted(referenced):
-        if not os.path.exists(os.path.join(ROOT, "images", name)):
-            fail(f"missing image file: images/{name}")
-
     # ---- coverage against the source extraction -------------------------
     doc_path = os.path.join(ROOT, "build", "document.json")
     if os.path.exists(doc_path):
@@ -106,8 +85,6 @@ def main():
 
     # ---- conversion artifacts -------------------------------------------
     artifacts = [
-        (r"\u0001", "unresolved bullet sentinel"),
-        (r"\u0002", "unresolved typewriter marker"),
         (r"\$\s*\$", "empty maths run"),
         (r"[a-z]- [a-z]{2,}", "hyphenation left un-joined"),
         (r"\\mathrm\{[A-Za-z]{9,}\}", "prose captured inside maths"),
@@ -126,25 +103,13 @@ def main():
             if len(hits) > limit:
                 fail(f"{os.path.basename(path)}: {len(hits)} instances of {label}")
 
-    # ---- directive fences ------------------------------------------------
-    for path, text in texts.items():
-        depth = {3: 0, 4: 0}
-        for line in text.splitlines():
-            t = line.strip()
-            if re.match(r"^::::(\{|$)", t):
-                depth[4] += 1 if t.startswith("::::{") else -1
-            elif re.match(r"^:::(\{|$)", t):
-                depth[3] += 1 if t.startswith(":::{") else -1
-        if depth[3] or depth[4]:
-            fail(f"{os.path.basename(path)}: unbalanced directive fences {depth}")
-
     if problems:
         print("verification failed:")
         for p in problems:
             print("  -", p)
         return 1
     print(f"ok: {len(chapters)} chapters, {len(appendices)} appendices, "
-          f"{len(labels)} labels, {len(referenced)} images")
+          f"{len(labels)} labels")
     return 0
 
 

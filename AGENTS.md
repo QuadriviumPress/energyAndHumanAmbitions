@@ -25,7 +25,7 @@ npm run check
 
 ## Intentional differences
 
-- `verify` runs `python3 scripts/verify_book.py`.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify_book.py`) holds the checks that only this book needs: chapter counts, source coverage and conversion residue.
 - Chapters live in `chapters/`.
 
 ## Presentation gap
