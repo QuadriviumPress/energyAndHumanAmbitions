@@ -6,6 +6,19 @@ _build/
 .env.*
 .DS_Store
 npm-debug.log*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.sass-cache/
+*.scssc
+.ipynb_checkpoints/
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+Thumbs.db
 # End Bindery defaults
 
 # MyST build output
@@ -16,6 +29,3 @@ build/
 # the source PDFs are large; keep them out of the repository
 220222_2.pdf
 eScholarship UC item 9js5291m.pdf
-
-__pycache__/
-*.pyc
