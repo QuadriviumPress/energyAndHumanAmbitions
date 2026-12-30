@@ -4,7 +4,7 @@ short_title: "Chapter 2"
 label: ch-2
 ---
 
-:::{figure} ../images/art-p040-1.jpg
+:::{figure} ../images/art-p040-1.avif
 :alt: The side of a balance holding a silver dollar hangs lower than the side holding a twenty-dollar bill.
 
 Banner photo pokes fun at what physics (gravity) finds more valuable: a silver dollar (real silver) vs. a \$20 bill; Credit: Tom Murphy

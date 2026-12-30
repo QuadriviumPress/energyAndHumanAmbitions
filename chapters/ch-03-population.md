@@ -4,7 +4,7 @@ short_title: "Chapter 3"
 label: ch-3
 ---
 
-:::{figure} ../images/art-p054-1.jpg
+:::{figure} ../images/art-p054-1.avif
 :alt: Hundreds of densely packed honeybees crowd around the open cells of a honeycomb.
 
 Photo Credit: Tom Murphy
@@ -424,7 +424,7 @@ However, we need to understand the consequences. Just because we *want* somethin
 (sec-3-3-1)=
 ### 3.3.1 Geographic Considerations
 
-:::{figure} ../images/fig-3-13.jpg
+:::{figure} ../images/fig-3-13.avif
 :label: fig-3-13
 :enumerator: 3.13
 :alt: Net population growth rate by country: birth rate minus death rate per 1,000 people per year. The highest net growth (darkest shading) is Niger, in Saharan Africa [19, 20].
@@ -438,7 +438,7 @@ But let us cast population rates in different countries in a new light. Referrin
 
 [Figure 3.14](#fig-3-14) multiplies the net rate by population to see which countries contribute the most *net new people* to the planet each year, and [Table 3.3](#tab-3-3) lists the top ten. Africa no longer appears to be the most worrisome region in this light.[^24] India is the largest people-producing country at present, adding almost 18 million per year. Far behind is China, in second
 
-:::{figure} ../images/fig-3-14.jpg
+:::{figure} ../images/fig-3-14.avif
 :label: fig-3-14
 :enumerator: 3.14
 :alt: Absolute population growth rate by country: how many millions of people are added per year (birth rate minus death rate times population) [8, 19, 20].

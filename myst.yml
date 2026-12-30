@@ -22,6 +22,12 @@ project:
   open_access: true
   doi: 10.21221/S2978-0-578-86717-5
   github: QuadriviumPress/energyAndHumanAmbitions
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - energy
     - growth
@@ -34,6 +40,106 @@ project:
   math:
     # Kept for regenerated content that maps ♂ → \mars (see scripts/mathtext.py).
     '\mars': '\mathrm{Mars}'
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/energy-and-human-ambitions.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/energy-and-human-ambitions.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/energy-and-human-ambitions.pdf
+      articles:
+        - file: front/preface.md
+          level: 0
+        - file: front/how-to-use-this-book.md
+          level: 0
+        - title: "Part I \u2014 Setting the Stage: Growth and Limitations"
+          level: -1
+        - file: chapters/ch-01-exponential-growth.md
+          level: 0
+        - file: chapters/ch-02-economic-growth-limits.md
+          level: 0
+        - file: chapters/ch-03-population.md
+          level: 0
+        - file: chapters/ch-04-space-colonization.md
+          level: 0
+        - title: "Part II \u2014 Energy and Fossil Fuels"
+          level: -1
+        - file: chapters/ch-05-energy-and-power-units.md
+          level: 0
+        - file: chapters/ch-06-putting-thermal-energy-to-work.md
+          level: 0
+        - file: chapters/ch-07-the-energy-landscape.md
+          level: 0
+        - file: chapters/ch-08-fossil-fuels.md
+          level: 0
+        - file: chapters/ch-09-climate-change.md
+          level: 0
+        - title: "Part III \u2014 Alternative Energy"
+          level: -1
+        - file: chapters/ch-10-renewable-overview.md
+          level: 0
+        - file: chapters/ch-11-hydroelectric-energy.md
+          level: 0
+        - file: chapters/ch-12-wind-energy.md
+          level: 0
+        - file: chapters/ch-13-solar-energy.md
+          level: 0
+        - file: chapters/ch-14-biological-energy.md
+          level: 0
+        - file: chapters/ch-15-nuclear-energy.md
+          level: 0
+        - file: chapters/ch-16-small-players.md
+          level: 0
+        - file: chapters/ch-17-comparison-of-alternatives.md
+          level: 0
+        - title: "Part IV \u2014 Going Forward"
+          level: -1
+        - file: chapters/ch-18-human-factors.md
+          level: 0
+        - file: chapters/ch-19-a-plan-might-be-welcome.md
+          level: 0
+        - file: chapters/ch-20-adaptation-strategies.md
+          level: 0
+        - title: "Closing"
+          level: -1
+        - file: back/epilogue.md
+          level: 0
+        - file: back/image-attributions.md
+          level: 0
+        - file: back/changes-and-corrections.md
+          level: 0
+        - title: "Appendices"
+          level: -1
+        - file: appendices/app-a-math-and-equations.md
+          level: 0
+        - file: appendices/app-b-chemistry-primer.md
+          level: 0
+        - file: appendices/app-c-selected-answers.md
+          level: 0
+        - file: appendices/app-d-alluring-tangents.md
+          level: 0
+        - title: "Reference"
+          level: -1
+        - file: back/bibliography.md
+          level: 0
+        - file: back/notation.md
+          level: 0
+        - file: back/glossary.md
+          level: 0
   abbreviations:
     SI: International System of Units
     EROEI: energy returned on energy invested
@@ -108,3 +214,10 @@ site:
   actions:
     - title: Original OER
       url: https://escholarship.org/uc/item/9js5291m
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/energyAndHumanAmbitions/issues/new?labels=correction

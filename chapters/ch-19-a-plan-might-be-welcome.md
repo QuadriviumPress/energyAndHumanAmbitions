@@ -4,7 +4,7 @@ short_title: "Chapter 19"
 label: ch-19
 ---
 
-:::{figure} ../images/art-p348-1.jpg
+:::{figure} ../images/art-p348-1.avif
 :alt: Chess pieces cluster near the center of a board, with a white piece lying on its side.
 
 Uh. Shouldn’t I have more pieces? Photo credit: Tom Murphy

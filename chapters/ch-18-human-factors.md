@@ -4,7 +4,7 @@ short_title: "Chapter 18"
 label: ch-18
 ---
 
-:::{figure} ../images/art-p336-1.jpg
+:::{figure} ../images/art-p336-1.avif
 :alt: A line of Easter Island statues stands in silhouette beneath sunlit clouds.
 
 Easter Island stands as a testament to humans’ ability to do really dumb things, like cutting every tree on the island. Who cut down the last one? Photo by Sophie Hurel.

@@ -4,7 +4,7 @@ short_title: "Chapter 12"
 label: ch-12
 ---
 
-:::{figure} ../images/art-p214-1.jpg
+:::{figure} ../images/art-p214-1.avif
 :alt: Rows of wind turbines stand in silhouette on a ridge at sunset.
 
 Photo credit: Tom Murphy
@@ -180,7 +180,7 @@ Setting $\epsilon = 1$ in [Eq. 12.2](#eq-12-2) corresponds to the *total* power 
 
 :::
 
-:::{figure} ../images/fig-12-4.jpg
+:::{figure} ../images/fig-12-4.avif
 :label: fig-12-4
 :enumerator: 12.4
 :alt: Theoretical and practical wind turbine efficiencies (epsilon, or cp in the plot), for various designs. The parameter lambda is the ratio of tip speed to wind speed: higher lambda means a faster tip speed [74]. All designs must be below the Betz
@@ -229,7 +229,7 @@ employing the rule-of-thumb 8 $\times 15$ turbine placement scheme. Using an eff
 
 A final general note about wind generation is somewhat obvious: the wind is not always blowing, and its speed varies over wide ranges. In this sense, wind is an *intermittent* power source. Just as for hydroelectric installations, wind resources are characterized by a regionally-dependent capacity factor, which is the ratio of energy delivered to what would have been delivered if the generation facility operated at full capacity at all times. Typical capacity factors for wind in the U.S.[^18] are around 33%, and [Figure 12.6](#fig-12-6) provides a visual sense for how this manifests in the real world: pretty erratic.
 
-:::{figure} ../images/fig-12-6.jpg
+:::{figure} ../images/fig-12-6.avif
 :label: fig-12-6
 :enumerator: 12.6
 :alt: One month of wind generation from a 20 MW wind farm, illustrating the intermittent nature and why capacity factors are low [76]. The facility saturates at maximum power late in the month, self-limiting to avoid damage to the turbines. ©2010 Springer.
@@ -239,7 +239,7 @@ One month of wind generation from a 20 MW wind farm, illustrating the intermitte
 
 For very low wind speeds,[^19] wind turbines do not have enough wind to turn at all and sit still at zero output. Furthermore, a turbine is rated at some maximum power output, which occurs at some moderately high wind speed,[^20] beyond which the generator risks damage—like “redlining” a car’s engine. When the wind climbs above this maximum-rated speed, the turbine is pegged at its maximum power—no longer following a $v^{3}$ relation—and deliberately twists its blades[^21] to be *less* efficient as the wind speed grows so that it maintains constant (maximum) power output. When the wind speed becomes large enough to endanger the turbine, it will twist its blades parallel to the wind to allow the air to pass without turning the rotor at all, so that it no longer spins while it “rides out” the high winds.[^22]
 
-:::{figure} ../images/fig-12-7.jpg
+:::{figure} ../images/fig-12-7.avif
 :label: fig-12-7
 :enumerator: 12.7
 :alt: Actual data (thickly-clustered black circles) of power delivered by a turbine rated at 2 MW, as a function of wind velocity. The red curve represents the theoretical Betz limit of 59%, appearing as a cubic function of velocity—as Eq. 12.2 dictates.

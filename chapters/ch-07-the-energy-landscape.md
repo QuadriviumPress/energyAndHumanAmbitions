@@ -4,7 +4,7 @@ short_title: "Chapter 7"
 label: ch-7
 ---
 
-:::{figure} ../images/art-p128-1.jpg
+:::{figure} ../images/art-p128-1.avif
 :alt: An oil pumpjack stands in a field with wind turbines in the distance.
 
 An oil pump dominates the foreground, while wind makes a visible presence in the background. Photo credit: Tom Murphy

@@ -4,7 +4,7 @@ short_title: "Chapter 17"
 label: ch-17
 ---
 
-:::{figure} ../images/art-p320-1.jpg
+:::{figure} ../images/art-p320-1.avif
 :alt: Columns of green digits and symbols fill a black screen.
 
 Imagery from the groundbreaking movie *The Matrix*, by J. Rue.

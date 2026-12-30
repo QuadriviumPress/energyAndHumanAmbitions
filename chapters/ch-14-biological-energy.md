@@ -4,7 +4,7 @@ short_title: "Chapter 14"
 label: ch-14
 ---
 
-:::{figure} ../images/art-p258-1.jpg
+:::{figure} ../images/art-p258-1.avif
 :alt: Green corn plants fill a field beneath a blue sky.
 
 Photo Credit: Rudy and Peter Skitterians.

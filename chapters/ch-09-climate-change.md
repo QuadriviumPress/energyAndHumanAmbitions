@@ -4,7 +4,7 @@ short_title: "Chapter 9"
 label: ch-9
 ---
 
-:::{figure} ../images/art-p164-1.jpg
+:::{figure} ../images/art-p164-1.avif
 :alt: Elephants walk in silhouette against a low sun.
 
 Elephants doing their best. Photo courtesy of O’Connell & Rodwell.
@@ -242,7 +242,7 @@ We understand this mechanism perfectly. Being at a temperature of 288 K, the sur
 
 Of the greenhouse gases contributing to absorption as pictured in [Figure 9.7](#fig-9-7), water vapor is the dominant player, followed by CO$_{2}$. Notice that the blue solid portion in the figure[^20] is mirrored in white in the total absorption panel just below,[^21] and that the window is mostly defined by water vapor. But the right-hand—longer wavelength—side of the water window is stepped on by the CO$_{2}$ absorption feature, seen more clearly in [Figure 9.8](#fig-9-8). This CO$_{2}$ feature is responsible for the sharp cutoff on the right side of the solid blue[^22] shape in [Figure 9.7](#fig-9-7). As CO$_{2}$ concentration in the atmosphere increases, this absorption feature gets wider, cutting deeper into the right edge of the escaping radiation (solid blue feature), allowing less radiation to escape.
 
-:::{figure} ../images/fig-9-7.jpg
+:::{figure} ../images/fig-9-7.avif
 :label: fig-9-7
 :enumerator: 9.7
 :alt: Atmospheric transmission/absorption spectra [55]. The top panel shows solar input in red and infrared (thermal) radiation output in blue. The smooth curves are the theoretical blackbody Planck spectra at solar and terrestrial temperatures. Thus the
@@ -250,7 +250,7 @@ Of the greenhouse gases contributing to absorption as pictured in [Figure 9.7](#
 Atmospheric transmission/absorption spectra [[55](#ref-55)]. The top panel shows solar input in red and infrared (thermal) radiation output in blue. The smooth curves are the theoretical blackbody Planck spectra at solar and terrestrial temperatures. Thus the smooth red curve represents the distribution of solar energy arriving at the top of Earth’s atmosphere, while the solid red filled feature is what survives the path to the ground. The smooth blue curve (middle of the set of three) represents radiation from the ground, but only a small fraction (blue filled region) passes directly through the atmosphere—the rest absorbed by greenhouse gases. The lower panels detail where light gets absorbed or scattered. Gray regions indicate absorption and scattering, so that white portions can be thought of as the transmitted part—often called “windows.” Key contributors (greenhouse gases) are broken out in panels below the total absorption panel. Notice that ozone blocks ultraviolet (UV), and Rayleigh scattering is what makes the sky blue—by being effective at scattering blue light from the sun (blue is on the left side of the band labeled “Visible,” while red is on the right). Created by Robert Rohde.
 :::
 
-:::{figure} ../images/fig-9-8.jpg
+:::{figure} ../images/fig-9-8.avif
 :label: fig-9-8
 :enumerator: 9.8
 :alt: Another view of just the water and carbon dioxide absorption spectra, better showing the overlapping role of each in the 10 mu m window. From Robert Rohde (NASA).
@@ -629,7 +629,7 @@ An additional insight is that even if we stopped CO$_{2}$ emissions today, Earth
 
 The previous section covered the energetics of melting ice sheets. The resulting melt-water flows to the ocean[^63] and contributes to sea level rise. Besides melting ice, sea level also rises as a consequence of thermal expansion of water as it warms up. [Figure 9.16](#fig-9-16) shows the recent history.
 
-:::{figure} ../images/fig-9-16.jpg
+:::{figure} ../images/fig-9-16.avif
 :label: fig-9-16
 :enumerator: 9.16
 :alt: Satellite measurements of sea level since 1993, showing a rise of 3.6 mm per year. Melting ice is the largest contribution, although thermal expansion plays a role as well [61]. From NOAA.

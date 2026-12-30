@@ -4,7 +4,7 @@ short_title: "Chapter 15"
 label: ch-15
 ---
 
-:::{figure} ../images/art-p270-1.jpg
+:::{figure} ../images/art-p270-1.avif
 :alt: Two large cooling towers rise above the trees beyond a field.
 
 Cooling towers of the decommissioned Satsop nuclear power plant in Washington. Photo credit: Tom Murphy
@@ -215,7 +215,7 @@ We can play this chess game! According to the chart, the primary decay mechanism
 
 As is evident in [Figure 15.8](#fig-15-8), unstable isotopes *above* the stable track in [Figure 15.3](#fig-15-3) tend to undergo $\beta ^{+}$ decays to drive toward stable nuclei, while those *below* the track tend to experience $\beta ^{-}$ decays to drive up toward the stable track. The $\alpha$ decays are more common for heavy nuclei (around uranium), which drive toward the end of the train of stable elements in [Figure 15.3](#fig-15-3), ending up around lead (Pb). We can understand the abundance of lead as a byproduct of heavy-element decay chains.
 
-:::{figure} ../images/fig-15-8.jpg
+:::{figure} ../images/fig-15-8.avif
 :label: fig-15-8
 :enumerator: 15.8
 :alt: Another view of the Chart of the Nuclides, color coded to indicate prevailing decay modes as a function of position on the chart. Note that beta + sometimes captures an electron rather than emitting a positron, but amounting to the same thing
@@ -386,7 +386,7 @@ Turning the binding energy curve upside-down makes it easier to conceptualize fu
 
 Having covered some fundamentals, we are ready to tackle aspects of nuclear energy. Really it is very simple. Enough nuclear material in a small space will get hot, for reasons detailed below. The heat is used to boil water into high-pressure steam, which then turns a turbine and generator ([Figure 15.12](#fig-15-12)). Note that a nuclear fission plant has much in common with a coal-fired power plant, as evidenced by the similarity of [Figure 15.12](#fig-15-12) to [Fig. 6.2](#fig-6-2) (p. 95). Only the source of heat is much different in origin.
 
-:::{figure} ../images/fig-15-12.jpg
+:::{figure} ../images/fig-15-12.avif
 :label: fig-15-12
 :enumerator: 15.12
 :alt: Typical nuclear power plant design, bearing much resemblance to the generic scheme from Figure 6.2. Details on the reactor core will follow in Section 15.4.4. Source: TVA.
@@ -727,7 +727,7 @@ from 1 kg of fissioned $^{235}$U over time, on a log–log plot. The vertical ax
 
 The bottom line is that fission leaves a trash heap of radioactive waste that remains at problematic levels for many thousands of years. When nuclear reactors were first built, they were provisioned with holding tanks—deep pools of water—in which to place the waste fuel until a more permanent arrangement could be sorted out ([Figure 15.20](#fig-15-20)). We are still waiting for an adequate permanent solution for waste storage, and the “temporary” pools are just accumulating spent fuel. Transporting the spent fuel is hazardous—in part because it could fall into the wrong hands and be used to make “dirty” bombs—and no one wants a nuclear waste facility in their backyard, making the problem politically thorny. On the technical side, it is difficult to identify sites that are geologically stable enough and have little chance of groundwater contamination. Underground salt domes offer an interesting possibility, but political challenges remain daunting.
 
-:::{figure} ../images/fig-15-20.jpg
+:::{figure} ../images/fig-15-20.avif
 :label: fig-15-20
 :enumerator: 15.20
 :alt: A spent fuel rod being lowered into a storage grid in a pool of water at a nuclear power plant. Source: U.S. DoE.
@@ -759,7 +759,7 @@ However, things can go wrong. The U.S. had a scare in 1979 when a six-month-old 
 
 Chernobyl was not so lucky in April 1986 when an ill-conceived test went sideways and resulted in an actual explosion of the core. This scenario was previously thought to be impossible, but it was a steam explosion, not a nuclear blast—so more like a “dirty bomb” that scattered radioactive material across the region. Thirty-one people died in the immediate aftermath, and about 200 people got acute radiation sickness. It is estimated that in the long term, 25,000 to 50,000 additional cancer cases will result, but this number is controversial and it is hard to tease Chernobyl-caused cancer/deaths apart from the much larger number of background cancer cases. The town of Chernobyl is still abandoned and only recently has begun to allow strictly limited incursions.
 
-:::{figure} ../images/fig-15-21.jpg
+:::{figure} ../images/fig-15-21.avif
 :label: fig-15-21
 :enumerator: 15.21
 :alt: Three Mile Island nuclear plant in Pennsylvania. The two reactor cores are in the foreground of the larger cooling towers behind. Source: U.S. DoE.
@@ -870,7 +870,7 @@ It is clear why people get excited by fusion. It seems like an unlimited supply 
 
 As for the fusion enterprise, an effort called ITER ([Figure 15.23](#fig-15-23)) in southern France is an international effort currently constructing a plasma confinement machine that aims to commence experimental D–T fusion by the year 2035 via occasional 8-minute pulses of 0.5 GW thermal power. This machine is a stepping stone that is not designed to produce electricity. Estimates for construction cost range from \$22 billion to \$65 billion. By comparison, a nuclear fission plant costs \$6–9 billion to build. Admittedly, the first experimental facility is going to cost more, but it is hard to imagine fusion ever being a real steal, financially. Even if the fuel is free, *so what*? Solar is the same.
 
-:::{figure} ../images/fig-15-23.jpg
+:::{figure} ../images/fig-15-23.avif
 :label: fig-15-23
 :enumerator: 15.23
 :alt: ITER tokamak cut-away where the plasma would be created. The white outer chamber is the size of a six-story building. From the ITER Organization.

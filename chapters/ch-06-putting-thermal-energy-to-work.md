@@ -4,7 +4,7 @@ short_title: "Chapter 6"
 label: ch-6
 ---
 
-:::{figure} ../images/art-p110-1.jpg
+:::{figure} ../images/art-p110-1.avif
 :alt: A steam locomotive and its tender stand on a railway track.
 
 A locomotive engine as an example heat engine. Photo credit: South Australian Government Photographer.
@@ -608,7 +608,7 @@ COP = \epsilon _{\mathrm{heat}}.
 
 ::::
 
-:::{figure} ../images/fig-6-6.jpg
+:::{figure} ../images/fig-6-6.avif
 :label: fig-6-6
 :enumerator: 6.6
 :alt: Typical heat pump energy label in the U.S., showing an EER around 21 and a HSPF around 11. From U.S. DoE.

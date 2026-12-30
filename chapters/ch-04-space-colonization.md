@@ -4,7 +4,7 @@ short_title: "Chapter 4"
 label: ch-4
 ---
 
-:::{figure} ../images/art-p078-1.jpg
+:::{figure} ../images/art-p078-1.avif
 :alt: A blue and white Earth rises above the gray lunar horizon in the blackness of space.
 
 Photo credit: NASA/Bill Anders from Apollo 8 [[22](#ref-22)].
@@ -28,7 +28,7 @@ The convention is to capitalize Earth when it is used as a proper *name*, and re
 
 :::
 
-:::{figure} ../images/fig-4-1.jpg
+:::{figure} ../images/fig-4-1.avif
 :label: fig-4-1
 :enumerator: 4.1
 :alt: Earth and Moon (far right) to scale. On this scale, the sun would be larger than the page and about 400 pages away. Mars would be 160 to 1,100 pages away. Since 1972, humans have not traveled beyond the black outline of the earth in this figure (600
@@ -176,7 +176,7 @@ But penetrating the nature of the individual galaxies (coins, in the previous ex
 
 ::::
 
-:::{figure} ../images/fig-4-3.jpg
+:::{figure} ../images/fig-4-3.avif
 :label: fig-4-3
 :enumerator: 4.3
 :alt: Galaxies are actually distributed in a frothy foam-like pattern crudely lining the edges of vast bubbles (voids; appearing as dark regions in the image). This structure forms as a natural consequence of gravity as galaxies pull on each other and coalesce into groups, leaving emptiness between. This graphic shows the bubble edges and filaments where galaxies collect. The larger galaxies are bright dots in this view—almost like cities along a 3-dimensional web of highways through the vast emptiness. From the Millennium Simulation [25].

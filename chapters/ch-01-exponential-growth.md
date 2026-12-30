@@ -4,7 +4,7 @@ short_title: "Chapter 1"
 label: ch-1
 ---
 
-:::{figure} ../images/art-p024-1.jpg
+:::{figure} ../images/art-p024-1.avif
 :alt: The elongated spiral galaxy NGC 253 stands out against a dark field of stars.
 
 NGC 253 photo credit: Dylan O’Donnell.

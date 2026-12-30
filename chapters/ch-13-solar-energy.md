@@ -4,7 +4,7 @@ short_title: "Chapter 13"
 label: ch-13
 ---
 
-:::{figure} ../images/art-p228-1.jpg
+:::{figure} ../images/art-p228-1.avif
 :alt: A close view of a blue photovoltaic panel shows the grid of cells and their fine conducting lines.
 
 Photovoltaic cells, showing grid contacts and crystal domains. Photo Credit: Tom Murphy
@@ -296,7 +296,7 @@ High latitude sites suffer more from low sun angles, and obviously cloudier loca
 
 [Table 13.1](#tab-13-1) summarizes these various power densities, the last line being typical insolation multiplied by 0.15 to represent the yield from a 15% efficient photovoltaic panel lying flat in a location receiving an insolation of 200 $\mathrm{W/m}^{2}$. [Figure 13.8](#fig-13-8) shows global insolation, variations arising from a combination of latitude and weather.
 
-:::{figure} ../images/fig-13-8.jpg
+:::{figure} ../images/fig-13-8.avif
 :label: fig-13-8
 :enumerator: 13.8
 :alt: Insolation onto locally horizontal surfaces for the world (for flat plates facing directly upward), in units of W/m^2 and kWh/m^2/day. The area of the blue square in the middle of the Atlantic ocean is enough to satisfy current global energy demand
@@ -304,7 +304,7 @@ High latitude sites suffer more from low sun angles, and obviously cloudier loca
 Insolation onto locally horizontal surfaces for the world (for flat plates facing directly upward), in units of $\mathrm{W/m}^{2}$ and $\mathrm{kWh/m}^{2}/$day. The area of the blue square in the middle of the Atlantic ocean is enough to satisfy current global energy demand, using 15% efficient solar collection (but distributed, of course). Source: The World Bank.
 :::
 
-:::{figure} ../images/fig-13-9.jpg
+:::{figure} ../images/fig-13-9.avif
 :label: fig-13-9
 :enumerator: 13.9
 :alt: Horizontal insolation for the U.S. for a flat plate facing directly upward. Native units for the graphic are in kWh/m^2/day, the break-points between 4.0 and 5.75 kWh/m^2/day in steps of 0.25. These values can be converted to W/m^2 by multiplying by
@@ -330,7 +330,7 @@ the sky near the equator, so panels there should lie flat.[^48] But at high nort
 The left globe shows the sun’s view of 21 panels of the same size sitting flat on the ground at their various sites. In the middle globe, the panels are all tilted up toward the equator. Notice the improvement in how much panel area is visible to the sun by doing this—especially at higher latitudes. At right is the side view, from which it is easier to appreciate why the best tilt angle is equal to the site latitude.
 :::
 
-:::{figure} ../images/fig-13-11.jpg
+:::{figure} ../images/fig-13-11.avif
 :label: fig-13-11
 :enumerator: 13.11
 :alt: Solar potential for flat panels tilted to latitude, oriented south—relevant to PV panel installations. The graphic is presented in units of kWh/m^2/day, the break-points between colors running from 3.0 to 6.5 kWh/m^2/day in steps of 0.5. Annotations
@@ -354,7 +354,7 @@ On a fixed piece of land receiving a fixed amount of sunshine at a slant angle, 
 
 about 30% over the flat, upward-facing panel. Concentration schemes make less sense away from such regions.
 
-:::{figure} ../images/fig-13-13.jpg
+:::{figure} ../images/fig-13-13.avif
 :label: fig-13-13
 :enumerator: 13.13
 :alt: Solar potential for tracking panels, facing directly toward the sun’s position and requiring a cloud-free view of the sun (concentrating collectors). The graphic is presented in units of kWh/m^2/day, the break-points between colors running from 4.0
@@ -530,7 +530,7 @@ So it’s a good idea to bump the number up by 20% or so, and order a 7.5 kW PV 
 
 What would these numbers become if trying to meet monthly instead of annual demands? December is usually the worst month for PV in the northern hemisphere, when the sun is lowest in the south, and the days are shortest. [Table 13.2](#tab-13-2) backs this up, showing 3.1 $\mathrm{kWh/m}^{2}/$day for the chosen panel orientation in December. This is about two-thirds the annual average, so we would need to increase the size of the system (and thus cost and payback time) by a factor of 1.5 to produce enough in December.[^82]
 
-:::{figure} ../images/fig-13-16.jpg
+:::{figure} ../images/fig-13-16.avif
 :label: fig-13-16
 :enumerator: 13.16
 :alt: Evolving price of PV installation per peak Watt. Yellow is for the panels; the two blues for electronics; peach is labor; and hashed is for the utility hookup, inspection, taxes, profits [89, 91]. From NREL.
@@ -698,7 +698,7 @@ A common solar thermal power scheme uses parabolic “trough” reflectors to fo
 
 As for efficiency, solar thermal is at face value similar to PV: 15–20% is fairly typical. Broken down, roughly 50–75% of the available energy successfully transfers to the fluid, and then the heat engine delivers about 25–30% efficiency. But these numbers only apply if we count just the area of the reflective *collector*. Because they have to track the sun, and self-shadowing is to be avoided, only a small amount of the *land area* is occupied by the reflectors. Characterization of real facilities indicates that only 3% of the solar energy hitting the patch of land corresponding to the power plant is exported in the form of electrical energy.
 
-:::{figure} ../images/fig-13-24.jpg
+:::{figure} ../images/fig-13-24.avif
 :label: fig-13-24
 :enumerator: 13.24
 :alt: Parabolic trough-based ST plant, in which part of the power generation facility is seen in the background. Reflectors must be spaced out to prevent self-shadowing. From U.S. DoE.
@@ -708,7 +708,7 @@ Parabolic trough-based ST plant, in which part of the power generation facility 
 
 But efficiency is not everything. 3% of a gigantic resource like solar energy input can still be tremendously large. It translates to over 6 $\mathrm{W/m}^{2}$ for a standard insolation of 200 $\mathrm{W/m}^{2}$, which is about thirty-times better than wind, per land area. While a field of PV panels outperforms an ST installation by a factor of 5–6, the technologically simpler solar thermal designs can be more cost effective than PV. Reflectors and oil pipes are low-tech cheap devices, compared to photovoltaic material. The production cost for solar thermal is estimated to be about \$0.06/kWh, which is lower than the typical retail cost of electricity, but still a factor of two higher than fossil fuel electricity production costs.
 
-:::{figure} ../images/fig-13-25.jpg
+:::{figure} ../images/fig-13-25.avif
 :label: fig-13-25
 :enumerator: 13.25
 :alt: One of three “power towers” of the Ivanpah facility in California. By Craig Dietrich.

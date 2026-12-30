@@ -4,7 +4,7 @@ short_title: "Chapter 16"
 label: ch-16
 ---
 
-:::{figure} ../images/art-p306-1.jpg
+:::{figure} ../images/art-p306-1.avif
 :alt: Glowing red lava flows through cracks in a dark volcanic landscape.
 
 Lava seeping along east of Pu’u ’O’o crater in Hawaii as an evident display of geothermal energy. Photo Credit: Tom Murphy

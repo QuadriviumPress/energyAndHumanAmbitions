@@ -4,7 +4,7 @@ short_title: "Chapter 8"
 label: ch-8
 ---
 
-:::{figure} ../images/art-p140-1.jpg
+:::{figure} ../images/art-p140-1.avif
 :alt: Parallel oil pipelines stretch across the Alaskan landscape toward a distant gas flare.
 
 Oil pipelines and gas flaring on the Alaskan tundra at Prudhoe Bay. A drill rig fades into the fog at top center. Note the optical illusion that makes the photo’s bottom border look crooked! Photo credit: Tom Murphy
@@ -141,7 +141,7 @@ To provide some perspective on how special/rare oil is, the chances of finding a
 
 3. The material must not go below about 4 km of rock, or the pressure will “over-crack” the molecules to form natural gas (still useful, if trapped underground);
 
-:::{figure} ../images/fig-8-5.jpg
+:::{figure} ../images/fig-8-5.avif
 :label: fig-8-5
 :enumerator: 8.5
 :alt: Oil and gas embedded in porous rock, under an impermeable caprock. From U. Calgary.

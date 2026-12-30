@@ -4,7 +4,7 @@ short_title: "Chapter 11"
 label: ch-11
 ---
 
-:::{figure} ../images/art-p202-1.jpg
+:::{figure} ../images/art-p202-1.avif
 :alt: Boulder Dam spans a narrow canyon and holds back a reservoir between steep rock walls.
 
 Boulder Dam. Photo Credit: Tom Murphy

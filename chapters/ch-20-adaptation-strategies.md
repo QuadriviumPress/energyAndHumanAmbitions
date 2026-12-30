@@ -4,7 +4,7 @@ short_title: "Chapter 20"
 label: ch-20
 ---
 
-:::{figure} ../images/art-p360-1.jpg
+:::{figure} ../images/art-p360-1.avif
 :alt: Rows of leafy vegetables of different colors grow in a garden.
 
 Growing your own food is a great way to lower your impact and be closer to nature. Photo credit: Irina Fischer.

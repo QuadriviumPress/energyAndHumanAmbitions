@@ -4,7 +4,7 @@ short_title: "Chapter 10"
 label: ch-10
 ---
 
-:::{figure} ../images/art-p192-1.jpg
+:::{figure} ../images/art-p192-1.avif
 :alt: Trees grow in a row along a fallen trunk, their exposed roots arching over the ground.
 
 The remnant of a fallen tree—called a nurselog—provides nutrition for a row of new trees, arranged in a colonnade. Photo credit: Tom Murphy
