@@ -34,6 +34,15 @@ project:
   math:
     # Kept for regenerated content that maps ♂ → \mars (see scripts/mathtext.py).
     '\mars': '\mathrm{Mars}'
+  abbreviations:
+    SI: International System of Units
+    EROEI: energy returned on energy invested
+    DNA: deoxyribonucleic acid
+    AU: astronomical unit
+    MW: megawatt
+    MJ: megajoule
+    GW: gigawatt
+    TW: terawatt
   toc:
     - file: index.md
     - file: front/preface.md
@@ -89,6 +98,7 @@ project:
 site:
   title: "Energy and Human Ambitions on a Finite Planet"
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
