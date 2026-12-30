@@ -7,6 +7,7 @@ Reads ``build/document.json`` (written by ``extract.py`` and annotated by
 
 from __future__ import annotations
 
+import glob
 import json
 import os
 import re
@@ -368,6 +369,31 @@ def build_specs(pages):
     return specs
 
 
+#: complete version of the clipped graph in art-p141-1.svg, not used yet
+KEEP_ART = {"art-p141-2.svg"}
+
+
+def remove_unused_art():
+    """Delete uncaptioned crops that no page includes.
+
+    ``render_figures.py`` exports every loose artwork block, among them stray
+    text and second copies of numbered figures. The names are printed so that a
+    crop the converter dropped by mistake can be spotted and restored.
+    """
+    text = ""
+    for folder in ("", "front", "chapters", "appendices", "back"):
+        for path in glob.glob(os.path.join(ROOT, folder, "*.md")):
+            with open(path) as fh:
+                text += fh.read()
+    removed = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "images", "art-p*"))):
+        name = os.path.basename(path)
+        if name not in text and name not in KEEP_ART:
+            os.unlink(path)
+            removed.append(name)
+    print(f"removed {len(removed)} unused crops: {', '.join(removed) or 'none'}")
+
+
 def main():
     data = json.load(open(os.path.join(ROOT, "build", "document.json")))
     pages = data["pages"]
@@ -382,6 +408,7 @@ def main():
     for path, n, fn in stats:
         print(f"  {path:52s} {n:5d} lines  {fn:3d} notes")
     print(f"wrote {len(specs)} files")
+    remove_unused_art()
 
 
 if __name__ == "__main__":
