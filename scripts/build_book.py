@@ -219,7 +219,9 @@ def reconcile_footnotes(w):
     for num in sorted(used - set(w.footnotes)):
         marker, exponent = f"[^{num}]", f"$^{{{num}}}$"
         w.out = [line.replace(marker, exponent) for line in w.out]
-    orphans = sorted(set(w.footnotes) - used, key=lambda n: -w.note_anchors.get(n, 0))
+    # Insert backwards so notes sharing an anchor retain their source order.
+    orphans = sorted((n for n in reversed(w.footnotes) if n not in used),
+                     key=lambda n: -w.note_anchors.get(n, 0))
     for num in orphans:
         at = w.note_anchors.get(num)
         text = w.footnotes.pop(num)
