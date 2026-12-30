@@ -50,6 +50,13 @@ of the original design are mapped onto web equivalents:
 - The alphabetical index is omitted: its page numbers have no web equivalent,
   and site search covers the same ground.
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Source and license
 
 The original textbook is published by
