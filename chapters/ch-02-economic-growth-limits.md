@@ -1,6 +1,6 @@
 ---
 title: "2. Economic Growth Limits"
-short_title: "Chapter 2"
+short_title: "Chapter 2. Economic Growth Limits"
 label: ch-2
 ---
 

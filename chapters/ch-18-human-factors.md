@@ -1,6 +1,6 @@
 ---
 title: "18. Human Factors"
-short_title: "Chapter 18"
+short_title: "Chapter 18. Human Factors"
 label: ch-18
 ---
 

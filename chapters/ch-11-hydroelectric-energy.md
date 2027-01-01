@@ -1,6 +1,6 @@
 ---
 title: "11. Hydroelectric Energy"
-short_title: "Chapter 11"
+short_title: "Chapter 11. Hydroelectric Energy"
 label: ch-11
 ---
 

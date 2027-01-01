@@ -1,6 +1,6 @@
 ---
 title: "20. Adaptation Strategies"
-short_title: "Chapter 20"
+short_title: "Chapter 20. Adaptation Strategies"
 label: ch-20
 ---
 

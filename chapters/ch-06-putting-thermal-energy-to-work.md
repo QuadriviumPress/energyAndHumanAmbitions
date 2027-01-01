@@ -1,6 +1,6 @@
 ---
 title: "6. Putting Thermal Energy to Work"
-short_title: "Chapter 6"
+short_title: "Chapter 6. Putting Thermal Energy to Work"
 label: ch-6
 ---
 

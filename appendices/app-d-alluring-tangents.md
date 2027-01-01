@@ -1,6 +1,6 @@
 ---
 title: "D. Alluring Tangents"
-short_title: "Appendix D"
+short_title: "Appendix D. Alluring Tangents"
 label: app-d
 ---
 

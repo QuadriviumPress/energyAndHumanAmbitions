@@ -1,6 +1,6 @@
 ---
 title: "16. Small Players"
-short_title: "Chapter 16"
+short_title: "Chapter 16. Small Players"
 label: ch-16
 ---
 

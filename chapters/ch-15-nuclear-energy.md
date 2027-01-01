@@ -1,6 +1,6 @@
 ---
 title: "15. Nuclear Energy"
-short_title: "Chapter 15"
+short_title: "Chapter 15. Nuclear Energy"
 label: ch-15
 ---
 

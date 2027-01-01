@@ -1,6 +1,6 @@
 ---
 title: "B. Chemistry Primer/Refresher"
-short_title: "Appendix B"
+short_title: "Appendix B. Chemistry Primer/Refresher"
 label: app-b
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "3. Population"
-short_title: "Chapter 3"
+short_title: "Chapter 3. Population"
 label: ch-3
 ---
 

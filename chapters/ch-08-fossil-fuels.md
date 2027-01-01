@@ -1,6 +1,6 @@
 ---
 title: "8. Fossil Fuels"
-short_title: "Chapter 8"
+short_title: "Chapter 8. Fossil Fuels"
 label: ch-8
 ---
 

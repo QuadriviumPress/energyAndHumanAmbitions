@@ -1,6 +1,6 @@
 ---
 title: "13. Solar Energy"
-short_title: "Chapter 13"
+short_title: "Chapter 13. Solar Energy"
 label: ch-13
 ---
 

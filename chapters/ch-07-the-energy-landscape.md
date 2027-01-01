@@ -1,6 +1,6 @@
 ---
 title: "7. The Energy Landscape"
-short_title: "Chapter 7"
+short_title: "Chapter 7. The Energy Landscape"
 label: ch-7
 ---
 

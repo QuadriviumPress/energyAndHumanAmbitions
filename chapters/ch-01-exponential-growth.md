@@ -1,6 +1,6 @@
 ---
 title: "1. Exponential Growth"
-short_title: "Chapter 1"
+short_title: "Chapter 1. Exponential Growth"
 label: ch-1
 ---
 

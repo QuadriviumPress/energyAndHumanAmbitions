@@ -1,6 +1,6 @@
 ---
 title: "9. Climate Change"
-short_title: "Chapter 9"
+short_title: "Chapter 9. Climate Change"
 label: ch-9
 ---
 

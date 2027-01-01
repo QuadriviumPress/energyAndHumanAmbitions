@@ -1,6 +1,6 @@
 ---
 title: "A. Math and Equations"
-short_title: "Appendix A"
+short_title: "Appendix A. Math and Equations"
 label: app-a
 ---
 

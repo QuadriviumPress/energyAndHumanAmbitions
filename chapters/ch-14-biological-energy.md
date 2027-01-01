@@ -1,6 +1,6 @@
 ---
 title: "14. Biological Energy"
-short_title: "Chapter 14"
+short_title: "Chapter 14. Biological Energy"
 label: ch-14
 ---
 

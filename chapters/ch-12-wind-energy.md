@@ -1,6 +1,6 @@
 ---
 title: "12. Wind Energy"
-short_title: "Chapter 12"
+short_title: "Chapter 12. Wind Energy"
 label: ch-12
 ---
 

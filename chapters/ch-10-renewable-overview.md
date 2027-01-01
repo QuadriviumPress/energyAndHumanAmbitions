@@ -1,6 +1,6 @@
 ---
 title: "10. Renewable Overview"
-short_title: "Chapter 10"
+short_title: "Chapter 10. Renewable Overview"
 label: ch-10
 ---
 

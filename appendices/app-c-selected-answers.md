@@ -1,6 +1,6 @@
 ---
 title: "C. Selected Answers"
-short_title: "Appendix C"
+short_title: "Appendix C. Selected Answers"
 label: app-c
 ---
 

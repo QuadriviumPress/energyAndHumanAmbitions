@@ -1,6 +1,6 @@
 ---
 title: "19. A Plan Might Be Welcome"
-short_title: "Chapter 19"
+short_title: "Chapter 19. A Plan Might Be Welcome"
 label: ch-19
 ---
 

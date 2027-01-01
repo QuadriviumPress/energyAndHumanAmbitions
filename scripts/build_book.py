@@ -341,11 +341,11 @@ def build_specs(pages):
     for path, title, first, last in CHAPTERS:
         number = int(re.search(r"ch-(\d+)", path).group(1))
         specs.append({"path": path, "title": f"{number}. {title}",
-                      "short": f"Chapter {number}", "label": f"ch-{number}",
+                      "short": f"Chapter {number}. {title}", "label": f"ch-{number}",
                       "heading": f"{number}. {title}", "first": first, "last": last})
     for path, title, letter, first, last in APPENDICES:
         specs.append({"path": path, "title": f"{letter}. {title}",
-                      "short": f"Appendix {letter}", "label": f"app-{letter.lower()}",
+                      "short": f"Appendix {letter}. {title}", "label": f"app-{letter.lower()}",
                       "heading": f"{letter}. {title}", "first": first, "last": last})
     for entry in EXTRAS:
         path, title, short, first, last = entry[:5]

@@ -1,6 +1,6 @@
 ---
 title: "17. Comparison of Alternatives"
-short_title: "Chapter 17"
+short_title: "Chapter 17. Comparison of Alternatives"
 label: ch-17
 ---
 

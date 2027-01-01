@@ -1,6 +1,6 @@
 ---
 title: "4. Space Colonization"
-short_title: "Chapter 4"
+short_title: "Chapter 4. Space Colonization"
 label: ch-4
 ---
 
