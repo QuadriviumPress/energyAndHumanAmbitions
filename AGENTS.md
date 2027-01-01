@@ -29,7 +29,7 @@ npm run build:docx
 
 - Print exports: `build:exports`, `build:pdf`, `build:docx`.
 
-- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify_book.py`) holds the checks that only this book needs: chapter counts, source coverage and conversion residue.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. It then runs `python3 scripts/verify_book.py` to check chapter counts, source coverage and conversion residue.
 - Chapters live in `chapters/`.
 
 ## Presentation gap
