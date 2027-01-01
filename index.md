@@ -34,6 +34,34 @@ The text assumes no more than high-school algebra. {ref}`Appendix A <app-a>`
 is a math refresher and {ref}`Appendix B <app-b>` a chemistry primer, for
 readers who want them.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} A quantity doubles every decade. How many times larger is it after three decades?
+:class: dropdown qp-review
+
+Eight times. Each decade doubles the new total, so the successive factors are two, four and eight.
+
+[Review exponential growth](chapters/ch-01-exponential-growth.md)
+```
+
+```{admonition} Which uses more energy, a 100 W lamp for two hours or a 50 W lamp for five hours?
+:class: dropdown qp-review
+
+The 50 W lamp uses 250 Wh. The 100 W lamp uses 200 Wh. Multiply power by operating time to compare them.
+
+[Review energy and power](chapters/ch-05-energy-and-power-units.md)
+```
+
+```{admonition} A heat engine takes in 500 J per cycle and rejects 350 J. How much work does it deliver?
+:class: dropdown qp-review
+
+The engine returns to its starting state, so the 150 J difference leaves as work. That is 30 percent of the heat input.
+
+[Review thermal energy](chapters/ch-06-putting-thermal-energy-to-work.md)
+```
+
 ## How this edition is put together
 
 The content is converted from the author's print-format PDF. A few conventions

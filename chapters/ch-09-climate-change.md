@@ -14,6 +14,12 @@ Elephants doing their best. Photo courtesy of O’Connell & Rodwell.
 
 [Upshot](#sec-9-6) · [Problems](#sec-9-7)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare a yearly flow of emissions with a stock of atmospheric carbon. When would a smaller flow still increase the stock?
+```
+
 Climate change stands tall among the global scale problems created by our energy appetite—caused by the accumulation of carbon dioxide (CO$_{2})$ in our atmosphere from the burning of fossil fuels. This chapter aims to provide a no-nonsense account of the basis for climate change that leaves little room for the kind of uncertainty often injected by (alarmingly successful) disinformation campaigns. While the *response* of our complex climate system is more difficult to predict in detail, the core physics is unassailable. We will see that the rise in CO$_{2}$ is not at all mysterious, stemming from fossil fuels. We will also explore a few scenarios and connect the CO$_{2}$ rise to temperature consequences.
 
 (sec-9-1)=

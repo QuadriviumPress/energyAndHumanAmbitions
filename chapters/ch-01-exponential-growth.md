@@ -14,6 +14,12 @@ NGC 253 photo credit: Dylan O’Donnell.
 
 [Upshot](#sec-1-4) · [Problems](#sec-1-5)
 
+```{admonition} A jar fills by doubling its contents every minute. When is it half full?
+:class: dropdown qp-review qp-chapter
+
+One minute before it fills. The final doubling uses as much space as all the preceding growth.
+```
+
 Humans have amazing strengths, but also significant weaknesses. Chief among them, perhaps, is our collective difficulty in grasping the mathematical consequences of exponential growth.[^1] This is an ironic state, given that our economic and political goals are often geared explicitly to support continued growth. The degree to which an expectation and desire for continued growth is woven into our society makes it important to examine the phenomenon carefully, so that we might avoid building upon a shaky foundation. In this chapter, we explore the general nature of exponential growth, in order to understand the *impossibility* of its long-term continuance by way of exposing various absurd consequences that uninterrupted growth prescribes. The upshot[^2] is that our societal framework eventually must face a mandatory departure from the current model—a piece of knowledge we should all lodge into the backs of our minds. Subsequent chapters will address applications to economic and population growth—including more realistic logistic growth curves, then pivot toward nailing down limits imposed by our finite planet.
 
 (sec-1-1)=

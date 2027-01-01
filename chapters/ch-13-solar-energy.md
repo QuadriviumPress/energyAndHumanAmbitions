@@ -14,6 +14,12 @@ Photovoltaic cells, showing grid contacts and crystal domains. Photo Credit: Tom
 
 [Upshot](#sec-13-9) · [Problems](#sec-13-10)
 
+```{admonition} How much energy reaches two square meters in one hour at a steady 500 watts per square meter?
+:class: dropdown qp-review qp-chapter
+
+The incident power is 1,000 watts, so the energy is one kilowatt-hour before conversion losses.
+```
+
 Now we come to the main attraction. As we saw in [Chapter 10](#ch-10), all of the strictly renewable energy options are ultimately derived from the sun. The two resources of the last two chapters—hydroelectricity and wind—represent tiny crumbs of the overall solar input to the planet.
 
 Practically speaking, it is difficult to concoct ways to harness more than a few terawatts of power from hydroelectric or wind-based resources. Similar limitations apply to biologically-derived energy, geothermal, tidal, ocean currents, wave energy, etc. This may be worrisome considering that human society currently demands 18 TW. Meanwhile, the sun delivers 83,000 TW to the earth’s surface ([Fig. 10.1](#fig-10-1); p. 174, [Table 10.2](#tab-10-2); p. 175). That’s almost 5,000 times more than the demand. By the numbers, then, the sun seems to offer all we might ever need. In fact, the quantitative imbalance is so extreme as to make one wonder why we would ever mess around doing anything else.

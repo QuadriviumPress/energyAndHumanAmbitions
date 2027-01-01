@@ -14,6 +14,12 @@ Oil pipelines and gas flaring on the Alaskan tundra at Prudhoe Bay. A drill rig 
 
 [Upshot](#sec-8-6) · [Problems](#sec-8-7)
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish a fossil fuel reserve from an annual extraction rate. What assumption turns their ratio into a lifetime estimate?
+```
+
 We are now ready to dive into the core content of the book: assessing global energy demands and prospects. For most of human history, we derived energy from food-supplied muscle power of people and work animals, burning firewood, and harnessing wind and water flow (all deriving from solar energy). Then a most remarkable thing happened: the discovery and widespread utilization of fossil fuels. The abundance of energy delivered by fossil fuels profoundly changed the human condition, such that many elements of our modern world would seem like magic to someone living 200 or even 100 years ago.
 
 Fossil fuels still completely dominate our energy usage. Every country is reliant on some amount of fossil fuels—especially for transportation. Even though fossil fuels cannot be our future—due to finite resource depletion and climate change concerns—it is critical that we look at these pillars of modern life, assessing what makes them both amazing and terrible, and what we might expect going forward. Facing the stark and underappreciated reality of fossil fuels will sharpen our desire to learn more about what might come after, as subsequent chapters address.

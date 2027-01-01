@@ -14,6 +14,12 @@ Cooling towers of the decommissioned Satsop nuclear power plant in Washington. P
 
 [Upshot](#sec-15-6) · [Problems](#sec-15-7)
 
+```{tip} As you read
+:class: qp-chapter
+
+Separate the energy released per unit mass of fuel from the fraction converted to electricity. Which comparison needs both?
+```
+
 Most of the energy forms discussed thus far derive from sunlight— either contemporary input or fossilized storage. The *fuel* for nuclear energy is truly ancient, predating the solar system. The heavy elements participating in fission were produced by astrophysical cataclysms (most likely merging neutron stars), while the hydrogen building blocks for fusion originated in the Big Bang itself. In brief, fission involves the splitting of heavy nuclei into smaller pieces, while fusion builds larger nuclei from smaller ones.
 
 While only fission has been successfully implemented as a source of societal energy, both types essentially boil down to the same thing: a source of heat to make steam and drive a heat engine. How and why nuclear material generates heat will be a primary focus of this chapter. Many practical concerns surround nuclear power, such as safety, weapons, waste, and proliferation of dangerous material. Self-pride for the impressive accomplishment of mastering nature well enough to implement nuclear power may not adequately justify continued reliance upon it—even if it is not a direct emitter of CO$_{2}$.

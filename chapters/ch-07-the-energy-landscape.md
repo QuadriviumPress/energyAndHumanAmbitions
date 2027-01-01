@@ -14,6 +14,12 @@ An oil pump dominates the foreground, while wind makes a visible presence in the
 
 [Upshot](#sec-7-3) · [Problems](#sec-7-4)
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace one energy source from extraction to end use. Mark where counting electricity alongside its fuel would double-count energy.
+```
+
 Now that we have a handle on common energy units and thermal processes, we can take a look at various sources of energy data and make sense of the information, allowing meaningful cross-comparisons. In this chapter, we will do exactly that, gaining in the process a perspective on the past and present roles different energy sources play at a national and global level.
 
 Most of the information in this chapter comes from the U.S. Energy Information Administration’s (EIA’s) *Annual Energy Review* [[34](#ref-34)], and from a compilation of global data owing to Vaclav Smil and the British Petroleum *Statistical Review of World Energy* [[16](#ref-16)]. Rather than laboriously citing each instance, it is sufficient to assume for this chapter that numbers for the U.S. come from the former and global numbers come from the latter, unless stated otherwise.

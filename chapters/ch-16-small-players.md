@@ -14,6 +14,12 @@ Lava seeping along east of Pu’u ’O’o crater in Hawaii as an evident displa
 
 [Upshot](#sec-16-6) · [Problems](#sec-16-7)
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose one smaller energy source. Identify the geographic constraint that most limits its expansion.
+```
+
 This short chapter serves to round out the menu of renewable energy options. While all of the entries are viable, at various levels of demonstration and implementation, none of them can scale up to be an important contributor to global power at the relevant level of many terawatts. In this sense, we might call the remaining resources “cute.” Because of this, items are kept brief—not warranting unjustified attention. Likewise for graphical adornment: the chapter is a little bare, in part because the subjects do not deserve much in the way of undue promotion.
 
 Skipping this chapter will not sacrifice much in the way of knowledge vital to our future. It simply fills in the gaps and addresses some of the “but what about *insert-scheme*?” questions that may arise. The next chapter, [Chapter 17](#ch-17), highlights the pros and cons of the full range of alternative energy resources, so this installment largely exists to provide a basis for the conclusions of that more important capstone.

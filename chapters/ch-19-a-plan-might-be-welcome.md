@@ -14,6 +14,12 @@ Uh. Shouldn’t I have more pieces? Photo credit: Tom Murphy
 
 [Upshot](#sec-19-4) · [Problems](#sec-19-5)
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify one numerical assumption behind the proposed plan. Which conclusion would change most if that assumption doubled?
+```
+
 Having discussed some of the human factors related to accepting and mitigating challenges, we now turn to the question of what humanity’s goal might be if we could collectively start rowing in the same direction.
 
 First, we will have to assess the form that our actions have taken in the absence of a coherent plan. Next, we address challenges inherent in devising and adopting a roadmap for our future. Finally, a possible target is presented that bears consideration as we grapple with possible modes of human society going forward.
