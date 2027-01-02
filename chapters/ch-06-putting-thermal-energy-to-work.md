@@ -12,7 +12,7 @@ A locomotive engine as an example heat engine. Photo credit: South Australian Go
 
 # 6. Putting Thermal Energy to Work
 
-[Upshot](#sec-6-6) · [Problems](#sec-6-7) · [Before you move on](#check-06)
+[Upshot](#sec-6-6) · [Problems](#sec-6-7) · [Where the heat goes](#worked-06) · [Before you move on](#check-06)
 
 ```{admonition} Why does a heat engine need a cold reservoir?
 :class: dropdown qp-review qp-chapter
@@ -837,6 +837,27 @@ Heat pumps are like heat engines in reverse: driving a flow of thermal energy ag
 [^71]: ⓘ The hot temperature, $T_{\mathrm{h}}$, would be internal body temperature of $37^{\circ}\mathrm{C}$.
 [^72]: Hint: do our bodies have regular access to temperatures this cold?
 [^73]: Treat as water, and recall that the density of water is one gram per milliliter.
+
+(worked-06)=
+## Where the heat goes
+
+**Quick reference** — For a cyclic engine, $W_{\rm out}=Q_{\rm in}-Q_{\rm rejected}$ using positive magnitudes.
+
+```{admonition} Worked example
+**Problem** — An engine takes in 900 J and delivers 270 J of work per cycle. How much heat leaves?
+
+**Strategy** — Balance the transfers over one complete cycle.
+
+**Solution** — The rejected heat is $900-270=630$ J.
+
+**Check** — The work fraction is 30% and the rejected fraction is 70%. They account for all the input.
+```
+
+```{warning} Common mistake
+A working fluid returns to its initial state each cycle. It cannot keep accumulating the unused energy.
+```
+
+**Explore further** — See [thermodynamic cycles](https://quadriviumpress.com/thermodynamics/ch-06-thermodynamic-cycles/) in *Engineering Thermodynamics*.
 
 (check-06)=
 ## Before you move on

@@ -12,7 +12,7 @@ NGC 253 photo credit: Dylan O’Donnell.
 
 # 1. Exponential Growth
 
-[Upshot](#sec-1-4) · [Problems](#sec-1-5) · [Before you move on](#check-01)
+[Upshot](#sec-1-4) · [Problems](#sec-1-5) · [Compounding a yearly increase](#worked-01) · [Before you move on](#check-01)
 
 ```{admonition} A jar fills by doubling its contents every minute. When is it half full?
 :class: dropdown qp-review qp-chapter
@@ -639,6 +639,27 @@ away, but then clothing reduces both to bring us to equilibrium/comfort.
 [^23]: … incident at the same rate/flux as at Earth
 [^24]: Referring to the 4 that shows up in [Eqs. 1.10](#eq-1-10) and 1.11.
 [^25]: Water boils at $100^{\circ}\mathrm{C}$, or 373 K.
+
+(worked-01)=
+## Compounding a yearly increase
+
+**Quick reference** — With a fixed fractional increase $r$ per interval, $N_n=N_0(1+r)^n$.
+
+```{admonition} Worked example
+**Problem** — Demand starts at 100 units and rises 10% each year for three years. Where does it end?
+
+**Strategy** — Apply each increase to the current total.
+
+**Solution** — The totals are 110, 121 and 133.1 units.
+
+**Check** — The last increase is 12.1 units, exactly 10% of 121.
+```
+
+```{warning} Common mistake
+Adding ten units every year models a fixed increment. The percentage here applies to a growing base.
+```
+
+**Explore further** — See [exponential decay in nuclear chemistry](https://quadriviumpress.com/generalChemistry/ch-20-nuclear-chemistry/) in *General Chemistry: Principles, Patterns, and Applications*.
 
 (check-01)=
 ## Before you move on

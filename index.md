@@ -38,6 +38,8 @@ The text assumes no more than high-school algebra. {ref}`Appendix A <app-a>`
 is a math refresher and {ref}`Appendix B <app-b>` a chemistry primer, for
 readers who want them.
 
+**Worked examples** · [Compounding a yearly increase](chapters/ch-01-exponential-growth.md#worked-01) · [From power to energy](chapters/ch-05-energy-and-power-units.md#worked-05) · [Where the heat goes](chapters/ch-06-putting-thermal-energy-to-work.md#worked-06)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

@@ -12,7 +12,7 @@ Energy units from everyday life. Clockwise from upper left: a utility bill (kWh 
 
 # 5. Energy and Power Units
 
-[Upshot](#sec-5-11) · [Problems](#sec-5-12) · [Before you move on](#check-05)
+[Upshot](#sec-5-11) · [Problems](#sec-5-12) · [From power to energy](#worked-05) · [Before you move on](#check-05)
 
 ```{admonition} What average power corresponds to 24 kilowatt-hours used over one day?
 :class: dropdown qp-review qp-chapter
@@ -861,6 +861,27 @@ Not all these conversions are likely to be useful, but a few will come up in pra
 [^52]: All circuits blazing at the safety limit!
 [^53]: This is one mole, as covered in [Sec. B.1](#sec-b-1) (p. 387).
 [^54]: Assuming 100% efficiency
+
+(worked-05)=
+## From power to energy
+
+**Quick reference** — At constant power, $E=Pt$. One kilowatt-hour equals 3.6 MJ.
+
+```{admonition} Worked example
+**Problem** — How much energy does a 750 W motor draw in 40 minutes at this input power?
+
+**Strategy** — Convert power to kilowatts and time to hours.
+
+**Solution** — The product is $0.75\times(40/60)=0.50$ kWh.
+
+**Check** — In seconds, $750\times2400=1800000$ J, or 1.8 MJ.
+```
+
+```{warning} Common mistake
+A kilowatt-hour measures energy. Dividing kilowatts by hours would describe a rate of change of power.
+```
+
+**Explore further** — See [work and power](https://quadriviumpress.com/universityPhysicsIClassicalMechanics/ch-07-impulse-work-and-power/) in *University Physics I: Classical Mechanics*.
 
 (check-05)=
 ## Before you move on
