@@ -12,7 +12,7 @@ Elephants doing their best. Photo courtesy of O’Connell & Rodwell.
 
 # 9. Climate Change
 
-[Upshot](#sec-9-6) · [Problems](#sec-9-7)
+[Upshot](#sec-9-6) · [Problems](#sec-9-7) · [Before you move on](#check-09)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -908,3 +908,10 @@ Hint: multiply by area of Earth and seconds in a year to get Joules of input.
 [^85]: …; same-size steps? A plot might help elucidate.
 [^86]: … 3 J deposited every second in each square meter
 [^87]: Hint: use kcal (4,184 J) and solve for the temperature increase in one year, then figure out how many years for that to accumulate to $1^{\circ}\mathrm{C}$.
+
+(check-09)=
+## Before you move on
+
+Trace one link between burning fuel and a change in Earth’s energy balance.
+
+Next · [10. Renewable Overview](ch-10-renewable-overview.md)

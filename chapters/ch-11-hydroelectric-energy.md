@@ -12,7 +12,7 @@ Boulder Dam. Photo Credit: Tom Murphy
 
 # 11. Hydroelectric Energy
 
-[Upshot](#sec-11-5) · [Problems](#sec-11-6)
+[Upshot](#sec-11-5) · [Problems](#sec-11-6) · [Before you move on](#check-11)
 
 ```{admonition} What happens to ideal hydroelectric power if the available head doubles at fixed flow?
 :class: dropdown qp-review qp-chapter
@@ -462,3 +462,10 @@ Hint: Convert average power to kW then multiply by hours.
 [^43]: This is the largest jump, keeping only 50 J out of every 2,300 J.
 [^44]: $44,000\times 10^{12}$ W divided by $3.7\times 10^{14}\mathrm{m}^{2}$ of ocean surface is 120 $\mathrm{W/m}^{2}$.
 [^45]: ⓘ The steady 120 W is already accounting for day/night: this is a time average.
+
+(check-11)=
+## Before you move on
+
+What happens to power output if you double the water flow at fixed head and efficiency?
+
+Next · [12. Wind Energy](ch-12-wind-energy.md)

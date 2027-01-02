@@ -12,7 +12,7 @@ Photovoltaic cells, showing grid contacts and crystal domains. Photo Credit: Tom
 
 # 13. Solar Energy
 
-[Upshot](#sec-13-9) · [Problems](#sec-13-10)
+[Upshot](#sec-13-9) · [Problems](#sec-13-10) · [Before you move on](#check-13)
 
 ```{admonition} How much energy reaches two square meters in one hour at a steady 500 watts per square meter?
 :class: dropdown qp-review qp-chapter
@@ -1023,3 +1023,10 @@ It is a good practice to round the final size up a bit to make sure additional i
 [^117]: … consistent with the first sentence
 [^118]: Hint: a large part is insolation vs. overhead sun.
 [^119]: … e.g., what is the most one might expect for direct sun?
+
+(check-13)=
+## Before you move on
+
+Why does a panel’s rated power differ from its average output?
+
+Next · [14. Biological Energy](ch-14-biological-energy.md)

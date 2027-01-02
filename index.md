@@ -22,6 +22,10 @@ exponential growth and the physics of energy, working through fossil fuels and
 climate, surveying every serious alternative energy source in turn, and closing
 with what individuals and societies might actually do about it.
 
+## Who this book is for
+
+Readers interested in energy and sustainability can use this book to test claims about growth and resource use. Ratios, powers of ten, and unit conversions will help you compare estimates on very different scales.
+
 ## Start reading
 
 Begin with [Exponential Growth](chapters/ch-01-exponential-growth.md).
@@ -43,7 +47,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Eight times. Each decade doubles the new total, so the successive factors are two, four and eight.
 
-[Review exponential growth](chapters/ch-01-exponential-growth.md)
+[Review doubling time](chapters/ch-01-exponential-growth.md#sec-1-1-1)
 ```
 
 ```{admonition} Which uses more energy, a 100 W lamp for two hours or a 50 W lamp for five hours?
@@ -51,7 +55,7 @@ Eight times. Each decade doubles the new total, so the successive factors are tw
 
 The 50 W lamp uses 250 Wh. The 100 W lamp uses 200 Wh. Multiply power by operating time to compare them.
 
-[Review energy and power](chapters/ch-05-energy-and-power-units.md)
+[Review energy in kilowatt-hours](chapters/ch-05-energy-and-power-units.md#sec-5-4)
 ```
 
 ```{admonition} A heat engine takes in 500 J per cycle and rejects 350 J. How much work does it deliver?
@@ -59,7 +63,7 @@ The 50 W lamp uses 250 Wh. The 100 W lamp uses 200 Wh. Multiply power by operati
 
 The engine returns to its starting state, so the 150 J difference leaves as work. That is 30 percent of the heat input.
 
-[Review thermal energy](chapters/ch-06-putting-thermal-energy-to-work.md)
+[Review heat engines](chapters/ch-06-putting-thermal-energy-to-work.md#sec-6-4)
 ```
 
 ## How this edition is put together

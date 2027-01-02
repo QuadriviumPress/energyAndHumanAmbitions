@@ -12,7 +12,7 @@ Lava seeping along east of Pu’u ’O’o crater in Hawaii as an evident displa
 
 # 16. Small Players
 
-[Upshot](#sec-16-6) · [Problems](#sec-16-7)
+[Upshot](#sec-16-6) · [Problems](#sec-16-7) · [Before you move on](#check-16)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -460,3 +460,10 @@ Hint: breathe. Realized efficiency; amount of *thermal* power needed; thermal en
 [^30]: … meaning charge and discharge energy cycle
 [^31]: … which has been understood to be a pressing concern for at least half-a-century
 [^32]: … so that the five add to 100%
+
+(check-16)=
+## Before you move on
+
+Choose one energy source and identify the main limit on its expansion.
+
+Next · [17. Comparison of Alternatives](ch-17-comparison-of-alternatives.md)

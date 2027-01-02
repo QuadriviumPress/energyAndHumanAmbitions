@@ -12,7 +12,7 @@ Photo credit: Tom Murphy
 
 # 12. Wind Energy
 
-[Upshot](#sec-12-4) · [Problems](#sec-12-5)
+[Upshot](#sec-12-4) · [Problems](#sec-12-5) · [Before you move on](#check-12)
 
 ```{admonition} How much more kinetic power crosses a fixed area if wind speed doubles at constant density?
 :class: dropdown qp-review qp-chapter
@@ -499,3 +499,10 @@ Hint: no external research necessary: what do the numbers mean?
 [^42]: … corresponding to radius of the rotor
 [^43]: … essentially $\rho v^{3}$
 [^44]: Hint: compute power at 12 m/s then apply capacity factor
+
+(check-12)=
+## Before you move on
+
+How does doubling wind speed affect the power carried through a fixed area?
+
+Next · [13. Solar Energy](ch-13-solar-energy.md)

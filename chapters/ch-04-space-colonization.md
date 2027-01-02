@@ -12,7 +12,7 @@ Photo credit: NASA/Bill Anders from Apollo 8 [[22](#ref-22)].
 
 # 4. Space Colonization
 
-[Upshot](#sec-4-5) · [Problems](#sec-4-6)
+[Upshot](#sec-4-5) · [Problems](#sec-4-6) · [Before you move on](#check-04)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -500,3 +500,10 @@ It would be fascinating to do a survey to find out how many people think that we
 [^32]: … just in terms of temperature and pressure; ignoring composition and a host of other considerations!
 [^33]: We’ll encounter gravitational potential energy later, but this quantity is computed as $mgh$ with $m \approx 1,500$ kg.
 [^34]: The same amount of energy to climb against gravity must go into accelerating to speed (kinetic energy).
+
+(check-04)=
+## Before you move on
+
+Compare the time needed to reach a destination with the time needed to double a population.
+
+Next · [5. Energy and Power Units](ch-05-energy-and-power-units.md)

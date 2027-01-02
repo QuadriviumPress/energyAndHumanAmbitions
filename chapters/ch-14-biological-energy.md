@@ -12,7 +12,7 @@ Photo Credit: Rudy and Peter Skitterians.
 
 # 14. Biological Energy
 
-[Upshot](#sec-14-4) · [Problems](#sec-14-5)
+[Upshot](#sec-14-4) · [Problems](#sec-14-5) · [Before you move on](#check-14)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -445,3 +445,10 @@ If the EROEI is less than 2:1 (as it is for many biofuels), we would cut your es
 [^33]: ⓘ Water has a density of 1,000 $\mathrm{kg/m}^{3}$.
 [^34]: You can always multiply both sides by the same factor to make both sides integers, if this is easier to understand.
 [^35]: … i.e., relying on its own energy to re-invest in its extraction
+
+(check-14)=
+## Before you move on
+
+Which energy conversions occur between sunlight and a usable biofuel?
+
+Next · [15. Nuclear Energy](ch-15-nuclear-energy.md)

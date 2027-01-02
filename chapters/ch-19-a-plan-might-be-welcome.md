@@ -12,7 +12,7 @@ Uh. Shouldn’t I have more pieces? Photo credit: Tom Murphy
 
 # 19. A Plan Might Be Welcome
 
-[Upshot](#sec-19-4) · [Problems](#sec-19-5)
+[Upshot](#sec-19-4) · [Problems](#sec-19-5) · [Before you move on](#check-19)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -285,3 +285,10 @@ The value likely goes up if your own biology is adapted to that same life-filled
 [^37]: Ahem, America.
 [^38]: Who else would pay for it?
 [^39]: It is even possible we have exceeded those steady-state bounds and are spending down an irreplaceable inheritance right now.
+
+(check-19)=
+## Before you move on
+
+Name one assumption in a proposed energy plan and explain how you could test it.
+
+Next · [20. Adaptation Strategies](ch-20-adaptation-strategies.md)

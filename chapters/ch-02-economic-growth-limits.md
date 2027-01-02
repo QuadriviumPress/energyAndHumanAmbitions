@@ -12,7 +12,7 @@ Banner photo pokes fun at what physics (gravity) finds more valuable: a silver d
 
 # 2. Economic Growth Limits
 
-[Upshot](#sec-2-5) · [Problems](#sec-2-6)
+[Upshot](#sec-2-5) · [Problems](#sec-2-6) · [Before you move on](#check-02)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -432,3 +432,10 @@ You might pick any subset of solar, wind, hydroelectric, geothermal, nuclear, et
 [^30]: A factor is just a multiplicative scale: e.g., 24 is a factor of 6 larger than 4.
 [^31]: You can just estimate, use appropriate math, or refer to the guiding line in [Figure 2.3](#fig-2-3) to arrive at a rough number.
 [^32]: … perhaps defined by widespread or universal adoption or replacement.
+
+(check-02)=
+## Before you move on
+
+Which assumption would you question first in a century-long forecast of economic growth?
+
+Next · [3. Population](ch-03-population.md)

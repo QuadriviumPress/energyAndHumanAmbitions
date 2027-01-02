@@ -12,7 +12,7 @@ Photo Credit: Tom Murphy
 
 # 3. Population
 
-[Upshot](#sec-3-5) · [Problems](#sec-3-6)
+[Upshot](#sec-3-5) · [Problems](#sec-3-6) · [Before you move on](#check-03)
 
 ```{admonition} Can population grow while the annual growth rate falls?
 :class: dropdown qp-review qp-chapter
@@ -826,3 +826,10 @@ Hint: think about what the graph would look like in these scenarios.
 [^43]: … number and associated letter; not necessarily arranged next to each other
 [^44]: … number and associated letter; not necessarily arranged next to each other
 [^45]: Assume for the purpose of the question that it is biologically possible.
+
+(check-03)=
+## Before you move on
+
+How can a population keep growing after fertility falls?
+
+Next · [4. Space Colonization](ch-04-space-colonization.md)

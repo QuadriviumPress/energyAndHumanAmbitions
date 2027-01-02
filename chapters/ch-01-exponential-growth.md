@@ -12,7 +12,7 @@ NGC 253 photo credit: Dylan O’Donnell.
 
 # 1. Exponential Growth
 
-[Upshot](#sec-1-4) · [Problems](#sec-1-5)
+[Upshot](#sec-1-4) · [Problems](#sec-1-5) · [Before you move on](#check-01)
 
 ```{admonition} A jar fills by doubling its contents every minute. When is it half full?
 :class: dropdown qp-review qp-chapter
@@ -639,3 +639,10 @@ away, but then clothing reduces both to bring us to equilibrium/comfort.
 [^23]: … incident at the same rate/flux as at Earth
 [^24]: Referring to the 4 that shows up in [Eqs. 1.10](#eq-1-10) and 1.11.
 [^25]: Water boils at $100^{\circ}\mathrm{C}$, or 373 K.
+
+(check-01)=
+## Before you move on
+
+Estimate the doubling time of a quantity growing by 2% per year.
+
+Next · [2. Economic Growth Limits](ch-02-economic-growth-limits.md)

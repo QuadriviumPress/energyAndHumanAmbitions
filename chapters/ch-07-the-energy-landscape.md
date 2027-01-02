@@ -12,7 +12,7 @@ An oil pump dominates the foreground, while wind makes a visible presence in the
 
 # 7. The Energy Landscape
 
-[Upshot](#sec-7-3) · [Problems](#sec-7-4)
+[Upshot](#sec-7-3) · [Problems](#sec-7-4) · [Before you move on](#check-07)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -369,3 +369,10 @@ correct way to extrapolate this far into the future; just explain your approach.
 [^25]: The four numbers you get should add to 100%, within rounding error.
 [^26]: Make sure your five numbers add to 100%, within rounding error.
 [^27]: We can hope to see faster-than-linear expansion in renewables, but this question asks what *would* happen without dramatic changes to the recent trends.
+
+(check-07)=
+## Before you move on
+
+Put two energy sources on the same time basis before comparing their contributions.
+
+Next · [8. Fossil Fuels](ch-08-fossil-fuels.md)

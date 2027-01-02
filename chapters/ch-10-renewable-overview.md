@@ -12,7 +12,7 @@ The remnant of a fallen tree—called a nurselog—provides nutrition for a row 
 
 # 10. Renewable Overview
 
-[Upshot](#sec-10-5) · [Problems](#sec-10-6)
+[Upshot](#sec-10-5) · [Problems](#sec-10-6) · [Before you move on](#check-10)
 
 ```{admonition} Does a 1 MW generator deliver 24 MWh every day?
 :class: dropdown qp-review qp-chapter
@@ -312,3 +312,10 @@ the text.
 [^37]: In other words, for those sources that can be matched within the tables, which stands out as the most underutilized relative to its input numbers?
 [^38]: ⓘ Use the 37.5% factor discussed in
 [^39]: … since it’s almost all solar in ultimate origin
+
+(check-10)=
+## Before you move on
+
+How would you turn an estimate of available power per unit area into a land requirement?
+
+Next · [11. Hydroelectric Energy](ch-11-hydroelectric-energy.md)

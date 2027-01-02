@@ -12,7 +12,7 @@ Oil pipelines and gas flaring on the Alaskan tundra at Prudhoe Bay. A drill rig 
 
 # 8. Fossil Fuels
 
-[Upshot](#sec-8-6) · [Problems](#sec-8-7)
+[Upshot](#sec-8-6) · [Problems](#sec-8-7) · [Before you move on](#check-08)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -670,3 +670,10 @@ The rookie mistake here is assuming that adults are in charge. Markets are in ch
 [^88]: ZJ is zetta-Joules, or $10^{21}$ J.
 [^89]: In other words, what is your personal experience obtaining resources that can suddenly just run out?
 [^90]: Note that the shaded blue area is not the entire area under the blue curve, but has been set to equal the red area.
+
+(check-08)=
+## Before you move on
+
+Why might production decline while some fuel remains underground?
+
+Next · [9. Climate Change](ch-09-climate-change.md)

@@ -12,7 +12,7 @@ Imagery from the groundbreaking movie *The Matrix*, by J. Rue.
 
 # 17. Comparison of Alternatives
 
-[Upshot](#sec-17-4) · [Problems](#sec-17-5)
+[Upshot](#sec-17-4) · [Problems](#sec-17-5) · [Before you move on](#check-17)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -329,3 +329,10 @@ First, make sure you can reproduce the scoring in the present table based on all
 [^32]: Time it yourself some time.
 [^33]: … just shorthand for energy on a personal scale at home
 [^34]: A category might be worth 2 points, 0.3 points, 5 points, or whatever you wish; need not add to 10
+
+(check-17)=
+## Before you move on
+
+Compare two alternatives using the same unit of delivered energy.
+
+Next · [18. Human Factors](ch-18-human-factors.md)

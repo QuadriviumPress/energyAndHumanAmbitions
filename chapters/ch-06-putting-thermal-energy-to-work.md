@@ -12,7 +12,7 @@ A locomotive engine as an example heat engine. Photo credit: South Australian Go
 
 # 6. Putting Thermal Energy to Work
 
-[Upshot](#sec-6-6) · [Problems](#sec-6-7)
+[Upshot](#sec-6-6) · [Problems](#sec-6-7) · [Before you move on](#check-06)
 
 ```{admonition} Why does a heat engine need a cold reservoir?
 :class: dropdown qp-review qp-chapter
@@ -837,3 +837,10 @@ Heat pumps are like heat engines in reverse: driving a flow of thermal energy ag
 [^71]: ⓘ The hot temperature, $T_{\mathrm{h}}$, would be internal body temperature of $37^{\circ}\mathrm{C}$.
 [^72]: Hint: do our bodies have regular access to temperatures this cold?
 [^73]: Treat as water, and recall that the density of water is one gram per milliliter.
+
+(check-06)=
+## Before you move on
+
+Draw the energy flows for a refrigerator and identify the work input.
+
+Next · [7. The Energy Landscape](ch-07-the-energy-landscape.md)

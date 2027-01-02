@@ -12,7 +12,7 @@ Energy units from everyday life. Clockwise from upper left: a utility bill (kWh 
 
 # 5. Energy and Power Units
 
-[Upshot](#sec-5-11) · [Problems](#sec-5-12)
+[Upshot](#sec-5-11) · [Problems](#sec-5-12) · [Before you move on](#check-05)
 
 ```{admonition} What average power corresponds to 24 kilowatt-hours used over one day?
 :class: dropdown qp-review qp-chapter
@@ -861,3 +861,10 @@ Not all these conversions are likely to be useful, but a few will come up in pra
 [^52]: All circuits blazing at the safety limit!
 [^53]: This is one mole, as covered in [Sec. B.1](#sec-b-1) (p. 387).
 [^54]: Assuming 100% efficiency
+
+(check-05)=
+## Before you move on
+
+Convert one day of continuous use of a 100 W device into kilowatt-hours.
+
+Next · [6. Putting Thermal Energy to Work](ch-06-putting-thermal-energy-to-work.md)

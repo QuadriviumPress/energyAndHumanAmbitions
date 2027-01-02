@@ -12,7 +12,7 @@ Cooling towers of the decommissioned Satsop nuclear power plant in Washington. P
 
 # 15. Nuclear Energy
 
-[Upshot](#sec-15-6) · [Problems](#sec-15-7)
+[Upshot](#sec-15-6) · [Problems](#sec-15-7) · [Before you move on](#check-15)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1177,3 +1177,10 @@ Hint: the volume of a sphere is $4\pi R^{3}/3$.
 [^88]: … given enrichment inefficiency
 [^89]: … also a thermal measure
 [^90]: Tritium is not labeled, but visible just below 3 MeV on the left side.
+
+(check-15)=
+## Before you move on
+
+Which quantities would you need to estimate the fuel used by a reactor in one year?
+
+Next · [16. Small Players](ch-16-small-players.md)

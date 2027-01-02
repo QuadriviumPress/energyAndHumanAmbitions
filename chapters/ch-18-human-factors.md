@@ -12,7 +12,7 @@ Easter Island stands as a testament to humans’ ability to do really dumb thing
 
 # 18. Human Factors
 
-[Upshot](#sec-18-5) · [Problems](#sec-18-6)
+[Upshot](#sec-18-5) · [Problems](#sec-18-6) · [Before you move on](#check-18)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -365,3 +365,10 @@ Note that we have no solid understanding of the probability that life emerges or
 [^50]: … a steep decline
 [^51]: … maybe by another 10% for a 40-year plan at EROEI of 10:1 and a 40-year lifetime resource
 [^52]: … stable star without flares and cosmic rays
+
+(check-18)=
+## Before you move on
+
+How could a change in behavior offset an efficiency gain?
+
+Next · [19. A Plan Might Be Welcome](ch-19-a-plan-might-be-welcome.md)

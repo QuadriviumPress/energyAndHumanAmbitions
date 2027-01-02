@@ -12,7 +12,7 @@ Growing your own food is a great way to lower your impact and be closer to natur
 
 # 20. Adaptation Strategies
 
-[Upshot](#sec-20-6) · [Problems](#sec-20-7)
+[Upshot](#sec-20-6) · [Problems](#sec-20-7) · [Before you move on](#check-20)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -721,3 +721,8 @@ Note that, unlike a car, the body does not function just as well at 25% “full�
 [^71]: For example, going from 6.1 to 3.8 is a move of 2.3 of the 5.1 total distance to get to 1.0, or 45% of the way “home.”
 [^72]: See margin note for Prob. 16.
 [^73]: … not comfortably, and this is *not* recommended!
+
+(check-20)=
+## Before you move on
+
+Which adaptation would you try first in your community, and how would you measure its effect?
