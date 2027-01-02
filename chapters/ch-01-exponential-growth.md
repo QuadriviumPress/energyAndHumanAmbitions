@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-exponential-growth.pdf
+    title: Download chapter PDF
+    static: true
 title: "1. Exponential Growth"
 short_title: "Chapter 1. Exponential Growth"
 label: ch-1

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-energy-and-power-units.pdf
+    title: Download chapter PDF
+    static: true
 title: "5. Energy and Power Units"
 short_title: "Chapter 5. Energy and Power Units"
 label: ch-5

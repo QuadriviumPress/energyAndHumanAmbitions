@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-fossil-fuels.pdf
+    title: Download chapter PDF
+    static: true
 title: "8. Fossil Fuels"
 short_title: "Chapter 8. Fossil Fuels"
 label: ch-8

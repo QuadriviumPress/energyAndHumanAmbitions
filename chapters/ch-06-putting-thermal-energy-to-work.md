@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-putting-thermal-energy-to-work.pdf
+    title: Download chapter PDF
+    static: true
 title: "6. Putting Thermal Energy to Work"
 short_title: "Chapter 6. Putting Thermal Energy to Work"
 label: ch-6

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-18-human-factors.pdf
+    title: Download chapter PDF
+    static: true
 title: "18. Human Factors"
 short_title: "Chapter 18. Human Factors"
 label: ch-18

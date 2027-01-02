@@ -115,3 +115,19 @@ conversion artifacts.
 
 Pushes to `main` trigger [GitHub Actions](.github/workflows/deploy.yml), which
 verifies the conversion, builds the HTML site and deploys it to GitHub Pages.
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

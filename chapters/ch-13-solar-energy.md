@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-13-solar-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "13. Solar Energy"
 short_title: "Chapter 13. Solar Energy"
 label: ch-13

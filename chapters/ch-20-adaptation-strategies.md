@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-20-adaptation-strategies.pdf
+    title: Download chapter PDF
+    static: true
 title: "20. Adaptation Strategies"
 short_title: "Chapter 20. Adaptation Strategies"
 label: ch-20

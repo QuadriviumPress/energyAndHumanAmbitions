@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-17-comparison-of-alternatives.pdf
+    title: Download chapter PDF
+    static: true
 title: "17. Comparison of Alternatives"
 short_title: "Chapter 17. Comparison of Alternatives"
 label: ch-17

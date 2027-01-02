@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12-wind-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "12. Wind Energy"
 short_title: "Chapter 12. Wind Energy"
 label: ch-12

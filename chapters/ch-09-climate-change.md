@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-climate-change.pdf
+    title: Download chapter PDF
+    static: true
 title: "9. Climate Change"
 short_title: "Chapter 9. Climate Change"
 label: ch-9

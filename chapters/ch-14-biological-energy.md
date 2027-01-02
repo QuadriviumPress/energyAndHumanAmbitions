@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14-biological-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "14. Biological Energy"
 short_title: "Chapter 14. Biological Energy"
 label: ch-14

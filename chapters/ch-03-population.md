@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-population.pdf
+    title: Download chapter PDF
+    static: true
 title: "3. Population"
 short_title: "Chapter 3. Population"
 label: ch-3

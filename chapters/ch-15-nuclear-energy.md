@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-15-nuclear-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "15. Nuclear Energy"
 short_title: "Chapter 15. Nuclear Energy"
 label: ch-15

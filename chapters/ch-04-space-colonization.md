@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-space-colonization.pdf
+    title: Download chapter PDF
+    static: true
 title: "4. Space Colonization"
 short_title: "Chapter 4. Space Colonization"
 label: ch-4

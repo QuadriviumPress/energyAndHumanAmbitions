@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-the-energy-landscape.pdf
+    title: Download chapter PDF
+    static: true
 title: "7. The Energy Landscape"
 short_title: "Chapter 7. The Energy Landscape"
 label: ch-7

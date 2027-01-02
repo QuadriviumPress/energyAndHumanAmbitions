@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-19-a-plan-might-be-welcome.pdf
+    title: Download chapter PDF
+    static: true
 title: "19. A Plan Might Be Welcome"
 short_title: "Chapter 19. A Plan Might Be Welcome"
 label: ch-19

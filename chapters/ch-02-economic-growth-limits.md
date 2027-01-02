@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-economic-growth-limits.pdf
+    title: Download chapter PDF
+    static: true
 title: "2. Economic Growth Limits"
 short_title: "Chapter 2. Economic Growth Limits"
 label: ch-2

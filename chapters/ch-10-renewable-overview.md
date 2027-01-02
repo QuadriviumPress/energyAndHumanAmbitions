@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-renewable-overview.pdf
+    title: Download chapter PDF
+    static: true
 title: "10. Renewable Overview"
 short_title: "Chapter 10. Renewable Overview"
 label: ch-10

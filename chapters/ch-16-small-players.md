@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-16-small-players.pdf
+    title: Download chapter PDF
+    static: true
 title: "16. Small Players"
 short_title: "Chapter 16. Small Players"
 label: ch-16

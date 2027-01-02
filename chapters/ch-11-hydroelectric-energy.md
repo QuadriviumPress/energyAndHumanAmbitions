@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11-hydroelectric-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "11. Hydroelectric Energy"
 short_title: "Chapter 11. Hydroelectric Energy"
 label: ch-11
